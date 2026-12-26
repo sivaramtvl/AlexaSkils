@@ -1,0 +1,126 @@
+{
+  "short_id": "l9_s15",
+  "mode": "magic_doors",
+  "level": 9,
+  "title": "The Level 9 Grand Champion Gate (Review)",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "namaste",
+      "is_review": false,
+      "prompt_ssml": "Morning light spills over the golden arch! Your parrot whispers: Hello in Hindi is <lang xml:lang='hi-IN'>नमस्ते</lang>. <break time='300ms'/> (Level 1 review). Say namaste to enter!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "dost",
+      "is_review": false,
+      "prompt_ssml": "Share a smile with your brave team! Your parrot whispers: Friend in Hindi is <lang xml:lang='hi-IN'>दोस्त</lang>. <break time='300ms'/> (Level 2 review). Say dost to wave!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "prastut_karna",
+      "is_review": true,
+      "prompt_ssml": "Hold up your shining project! Your parrot whispers: To present in Hindi is <lang xml:lang='hi-IN'>प्रस्तुत करना</lang>. <break time='300ms'/> . Say prastut karna to unlock gate one!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "prashansa_karna",
+      "is_review": true,
+      "prompt_ssml": "Clap loudly for every winner! Your parrot whispers: To praise in Hindi is <lang xml:lang='hi-IN'>प्रशंसा करना</lang>. <break time='300ms'/> . Say prashansa karna to pass!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "kalpana_karna",
+      "is_review": true,
+      "prompt_ssml": "Picture a flying bike soaring high! Your parrot whispers: To imagine in Hindi is <lang xml:lang='hi-IN'>कल्पना करना</lang>. <break time='300ms'/> . Say kalpana karna to float!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "ikattha_karna",
+      "is_review": true,
+      "prompt_ssml": "Collect every shiny star along the path! Your parrot whispers: To collect in Hindi is <lang xml:lang='hi-IN'>इकट्ठा करना</lang>. <break time='300ms'/> . Say ikattha karna to sparkle!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "aamne_saamne",
+      "is_review": true,
+      "prompt_ssml": "Stand eye to eye with the final lock! Your parrot whispers: Face to face in Hindi is <lang xml:lang='hi-IN'>आमने-सामने</lang>. <break time='300ms'/> . Say aamne-saamne to open gate two!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "taaki",
+      "is_review": true,
+      "prompt_ssml": "Carry a bright torch so you see clearly! Your parrot whispers: So that in Hindi is <lang xml:lang='hi-IN'>ताकि</lang>. <break time='300ms'/> . Say taaki to glow!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "dhanyavaad",
+      "is_review": false,
+      "prompt_ssml": "You turn around to hug your parrot! Your parrot whispers: Thank you in Hindi is <lang xml:lang='hi-IN'>धन्यवाद</lang>. <break time='300ms'/> (Level 1 review). Say dhanyavaad for Level 9!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "alvida",
+      "is_review": false,
+      "prompt_ssml": "The final portal to Level 10 blazes gold! Your parrot whispers: Goodbye in Hindi is <lang xml:lang='hi-IN'>अलविदा</lang>. <break time='300ms'/> (Level 1 review). Say alvida to Level 9!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "prashansa_karna",
+      "prompt_ssml": "Recall Lock 1! Clap for your teammate's awesome work—what is to praise in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with pr...",
+      "choice_hint_ssml": "Try saying prashansa karna!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>प्रशंसा करना</lang>, prashansa karna! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "kalpana_karna",
+      "prompt_ssml": "Recall Lock 2! Picture a flying bike soaring high—say to imagine in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ka...",
+      "choice_hint_ssml": "Try saying kalpana karna!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>कल्पना करना</lang>, kalpana karna! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "ikattha_karna",
+      "prompt_ssml": "Recall Lock 3! Gather shiny stars along the path—what is to collect in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ik...",
+      "choice_hint_ssml": "Try saying ikattha karna!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>इकट्ठा करना</lang>, ikattha karna! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "taaki",
+      "prompt_ssml": "Recall Lock 4! Carry a bright torch to see clearly—say so that in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ta...",
+      "choice_hint_ssml": "Try saying taaki!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>ताकि</lang>, taaki! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "short_id": "l6_s01",
+  "mode": "magic_doors",
+  "level": 6,
+  "title": "The Sunny Courtyard Hideout",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "aangan",
+      "is_review": false,
+      "prompt_ssml": "An open sunny square greets you inside the house! Your parrot whispers: Courtyard in Hindi is <lang xml:lang='hi-IN'>आँगन</lang>. <break time='300ms'/>. Say aangan to step inside!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "baalkani",
+      "is_review": false,
+      "prompt_ssml": "A breeze blows across the upper railing! Your parrot whispers: Balcony in Hindi is <lang xml:lang='hi-IN'>बालकनी</lang>. <break time='300ms'/>. Say baalkani to spot the street below!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "almari",
+      "is_review": false,
+      "prompt_ssml": "A tall wooden door hides secret winter coats! Your parrot whispers: Cupboard in Hindi is <lang xml:lang='hi-IN'>अलमारी</lang>. <break time='300ms'/>. Say almari to swing it open!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "parda",
+      "is_review": false,
+      "prompt_ssml": "Soft flowing cloth blocks the bright morning sun! Your parrot whispers: Curtain in Hindi is <lang xml:lang='hi-IN'>पर्दा</lang>. <break time='300ms'/>. Say parda to pull it aside!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "chatai",
+      "is_review": false,
+      "prompt_ssml": "A woven floor roll waits on the cool porch! Your parrot whispers: Mat in Hindi is <lang xml:lang='hi-IN'>चटाई</lang>. <break time='300ms'/>. Say chatai to sit down!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "gadda",
+      "is_review": false,
+      "prompt_ssml": "A super plush cushion covers the bed frame! Your parrot whispers: Mattress in Hindi is <lang xml:lang='hi-IN'>गद्दा</lang>. <break time='300ms'/>. Say gadda to take a bounce!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "soofa",
+      "is_review": false,
+      "prompt_ssml": "A cozy living-room seat invites you to rest! Your parrot whispers: Sofa in Hindi is <lang xml:lang='hi-IN'>सोफ़ा</lang>. <break time='300ms'/>. Say soofa to hop on!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "darwaaz_ghanti",
+      "is_review": false,
+      "prompt_ssml": "Ding-dong! Someone waits at the front porch! Your parrot whispers: Doorbell in Hindi is <lang xml:lang='hi-IN'>दरवाज़े की घंटी</lang>. <break time='300ms'/>. Say darwaaz-ghanti to chime it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "choolha",
+      "is_review": false,
+      "prompt_ssml": "Blue flames hum warmly under the soup pot! Your parrot whispers: Stove in Hindi is <lang xml:lang='hi-IN'>चूल्हा</lang>. <break time='300ms'/>. Say choolha to start cooking!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "chakki",
+      "is_review": false,
+      "prompt_ssml": "A stone wheel crushes grain into soft flour! Your parrot whispers: Grinder in Hindi is <lang xml:lang='hi-IN'>चक्की</lang>. <break time='300ms'/>. Say chakki to turn the handle!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "aangan",
+      "prompt_ssml": "Recall Lock 1! Step into the open sunny square—what is courtyard in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with aa...",
+      "choice_hint_ssml": "Try saying aangan!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>आँगन</lang>, aangan! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "parda",
+      "prompt_ssml": "Recall Lock 2! Pull aside the flowing cloth—say curtain in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with pa...",
+      "choice_hint_ssml": "Try saying parda!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>पर्दा</lang>, parda! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "darwaaz_ghanti",
+      "prompt_ssml": "Recall Lock 3! Ring the porch chime—what is doorbell in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with da...",
+      "choice_hint_ssml": "Try saying darwaaz-ghanti!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>दरवाज़े की घंटी</lang>, darwaaz-ghanti! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "choolha",
+      "prompt_ssml": "Recall Lock 4! Turn on the blue flames under the pot—say stove in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ch...",
+      "choice_hint_ssml": "Try saying choolha!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>चूल्हा</lang>, choolha! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

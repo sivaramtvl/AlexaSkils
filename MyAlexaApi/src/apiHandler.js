@@ -1,0 +1,70 @@
+const { resolveAuthContext } = require('./authContext');
+const { getMilkRange, putMilkDate, bulkUpsertMilk, settleMilk, payMilkMonth, unpayMilkMonth, updateMilkConfig } = require('./services/milkService');
+const { getHindiSummary, getGeoSummary, getMathsSummary } = require('./services/skillsService');
+
+function json(statusCode, body) {
+  return {
+    statusCode,
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(body)
+  };
+}
+
+exports.handler = async (event) => {
+  try {
+    const auth = await resolveAuthContext(event);
+    const method = event.requestContext?.http?.method || event.httpMethod;
+    const path = event.rawPath || event.path || '';
+    const query = event.queryStringParameters || {};
+    const body = event.body ? JSON.parse(event.body) : {};
+
+    if (method === 'GET' && path === '/v1/milk') {
+      const data = await getMilkRange(auth.householdId, query.from, query.to);
+      return json(200, data);
+    }
+
+    if (method === 'PUT' && path.startsWith('/v1/milk/') && path !== '/v1/milk/config') {
+      const dateStr = path.replace('/v1/milk/', '');
+      const entry = await putMilkDate(auth.householdId, dateStr, body.packets, 'ui');
+      return json(200, entry);
+    }
+
+    if (method === 'POST' && path === '/v1/milk/bulk') {
+      const res = await bulkUpsertMilk(auth.householdId, body, 'ui');
+      return json(200, res);
+    }
+
+    if (method === 'POST' && path === '/v1/milk/pay-month') {
+      return json(200, await payMilkMonth(auth.householdId, body));
+    }
+
+    if (method === 'DELETE' && path.startsWith('/v1/milk/pay-month/')) {
+      const month = path.replace('/v1/milk/pay-month/', '');
+      return json(200, await unpayMilkMonth(auth.householdId, month));
+    }
+
+    if (method === 'POST' && path === '/v1/milk/settle') {
+      const settled = await settleMilk(auth.householdId, body.settled_through);
+      return json(200, settled);
+    }
+
+    if (method === 'PUT' && path === '/v1/milk/config') {
+      const cfg = await updateMilkConfig(auth.householdId, body.default_price_per_packet);
+      return json(200, cfg);
+    }
+
+    if (method === 'GET' && path === '/v1/hindi/summary') {
+      return json(200, await getHindiSummary(auth.alexaUserId));
+    }
+    if (method === 'GET' && path === '/v1/geo/summary') {
+      return json(200, await getGeoSummary(auth.alexaUserId));
+    }
+    if (method === 'GET' && path === '/v1/maths/summary') {
+      return json(200, await getMathsSummary(auth.alexaUserId));
+    }
+
+    return json(404, { error: 'Not Found' });
+  } catch (err) {
+    return json(err.statusCode || 500, { error: err.message || 'Internal Server Error' });
+  }
+};

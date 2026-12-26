@@ -1,0 +1,126 @@
+{
+  "short_id": "l9_s03",
+  "mode": "magic_doors",
+  "level": 9,
+  "title": "The Treasure Appraisal Room",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "keemti",
+      "is_review": false,
+      "prompt_ssml": "A tiny diamond crown sparkles inside glass! Your parrot whispers: Valuable in Hindi is <lang xml:lang='hi-IN'>कीमती</lang>. <break time='300ms'/>. Say keemti to guard it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "sasta",
+      "is_review": false,
+      "prompt_ssml": "A paper whistle costs just one coin! Your parrot whispers: Cheap in Hindi is <lang xml:lang='hi-IN'>सस्ता</lang>. <break time='300ms'/>. Say sasta to pick two!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "zaroori",
+      "is_review": false,
+      "prompt_ssml": "Grab your torch—it is vital for the cave! Your parrot whispers: Necessary in Hindi is <lang xml:lang='hi-IN'>ज़रूरी</lang>. <break time='300ms'/>. Say zaroori to pack it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "faaltu",
+      "is_review": false,
+      "prompt_ssml": "A box of bent bottle caps blocks the shelf! Your parrot whispers: Useless in Hindi is <lang xml:lang='hi-IN'>फ़ालतू</lang>. <break time='300ms'/>. Say faaltu to clear it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "asambhav",
+      "is_review": false,
+      "prompt_ssml": "Jumping to the moon in one hop sounds crazy! Your parrot whispers: Impossible in Hindi is <lang xml:lang='hi-IN'>असंभव</lang>. <break time='300ms'/>. Say asambhav to laugh!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "sambhav",
+      "is_review": false,
+      "prompt_ssml": "Building a rope bridge looks totally doable! Your parrot whispers: Possible in Hindi is <lang xml:lang='hi-IN'>संभव</lang>. <break time='300ms'/>. Say sambhav to tie it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "surakshit",
+      "is_review": false,
+      "prompt_ssml": "Thick walls keep the stormy winds outside! Your parrot whispers: Safe in Hindi is <lang xml:lang='hi-IN'>सुरक्षित</lang>. <break time='300ms'/>. Say surakshit to rest!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "khatarnak",
+      "is_review": false,
+      "prompt_ssml": "A rickety bridge sways over bubbling lava! Your parrot whispers: Dangerous in Hindi is <lang xml:lang='hi-IN'>खतरनाक</lang>. <break time='300ms'/>. Say khatarnak to detour!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "prasiddh",
+      "is_review": false,
+      "prompt_ssml": "Crowds cheer for the star acrobat worldwide! Your parrot whispers: Famous in Hindi is <lang xml:lang='hi-IN'>प्रसिद्ध</lang>. <break time='300ms'/>. Say prasiddh to wave!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "gumnam",
+      "is_review": false,
+      "prompt_ssml": "A mystery painter left no name on the wall! Your parrot whispers: Unknown in Hindi is <lang xml:lang='hi-IN'>गुमनाम</lang>. <break time='300ms'/>. Say gumnam to investigate!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "keemti",
+      "prompt_ssml": "Recall Lock 1! Guard the sparkling diamond crown—what is valuable in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ke...",
+      "choice_hint_ssml": "Try saying keemti!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>कीमती</lang>, keemti! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "zaroori",
+      "prompt_ssml": "Recall Lock 2! Pack the torch you must have—say necessary in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with za...",
+      "choice_hint_ssml": "Try saying zaroori!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>ज़रूरी</lang>, zaroori! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "surakshit",
+      "prompt_ssml": "Recall Lock 3! Step inside the cozy storm-proof walls—what is safe in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with su...",
+      "choice_hint_ssml": "Try saying surakshit!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>सुरक्षित</lang>, surakshit! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "khatarnak",
+      "prompt_ssml": "Recall Lock 4! Detour around the swaying lava bridge—say dangerous in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with kh...",
+      "choice_hint_ssml": "Try saying khatarnak!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>खतरनाक</lang>, khatarnak! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

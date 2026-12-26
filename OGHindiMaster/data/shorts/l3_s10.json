@@ -1,0 +1,126 @@
+{
+  "short_id": "l3_s10",
+  "mode": "magic_doors",
+  "level": 3,
+  "title": "The Great Vehicle Race",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "pul",
+      "is_review": false,
+      "prompt_ssml": "A wide arch spans across a roaring canyon! Your parrot whispers: Bridge in Hindi is <lang xml:lang='hi-IN'>पुल</lang>. <break time='300ms'/>. Say pul to dash over!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "gaadi",
+      "is_review": false,
+      "prompt_ssml": "Honk honk! Four shiny wheels pull up! Your parrot whispers: Car in Hindi is <lang xml:lang='hi-IN'>गाड़ी</lang>. <break time='300ms'/>. Say gaadi to hop in!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "bus",
+      "is_review": false,
+      "prompt_ssml": "A big yellow coach stops at the curb! Your parrot whispers: Bus in Hindi is <lang xml:lang='hi-IN'>बस</lang>. <break time='300ms'/>. Say bus to grab a window seat!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "railgaadi",
+      "is_review": false,
+      "prompt_ssml": "Choo-choo! Long tracks wind past hills! Your parrot whispers: Train in Hindi is <lang xml:lang='hi-IN'>रेलगाड़ी</lang>. <break time='300ms'/>. Say railgaadi to steam ahead!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "hawaijahaaz",
+      "is_review": false,
+      "prompt_ssml": "Silver wings roar above the runway! Your parrot whispers: Airplane in Hindi is <lang xml:lang='hi-IN'>हवाई जहाज़</lang>. <break time='300ms'/>. Say hawaijahaaz to soar high!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "naav",
+      "is_review": false,
+      "prompt_ssml": "Wooden oars dip into the sparkling lake! Your parrot whispers: Boat in Hindi is <lang xml:lang='hi-IN'>नाव</lang>. <break time='300ms'/>. Say naav to paddle fast!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "cycle",
+      "is_review": false,
+      "prompt_ssml": "Ring-ring! Two speedy pedals spin! Your parrot whispers: Bicycle in Hindi is <lang xml:lang='hi-IN'>साइकिल</lang>. <break time='300ms'/>. Say cycle to race the wind!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "yatra",
+      "is_review": false,
+      "prompt_ssml": "Your backpack is packed for a grand trip! Your parrot whispers: Journey in Hindi is <lang xml:lang='hi-IN'>यात्रा</lang>. <break time='300ms'/>. Say yatra to cheer off!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "rasta",
+      "is_review": false,
+      "prompt_ssml": "A glowing arrow marks the dirt trail! Your parrot whispers: Path in Hindi is <lang xml:lang='hi-IN'>रास्ता</lang>. <break time='300ms'/>. Say rasta to stay on track!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "manzil",
+      "is_review": false,
+      "prompt_ssml": "Golden banners fly at the finish castle! Your parrot whispers: Destination in Hindi is <lang xml:lang='hi-IN'>मंज़िल</lang>. <break time='300ms'/>. Say manzil to claim victory!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "pul",
+      "prompt_ssml": "Recall Lock 1! Dash across the canyon arch—what is bridge in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with pu...",
+      "choice_hint_ssml": "Try saying pul!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>पुल</lang>, pul! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "hawaijahaaz",
+      "prompt_ssml": "Recall Lock 2! Soar high on silver wings—say airplane in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ha...",
+      "choice_hint_ssml": "Try saying hawaijahaaz!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>हवाई जहाज़</lang>, hawaijahaaz! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "naav",
+      "prompt_ssml": "Recall Lock 3! Paddle across the sparkling lake—what is boat in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with na...",
+      "choice_hint_ssml": "Try saying naav!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>नाव</lang>, naav! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "manzil",
+      "prompt_ssml": "Recall Lock 4! Reach the finish castle—say destination in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ma...",
+      "choice_hint_ssml": "Try saying manzil!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>मंज़िल</lang>, manzil! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "short_id": "l4_s08",
+  "mode": "magic_doors",
+  "level": 4,
+  "title": "The Bakery & Race Counter",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "aadha",
+      "is_review": false,
+      "prompt_ssml": "Slice the golden cake straight down the middle! Your parrot whispers: Half in Hindi is <lang xml:lang='hi-IN'>आधा</lang>. <break time='300ms'/>. Say aadha to share it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "chauthai",
+      "is_review": false,
+      "prompt_ssml": "Cut one slice out of four equal pieces! Your parrot whispers: Quarter in Hindi is <lang xml:lang='hi-IN'>चौथाई</lang>. <break time='300ms'/>. Say chauthai to plate it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "pehla",
+      "is_review": false,
+      "prompt_ssml": "A gold medal shines for the race winner! Your parrot whispers: First in Hindi is <lang xml:lang='hi-IN'>पहला</lang>. <break time='300ms'/>. Say pehla to wave it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "doosra",
+      "is_review": false,
+      "prompt_ssml": "A silver badge gleams for the runner-up! Your parrot whispers: Second in Hindi is <lang xml:lang='hi-IN'>दूसरा</lang>. <break time='300ms'/>. Say doosra to clap!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "teesra",
+      "is_review": false,
+      "prompt_ssml": "A bronze ribbon awaits the third finisher! Your parrot whispers: Third in Hindi is <lang xml:lang='hi-IN'>तीसरा</lang>. <break time='300ms'/>. Say teesra to cheer!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "aakhiri",
+      "is_review": false,
+      "prompt_ssml": "One final hurdle stands before the banner! Your parrot whispers: Last or final in Hindi is <lang xml:lang='hi-IN'>आखिरी</lang>. <break time='300ms'/>. Say aakhiri to leap it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "kai",
+      "is_review": false,
+      "prompt_ssml": "A handful of colorful balloons pops up! Your parrot whispers: Several or many in Hindi is <lang xml:lang='hi-IN'>कई</lang>. <break time='300ms'/>. Say kai to grab the strings!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "thoda",
+      "is_review": false,
+      "prompt_ssml": "Add just a tiny pinch of cinnamon! Your parrot whispers: A little in Hindi is <lang xml:lang='hi-IN'>थोड़ा</lang>. <break time='300ms'/>. Say thoda to sprinkle it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "bahut",
+      "is_review": false,
+      "prompt_ssml": "A mountain of whipped cream tops the sundae! Your parrot whispers: Very or a lot in Hindi is <lang xml:lang='hi-IN'>बहुत</lang>. <break time='300ms'/>. Say bahut to scoop it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "lagbhag",
+      "is_review": false,
+      "prompt_ssml": "The timer says nearly ten seconds left! Your parrot whispers: Almost or approximately in Hindi is <lang xml:lang='hi-IN'>लगभग</lang>. <break time='300ms'/>. Say lagbhag to finish strong!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "aadha",
+      "prompt_ssml": "Recall Lock 1! Split the cake equally for two—what is half in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with aa...",
+      "choice_hint_ssml": "Try saying aadha!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>आधा</lang>, aadha! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "pehla",
+      "prompt_ssml": "Recall Lock 2! Grab the gold medal winner's spot—say first in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with pe...",
+      "choice_hint_ssml": "Try saying pehla!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>पहला</lang>, pehla! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "thoda",
+      "prompt_ssml": "Recall Lock 3! Sprinkle just a tiny pinch—what is a little in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with th...",
+      "choice_hint_ssml": "Try saying thoda!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>थोड़ा</lang>, thoda! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "bahut",
+      "prompt_ssml": "Recall Lock 4! Pile on heaps of whipped cream—say very / a lot in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ba...",
+      "choice_hint_ssml": "Try saying bahut!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>बहुत</lang>, bahut! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "short_id": "l5_s06",
+  "mode": "magic_doors",
+  "level": 5,
+  "title": "The Promise Bridge",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "suljhana",
+      "is_review": false,
+      "prompt_ssml": "A tangled knot locks the castle rope! Your parrot whispers: To solve in Hindi is <lang xml:lang='hi-IN'>सुलझाना</lang>. <break time='300ms'/>. Say suljhana to untie it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "samjhana",
+      "is_review": false,
+      "prompt_ssml": "A confused puppy tilts his head at the map! Your parrot whispers: To explain in Hindi is <lang xml:lang='hi-IN'>समझाना</lang>. <break time='300ms'/>. Say samjhana to show him!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "batana",
+      "is_review": false,
+      "prompt_ssml": "A secret clue sits right under your hat! Your parrot whispers: To tell in Hindi is <lang xml:lang='hi-IN'>बताना</lang>. <break time='300ms'/>. Say batana to share it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "poochna",
+      "is_review": false,
+      "prompt_ssml": "A curious owl blinks at the puzzle box! Your parrot whispers: To ask in Hindi is <lang xml:lang='hi-IN'>पूछना</lang>. <break time='300ms'/>. Say poochna to speak up!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "jawaab_dena",
+      "is_review": false,
+      "prompt_ssml": "A talking mirror waits for your voice! Your parrot whispers: To reply in Hindi is <lang xml:lang='hi-IN'>जवाब देना</lang>. <break time='300ms'/>. Say jawaab dena to echo back!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "vaada_karna",
+      "is_review": false,
+      "prompt_ssml": "Pinky-shake to guard the magic key! Your parrot whispers: To promise in Hindi is <lang xml:lang='hi-IN'>वादा करना</lang>. <break time='300ms'/>. Say vaada karna to seal it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "vishwaas_karna",
+      "is_review": false,
+      "prompt_ssml": "Your loyal parrot guides you blindfolded! Your parrot whispers: To trust in Hindi is <lang xml:lang='hi-IN'>विश्वास करना</lang>. <break time='300ms'/>. Say vishwaas karna to step on!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "sambhaalna",
+      "is_review": false,
+      "prompt_ssml": "A wobbly tower of plates leans sideways! Your parrot whispers: To handle carefully in Hindi is <lang xml:lang='hi-IN'>सँभालना</lang>. <break time='300ms'/>. Say sambhaalna to balance it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "chhoona",
+      "is_review": false,
+      "prompt_ssml": "A glowing crystal hums on a stand! Your parrot whispers: To touch in Hindi is <lang xml:lang='hi-IN'>छूना</lang>. <break time='300ms'/>. Say chhoona to tap it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "rokna",
+      "is_review": false,
+      "prompt_ssml": "A giant snowball rolls straight toward the door! Your parrot whispers: To block in Hindi is <lang xml:lang='hi-IN'>रोकना</lang>. <break time='300ms'/>. Say rokna to stop it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "suljhana",
+      "prompt_ssml": "Recall Lock 1! Untie the tangled riddle knot—what is to solve in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with su...",
+      "choice_hint_ssml": "Try saying suljhana!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>सुलझाना</lang>, suljhana! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "poochna",
+      "prompt_ssml": "Recall Lock 2! Speak up with a question—say to ask in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with po...",
+      "choice_hint_ssml": "Try saying poochna!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>पूछना</lang>, poochna! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "vaada_karna",
+      "prompt_ssml": "Recall Lock 3! Pinky-shake to seal the deal—what is to promise in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with va...",
+      "choice_hint_ssml": "Try saying vaada karna!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>वादा करना</lang>, vaada karna! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "chhoona",
+      "prompt_ssml": "Recall Lock 4! Tap the glowing crystal lightly—say to touch in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ch...",
+      "choice_hint_ssml": "Try saying chhoona!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>छूना</lang>, chhoona! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

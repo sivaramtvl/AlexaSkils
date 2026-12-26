@@ -1,0 +1,126 @@
+{
+  "short_id": "l10_s02",
+  "mode": "magic_doors",
+  "level": 10,
+  "title": "The Champion's Dream Tower",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "mehnat",
+      "is_review": false,
+      "prompt_ssml": "An ant climbs step by step carrying a giant crumb! Your parrot whispers: Hard work in Hindi is <lang xml:lang='hi-IN'>मेहनत</lang>. <break time='300ms'/>. Say mehnat to cheer her on!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "safalta",
+      "is_review": false,
+      "prompt_ssml": "Confetti bursts as the golden banner drops! Your parrot whispers: Success in Hindi is <lang xml:lang='hi-IN'>सफलता</lang>. <break time='300ms'/>. Say safalta to jump high!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "asafalta",
+      "is_review": false,
+      "prompt_ssml": "A wobbly block tower tumbles—time to rebuild! Your parrot whispers: Failure in Hindi is <lang xml:lang='hi-IN'>असफलता</lang>. <break time='300ms'/>. Say asafalta to grin and retry!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "anubhav",
+      "is_review": false,
+      "prompt_ssml": "A thick scrapbook glows with past adventures! Your parrot whispers: Experience in Hindi is <lang xml:lang='hi-IN'>अनुभव</lang>. <break time='300ms'/>. Say anubhav to flip a page!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "avsar",
+      "is_review": false,
+      "prompt_ssml": "A gleaming golden door pops open unexpectedly! Your parrot whispers: Opportunity in Hindi is <lang xml:lang='hi-IN'>अवसर</lang>. <break time='300ms'/>. Say avsar to step inside!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "lakshya",
+      "is_review": false,
+      "prompt_ssml": "A bright red bullseye gleams across the field! Your parrot whispers: Goal or target in Hindi is <lang xml:lang='hi-IN'>लक्ष्य</lang>. <break time='300ms'/>. Say lakshya to aim true!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "prerna",
+      "is_review": false,
+      "prompt_ssml": "A glowing spark jumps from a hero's story! Your parrot whispers: Inspiration in Hindi is <lang xml:lang='hi-IN'>प्रेरणा</lang>. <break time='300ms'/>. Say prerna to power up!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "ummeed",
+      "is_review": false,
+      "prompt_ssml": "A tiny green shoot peeks through winter frost! Your parrot whispers: Hope in Hindi is <lang xml:lang='hi-IN'>उम्मीद</lang>. <break time='300ms'/>. Say ummeed to warm it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "aatmvishwas",
+      "is_review": false,
+      "prompt_ssml": "You step up to the microphone standing tall! Your parrot whispers: Self-confidence in Hindi is <lang xml:lang='hi-IN'>आत्मविश्वास</lang>. <break time='300ms'/>. Say aatmvishwas to shine!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "yaadein",
+      "is_review": false,
+      "prompt_ssml": "Polaroids float softly around the starry dome! Your parrot whispers: Memories in Hindi is <lang xml:lang='hi-IN'>यादें</lang>. <break time='300ms'/>. Say yaadein to catch them!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "mehnat",
+      "prompt_ssml": "Recall Lock 1! Cheer on the ant climbing step by step—what is hard work in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with me...",
+      "choice_hint_ssml": "Try saying mehnat!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>मेहनत</lang>, mehnat! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "safalta",
+      "prompt_ssml": "Recall Lock 2! Burst confetti as the golden banner drops—say success in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with sa...",
+      "choice_hint_ssml": "Try saying safalta!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>सफलता</lang>, safalta! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "lakshya",
+      "prompt_ssml": "Recall Lock 3! Aim straight at the bright red bullseye—what is goal / target in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with la...",
+      "choice_hint_ssml": "Try saying lakshya!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>लक्ष्य</lang>, lakshya! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "aatmvishwas",
+      "prompt_ssml": "Recall Lock 4! Step up to the mic standing tall—say self-confidence in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with aa...",
+      "choice_hint_ssml": "Try saying aatmvishwas!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>आत्मविश्वास</lang>, aatmvishwas! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

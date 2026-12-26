@@ -1,0 +1,126 @@
+{
+  "short_id": "l7_s06",
+  "mode": "magic_doors",
+  "level": 7,
+  "title": "The Wild Landscapes Quest",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "jungle",
+      "is_review": false,
+      "prompt_ssml": "Towering trees wrap around your wooden trail! Your parrot whispers: Forest in Hindi is <lang xml:lang='hi-IN'>जंगल</lang>. <break time='300ms'/>. Say jungle to zip into the shade!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "registan",
+      "is_review": false,
+      "prompt_ssml": "Endless golden dunes shimmer under the sun! Your parrot whispers: Desert in Hindi is <lang xml:lang='hi-IN'>रेगिस्तान</lang>. <break time='300ms'/>. Say registan to grab your water!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "ghaati",
+      "is_review": false,
+      "prompt_ssml": "A deep green dip winds between two tall hills! Your parrot whispers: Valley in Hindi is <lang xml:lang='hi-IN'>घाटी</lang>. <break time='300ms'/>. Say ghaati to echo hello!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "maidaan",
+      "is_review": false,
+      "prompt_ssml": "A wide open field waits for a cricket match! Your parrot whispers: Plain or field in Hindi is <lang xml:lang='hi-IN'>मैदान</lang>. <break time='300ms'/>. Say maidaan to step up!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "dweep",
+      "is_review": false,
+      "prompt_ssml": "Sparkling waves surround a tiny sandy land! Your parrot whispers: Island in Hindi is <lang xml:lang='hi-IN'>द्वीप</lang>. <break time='300ms'/>. Say dweep to drop anchor!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "jheel",
+      "is_review": false,
+      "prompt_ssml": "A huge glassy pool reflects snowy peaks! Your parrot whispers: Lake in Hindi is <lang xml:lang='hi-IN'>झील</lang>. <break time='300ms'/>. Say jheel to row across!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "talaab",
+      "is_review": false,
+      "prompt_ssml": "Lily pads float on a quiet village basin! Your parrot whispers: Pond in Hindi is <lang xml:lang='hi-IN'>तालाब</lang>. <break time='300ms'/>. Say talaab to spot a frog!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "jharna",
+      "is_review": false,
+      "prompt_ssml": "Roaring silver ribbons tumble down a cliff! Your parrot whispers: Waterfall in Hindi is <lang xml:lang='hi-IN'>झरना</lang>. <break time='300ms'/>. Say jharna to feel the mist!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "khet",
+      "is_review": false,
+      "prompt_ssml": "Rows of green wheat sway in the breeze! Your parrot whispers: Farm or field in Hindi is <lang xml:lang='hi-IN'>खेत</lang>. <break time='300ms'/>. Say khet to wave to the farmer!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "fasal",
+      "is_review": false,
+      "prompt_ssml": "Golden grain stands tall and ready to harvest! Your parrot whispers: Crop in Hindi is <lang xml:lang='hi-IN'>फ़सल</lang>. <break time='300ms'/>. Say fasal to unlock the gate!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "ghaati",
+      "prompt_ssml": "Recall Lock 1! Step into the deep green dip between hills—what is valley in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with gh...",
+      "choice_hint_ssml": "Try saying ghaati!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>घाटी</lang>, ghaati! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "dweep",
+      "prompt_ssml": "Recall Lock 2! Drop anchor at the tiny land surrounded by sea—say island in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with dw...",
+      "choice_hint_ssml": "Try saying dweep!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>द्वीप</lang>, dweep! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "jheel",
+      "prompt_ssml": "Recall Lock 3! Row across the huge glassy pool—what is lake in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with jh...",
+      "choice_hint_ssml": "Try saying jheel!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>झील</lang>, jheel! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "jharna",
+      "prompt_ssml": "Recall Lock 4! Feel the mist under roaring silver ribbons—say waterfall in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with jh...",
+      "choice_hint_ssml": "Try saying jharna!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>झरना</lang>, jharna! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

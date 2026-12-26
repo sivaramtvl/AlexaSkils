@@ -1,0 +1,126 @@
+{
+  "short_id": "l6_s10",
+  "mode": "magic_doors",
+  "level": 6,
+  "title": "The Sky Bridge Numbers (32 to 42)",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "battees",
+      "is_review": false,
+      "prompt_ssml": "Thirty-two pearly clouds form a bridge! Your parrot whispers: Thirty-two in Hindi is <lang xml:lang='hi-IN'>बत्तीस</lang>. <break time='300ms'/>. Say battees to walk across!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "taintees",
+      "is_review": false,
+      "prompt_ssml": "Twin threes chime like silver bells! Your parrot whispers: Thirty-three in Hindi is <lang xml:lang='hi-IN'>तैंतीस</lang>. <break time='300ms'/>. Say taintees to bounce!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "chauntees",
+      "is_review": false,
+      "prompt_ssml": "Balloon thirty-four drifts past your shoulder! Your parrot whispers: Thirty-four in Hindi is <lang xml:lang='hi-IN'>चौंतीस</lang>. <break time='300ms'/>. Say chauntees to tap it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "paintees",
+      "is_review": false,
+      "prompt_ssml": "Star thirty-five bursts bright yellow! Your parrot whispers: Thirty-five in Hindi is <lang xml:lang='hi-IN'>पैंतीस</lang>. <break time='300ms'/>. Say paintees to zoom!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "chhattees",
+      "is_review": false,
+      "prompt_ssml": "Six times six unlocks the shiny wheel! Your parrot whispers: Thirty-six in Hindi is <lang xml:lang='hi-IN'>छत्तीस</lang>. <break time='300ms'/>. Say chhattees to spin!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "saintees",
+      "is_review": false,
+      "prompt_ssml": "Lantern thirty-seven glows over the moat! Your parrot whispers: Thirty-seven in Hindi is <lang xml:lang='hi-IN'>सैंतीस</lang>. <break time='300ms'/>. Say saintees to pass!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "adtees",
+      "is_review": false,
+      "prompt_ssml": "Step thirty-eight plays a trumpet note! Your parrot whispers: Thirty-eight in Hindi is <lang xml:lang='hi-IN'>अड़तीस</lang>. <break time='300ms'/>. Say adtees to march!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "untaalees",
+      "is_review": false,
+      "prompt_ssml": "One step before forty flashes red! Your parrot whispers: Thirty-nine in Hindi is <lang xml:lang='hi-IN'>उनतालीस</lang>. <break time='300ms'/>. Say untaalees to leap!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "iktaalees",
+      "is_review": false,
+      "prompt_ssml": "Step forty-one unlocks the sky castle! Your parrot whispers: Forty-one in Hindi is <lang xml:lang='hi-IN'>इकतालीस</lang>. <break time='300ms'/>. Say iktaalees to enter!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "baayaalees",
+      "is_review": false,
+      "prompt_ssml": "Forty-two golden confetti stars rain down! Your parrot whispers: Forty-two in Hindi is <lang xml:lang='hi-IN'>बयालीस</lang>. <break time='300ms'/>. Say baayaalees to finish!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "battees",
+      "prompt_ssml": "Recall Lock 1! Walk the thirty-two pearly clouds—what is thirty-two in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ba...",
+      "choice_hint_ssml": "Try saying battees!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>बत्तीस</lang>, battees! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "chhattees",
+      "prompt_ssml": "Recall Lock 2! Spin the six-times-six wheel—say thirty-six in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ch...",
+      "choice_hint_ssml": "Try saying chhattees!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>छत्तीस</lang>, chhattees! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "untaalees",
+      "prompt_ssml": "Recall Lock 3! Reach one step before forty—what is thirty-nine in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with un...",
+      "choice_hint_ssml": "Try saying untaalees!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>उनतालीस</lang>, untaalees! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "baayaalees",
+      "prompt_ssml": "Recall Lock 4! Finish with golden confetti—say forty-two in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ba...",
+      "choice_hint_ssml": "Try saying baayaalees!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>बयालीस</lang>, baayaalees! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

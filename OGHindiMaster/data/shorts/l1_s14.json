@@ -1,0 +1,126 @@
+{
+  "short_id": "l1_s14",
+  "mode": "magic_doors",
+  "level": 1,
+  "title": "The Echoing Canyon",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "bolo",
+      "is_review": true,
+      "prompt_ssml": "A friendly echo calls out across the ridge! Your parrot whispers: Speak in Hindi is <lang xml:lang='hi-IN'>बोलो</lang>. <break time='300ms'/> . Say bolo to start the echo game!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "kahan",
+      "is_review": true,
+      "prompt_ssml": "A giant clue hides inside a mossy cave! Your parrot whispers: Where in Hindi is <lang xml:lang='hi-IN'>कहाँ</lang>. <break time='300ms'/> . Say kahan to spot the entrance!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "daudna",
+      "is_review": true,
+      "prompt_ssml": "A tiny lizard scurries off a warm rock! Your parrot whispers: To run in Hindi is <lang xml:lang='hi-IN'>दौड़ना</lang>. <break time='300ms'/> . Say daudna to chase the shadow!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "sona",
+      "is_review": true,
+      "prompt_ssml": "A sleepy bear blocks the canyon tunnel! Your parrot whispers: To sleep in Hindi is <lang xml:lang='hi-IN'>सोना</lang>. <break time='300ms'/> . Say sona to sneak by softly!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "das",
+      "is_review": true,
+      "prompt_ssml": "The eagle asks how high you can count! Your parrot whispers: Ten in Hindi is <lang xml:lang='hi-IN'>दस</lang>. <break time='300ms'/> . Say das to lift the rope ladder!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "do",
+      "is_review": true,
+      "prompt_ssml": "Two canyon ledges need a plank! Your parrot whispers: Two in Hindi is <lang xml:lang='hi-IN'>दो</lang>. <break time='300ms'/> . Say do to lay the planks down!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "bada",
+      "is_review": true,
+      "prompt_ssml": "A glowing lantern swings over the gap! Your parrot whispers: Big in Hindi is <lang xml:lang='hi-IN'>बड़ा</lang>. <break time='300ms'/> . Say bada to widen the light!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "chhota",
+      "is_review": true,
+      "prompt_ssml": "A silver whistle sparkles near your boot! Your parrot whispers: Small in Hindi is <lang xml:lang='hi-IN'>छोटा</lang>. <break time='300ms'/> . Say chhota to tuck it away!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "kya",
+      "is_review": true,
+      "prompt_ssml": "You peeked over the ledge and saw the valley! Your parrot whispers: What in Hindi is <lang xml:lang='hi-IN'>क्या</lang>. <break time='300ms'/> . Say kya to read the signpost!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "kripya",
+      "is_review": true,
+      "prompt_ssml": "The canyon exit swings wide open! Your parrot whispers: Please in Hindi is <lang xml:lang='hi-IN'>कृपया</lang>. <break time='300ms'/> . Say kripya to step into the meadow!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "bolo",
+      "prompt_ssml": "Recall Lock 1! Start the echo game again—say speak in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with bo...",
+      "choice_hint_ssml": "Try saying bolo!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>बोलो</lang>, bolo! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "daudna",
+      "prompt_ssml": "Recall Lock 2! Sprint to beat the sunset—what is to run in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with da...",
+      "choice_hint_ssml": "Try saying daudna!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>दौड़ना</lang>, daudna! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "das",
+      "prompt_ssml": "Recall Lock 3! Count ten stepping stones—say ten in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with da...",
+      "choice_hint_ssml": "Try saying das!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>दस</lang>, das! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "kripya",
+      "prompt_ssml": "Recall Lock 4! Ask politely at the gate—what is please in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with krip...",
+      "choice_hint_ssml": "Try saying kripya!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>कृपया</lang>, kripya! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

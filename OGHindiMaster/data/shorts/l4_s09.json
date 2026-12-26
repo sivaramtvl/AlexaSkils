@@ -1,0 +1,126 @@
+{
+  "short_id": "l4_s09",
+  "mode": "magic_doors",
+  "level": 4,
+  "title": "The Logic Bridge",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "kyunki",
+      "is_review": false,
+      "prompt_ssml": "You carry an umbrella since clouds look dark! Your parrot whispers: Because in Hindi is <lang xml:lang='hi-IN'>क्योंकि</lang>. <break time='300ms'/>. Say kyunki to cross!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "isliye",
+      "is_review": false,
+      "prompt_ssml": "The mud is slippery, so you wear boots! Your parrot whispers: Therefore or so in Hindi is <lang xml:lang='hi-IN'>इसलिए</lang>. <break time='300ms'/>. Say isliye to stomp safely!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "agar",
+      "is_review": false,
+      "prompt_ssml": "A genie asks what happens when you clap! Your parrot whispers: If in Hindi is <lang xml:lang='hi-IN'>अगर</lang>. <break time='300ms'/>. Say agar to start the spell!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "toh",
+      "is_review": false,
+      "prompt_ssml": "The magic carpet waits for your signal! Your parrot whispers: Then in Hindi is <lang xml:lang='hi-IN'>तो</lang>. <break time='300ms'/>. Say toh to lift off!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "jab",
+      "is_review": false,
+      "prompt_ssml": "A bell rings at the moment the sun rises! Your parrot whispers: When in Hindi is <lang xml:lang='hi-IN'>जब</lang>. <break time='300ms'/>. Say jab to spot the chime!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "tab",
+      "is_review": false,
+      "prompt_ssml": "The dragon yawns at that exact second! Your parrot whispers: At that time in Hindi is <lang xml:lang='hi-IN'>तब</lang>. <break time='300ms'/>. Say tab to tiptoe past!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "phir",
+      "is_review": false,
+      "prompt_ssml": "The spinning top wobbles and starts anew! Your parrot whispers: Again in Hindi is <lang xml:lang='hi-IN'>फिर</lang>. <break time='300ms'/>. Say phir to spin it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "abhi",
+      "is_review": false,
+      "prompt_ssml": "The countdown blinks zero this very second! Your parrot whispers: Right now in Hindi is <lang xml:lang='hi-IN'>अभी</lang>. <break time='300ms'/>. Say abhi to press launch!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "hamesha",
+      "is_review": false,
+      "prompt_ssml": "A loyal lighthouse shines every single night! Your parrot whispers: Always in Hindi is <lang xml:lang='hi-IN'>हमेशा</lang>. <break time='300ms'/>. Say hamesha to steer safely!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "kabhi",
+      "is_review": false,
+      "prompt_ssml": "A shooting star visits once in a while! Your parrot whispers: Sometimes in Hindi is <lang xml:lang='hi-IN'>कभी</lang>. <break time='300ms'/>. Say kabhi to make a wish!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "kyunki",
+      "prompt_ssml": "Recall Lock 1! Explain why you brought an umbrella—what is because in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ky...",
+      "choice_hint_ssml": "Try saying kyunki!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>क्योंकि</lang>, kyunki! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "abhi",
+      "prompt_ssml": "Recall Lock 2! Press the launch button this instant—say right now in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ab...",
+      "choice_hint_ssml": "Try saying abhi!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>अभी</lang>, abhi! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "hamesha",
+      "prompt_ssml": "Recall Lock 3! A lighthouse shines every single night—what is always in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ha...",
+      "choice_hint_ssml": "Try saying hamesha!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>हमेशा</lang>, hamesha! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "phir",
+      "prompt_ssml": "Recall Lock 4! Spin the wobbling top once more—say again in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ph...",
+      "choice_hint_ssml": "Try saying phir!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>फिर</lang>, phir! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

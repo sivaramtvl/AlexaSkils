@@ -1,0 +1,126 @@
+{
+  "short_id": "l1_s11",
+  "mode": "magic_doors",
+  "level": 1,
+  "title": "The Royal Family Banner",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "ka",
+      "is_review": false,
+      "prompt_ssml": "A shield shows the crown of the king! Your parrot whispers: Of (for boy/singular) in Hindi is <lang xml:lang='hi-IN'>का</lang>. <break time='300ms'/>. Say ka to polish the shield!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "ki",
+      "is_review": false,
+      "prompt_ssml": "A velvet ribbon marks the queen's book! Your parrot whispers: Of (for girl/feminine) in Hindi is <lang xml:lang='hi-IN'>की</lang>. <break time='300ms'/>. Say ki to tie the bow!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "ke",
+      "is_review": false,
+      "prompt_ssml": "Three bells chime on the knights' horses! Your parrot whispers: Of (for plural) in Hindi is <lang xml:lang='hi-IN'>के</lang>. <break time='300ms'/>. Say ke to sound the fanfare!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "dekho",
+      "is_review": true,
+      "prompt_ssml": "The banner waves over the tall castle! Your parrot whispers: Look in Hindi is <lang xml:lang='hi-IN'>देखो</lang>. <break time='300ms'/> . Say dekho to admire it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "bada",
+      "is_review": false,
+      "prompt_ssml": "A tiny door sits next to the giant gate! Your parrot whispers: Big in Hindi is <lang xml:lang='hi-IN'>बड़ा</lang>. <break time='300ms'/>. Say bada to push the giant door!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "chhota",
+      "is_review": false,
+      "prompt_ssml": "A pocket-sized mouse unlocks a tiny latch! Your parrot whispers: Small in Hindi is <lang xml:lang='hi-IN'>छोटा</lang>. <break time='300ms'/>. Say chhota to crawl through!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "naya",
+      "is_review": false,
+      "prompt_ssml": "A brand-new shiny bicycle sparkles ahead! Your parrot whispers: New in Hindi is <lang xml:lang='hi-IN'>नया</lang>. <break time='300ms'/>. Say naya to ride fast!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "purana",
+      "is_review": false,
+      "prompt_ssml": "A dusty wooden chest creaks open! Your parrot whispers: Old in Hindi is <lang xml:lang='hi-IN'>पुराना</lang>. <break time='300ms'/>. Say purana to lift the lid!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "aana",
+      "is_review": true,
+      "prompt_ssml": "The sun warms up a rocky hill! Your parrot whispers: To come in Hindi is <lang xml:lang='hi-IN'>आना</lang>. <break time='300ms'/> . Say aana to call your team!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "dhanyavaad",
+      "is_review": true,
+      "prompt_ssml": "A royal trumpet plays the victory song! Your parrot whispers: Thank you in Hindi is <lang xml:lang='hi-IN'>धन्यवाद</lang>. <break time='300ms'/> . Say dhanyavaad to finish!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "bada",
+      "prompt_ssml": "Recall Lock 1! A giant elephant steps out—what is big in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ba...",
+      "choice_hint_ssml": "Try saying bada!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>बड़ा</lang>, bada! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "chhota",
+      "prompt_ssml": "Recall Lock 2! A tiny ant marches past—say small in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ch...",
+      "choice_hint_ssml": "Try saying chhota!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>छोटा</lang>, chhota! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "naya",
+      "prompt_ssml": "Recall Lock 3! You unbox fresh sneakers—what is new in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with na...",
+      "choice_hint_ssml": "Try saying naya!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>नया</lang>, naya! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "purana",
+      "prompt_ssml": "Recall Lock 4! An ancient map unrolls—say old in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with pu...",
+      "choice_hint_ssml": "Try saying purana!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>पुराना</lang>, purana! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

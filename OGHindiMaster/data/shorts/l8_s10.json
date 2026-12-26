@@ -1,0 +1,126 @@
+{
+  "short_id": "l8_s10",
+  "mode": "magic_doors",
+  "level": 8,
+  "title": "The Newsroom & Signal Tower",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "akhbaar",
+      "is_review": false,
+      "prompt_ssml": "A folded morning paper lands on the porch! Your parrot whispers: Newspaper in Hindi is <lang xml:lang='hi-IN'>अख़बार</lang>. <break time='300ms'/>. Say akhbaar to read!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "patrika",
+      "is_review": false,
+      "prompt_ssml": "A glossy booklet bursts with science pics! Your parrot whispers: Magazine in Hindi is <lang xml:lang='hi-IN'>पत्रिका</lang>. <break time='300ms'/>. Say patrika to flip!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "prasaaran",
+      "is_review": false,
+      "prompt_ssml": "A tall antenna beams a show nationwide! Your parrot whispers: Broadcast in Hindi is <lang xml:lang='hi-IN'>प्रसारण</lang>. <break time='300ms'/>. Say prasaaran to tune in!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "ghoshna",
+      "is_review": false,
+      "prompt_ssml": "A loudspeaker shares exciting festival news! Your parrot whispers: Announcement in Hindi is <lang xml:lang='hi-IN'>घोषणा</lang>. <break time='300ms'/>. Say ghoshna to listen!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "sampark",
+      "is_review": false,
+      "prompt_ssml": "Tap the directory to reach your buddy! Your parrot whispers: Contact in Hindi is <lang xml:lang='hi-IN'>संपर्क</lang>. <break time='300ms'/>. Say sampark to wave!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "pata",
+      "is_review": false,
+      "prompt_ssml": "Write the street and city on the tag! Your parrot whispers: Address in Hindi is <lang xml:lang='hi-IN'>पता</lang>. <break time='300ms'/>. Say pata to label it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "chhapaai",
+      "is_review": false,
+      "prompt_ssml": "Whirring rollers ink crisp fresh pages! Your parrot whispers: Printing in Hindi is <lang xml:lang='hi-IN'>छपाई</lang>. <break time='300ms'/>. Say chhapaai to watch!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "record",
+      "is_review": false,
+      "prompt_ssml": "A shiny disc stores the winning lap time! Your parrot whispers: Record in Hindi is <lang xml:lang='hi-IN'>रिकॉर्ड</lang>. <break time='300ms'/>. Say record to save!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "suraksha_taala",
+      "is_review": false,
+      "prompt_ssml": "Guard your secret vault with magic digits! Your parrot whispers: Password in Hindi is <lang xml:lang='hi-IN'>पासवर्ड</lang>. <break time='300ms'/>. Say suraksha-taala to lock!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "jodne_wala",
+      "is_review": false,
+      "prompt_ssml": "Plug in the cord to boost the battery! Your parrot whispers: Charger in Hindi is <lang xml:lang='hi-IN'>चार्जर</lang>. <break time='300ms'/>. Say jodne wala to power up!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "akhbaar",
+      "prompt_ssml": "Recall Lock 1! Read morning headlines on the porch—what is newspaper in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ak...",
+      "choice_hint_ssml": "Try saying akhbaar!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>अख़बार</lang>, akhbaar! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "pata",
+      "prompt_ssml": "Recall Lock 2! Write your street and city clearly—say address in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with pa...",
+      "choice_hint_ssml": "Try saying pata!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>पता</lang>, pata! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "suraksha_taala",
+      "prompt_ssml": "Recall Lock 3! Guard the vault with secret digits—what is password in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with su...",
+      "choice_hint_ssml": "Try saying suraksha-taala!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>पासवर्ड</lang>, suraksha-taala! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "jodne_wala",
+      "prompt_ssml": "Recall Lock 4! Boost your empty battery cord—say charger in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with jo...",
+      "choice_hint_ssml": "Try saying jodne wala!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>चार्जर</lang>, jodne wala! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

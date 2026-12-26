@@ -1,0 +1,126 @@
+{
+  "short_id": "l7_s11",
+  "mode": "magic_doors",
+  "level": 7,
+  "title": "The Green Planet Lab",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "prakriti",
+      "is_review": false,
+      "prompt_ssml": "Trees, rivers, and birds glow in harmony! Your parrot whispers: Nature in Hindi is <lang xml:lang='hi-IN'>प्रकृति</lang>. <break time='300ms'/>. Say prakriti to salute!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "paryaavaran",
+      "is_review": false,
+      "prompt_ssml": "A clean leafy dome protects the valley! Your parrot whispers: Environment in Hindi is <lang xml:lang='hi-IN'>पर्यावरण</lang>. <break time='300ms'/>. Say paryaavaran to guard it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "pradooshan",
+      "is_review": false,
+      "prompt_ssml": "Smoky clouds try to dim the sunshine! Your parrot whispers: Pollution in Hindi is <lang xml:lang='hi-IN'>प्रदूषण</lang>. <break time='300ms'/>. Say pradooshan to clear them!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "oorja",
+      "is_review": false,
+      "prompt_ssml": "Spinning windmills power the bright bulbs! Your parrot whispers: Energy in Hindi is <lang xml:lang='hi-IN'>ऊर्जा</lang>. <break time='300ms'/>. Say oorja to charge up!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "chumbak",
+      "is_review": false,
+      "prompt_ssml": "Snap! Two metal bars zoom right together! Your parrot whispers: Magnet in Hindi is <lang xml:lang='hi-IN'>चुंबक</lang>. <break time='300ms'/>. Say chumbak to pull the key!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "taar",
+      "is_review": false,
+      "prompt_ssml": "A copper coil bridges the blinking circuit! Your parrot whispers: Wire in Hindi is <lang xml:lang='hi-IN'>तार</lang>. <break time='300ms'/>. Say taar to connect it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "swaas",
+      "is_review": false,
+      "prompt_ssml": "Take a deep calm gulp of fresh mountain air! Your parrot whispers: Breath in Hindi is <lang xml:lang='hi-IN'>श्वास</lang>. <break time='300ms'/>. Say swaas to relax!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "oxygen",
+      "is_review": false,
+      "prompt_ssml": "Trees gift the fresh air we inhale! Your parrot whispers: Oxygen in Hindi is <lang xml:lang='hi-IN'>ऑक्सीजन</lang>. <break time='300ms'/>. Say oxygen to power up!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "gas",
+      "is_review": false,
+      "prompt_ssml": "Invisible fizz lifts the bright floating balloon! Your parrot whispers: Gas in Hindi is <lang xml:lang='hi-IN'>गैस</lang>. <break time='300ms'/>. Say gas to rise!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "taral",
+      "is_review": false,
+      "prompt_ssml": "Cool blue juice pours smoothly from the jug! Your parrot whispers: Liquid in Hindi is <lang xml:lang='hi-IN'>तरल</lang>. <break time='300ms'/>. Say taral to fill the flask!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "pradooshan",
+      "prompt_ssml": "Recall Lock 1! Clear smoky clouds dimming the sky—what is pollution in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with pr...",
+      "choice_hint_ssml": "Try saying pradooshan!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>प्रदूषण</lang>, pradooshan! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "oorja",
+      "prompt_ssml": "Recall Lock 2! Charge bulbs with spinning windmills—say energy in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with oo...",
+      "choice_hint_ssml": "Try saying oorja!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>ऊर्जा</lang>, oorja! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "chumbak",
+      "prompt_ssml": "Recall Lock 3! Pull the steel key with invisible force—what is magnet in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ch...",
+      "choice_hint_ssml": "Try saying chumbak!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>चुंबक</lang>, chumbak! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "taral",
+      "prompt_ssml": "Recall Lock 4! Pour the cool blue juice from the jug—say liquid in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ta...",
+      "choice_hint_ssml": "Try saying taral!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>तरल</lang>, taral! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

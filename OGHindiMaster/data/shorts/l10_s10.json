@@ -1,0 +1,126 @@
+{
+  "short_id": "l10_s10",
+  "mode": "magic_doors",
+  "level": 10,
+  "title": "The Time & Growth Chamber",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "vartamaan",
+      "is_review": false,
+      "prompt_ssml": "Enjoy the bright moment right in front of you! Your parrot whispers: Present time in Hindi is <lang xml:lang='hi-IN'>वर्तमान</lang>. <break time='300ms'/>. Say vartamaan to step in!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "ateet",
+      "is_review": false,
+      "prompt_ssml": "Dusty scrolls echo days long ago! Your parrot whispers: Past in Hindi is <lang xml:lang='hi-IN'>अतीत</lang>. <break time='300ms'/>. Say ateet to read!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "aadat",
+      "is_review": false,
+      "prompt_ssml": "Brushing teeth every night builds a great routine! Your parrot whispers: Habit in Hindi is <lang xml:lang='hi-IN'>आदत</lang>. <break time='300ms'/>. Say aadat to lock it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "kshamta",
+      "is_review": false,
+      "prompt_ssml": "Your super brain can learn anything you try! Your parrot whispers: Capability in Hindi is <lang xml:lang='hi-IN'>क्षमता</lang>. <break time='300ms'/>. Say kshamta to glow!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "sudhaar",
+      "is_review": false,
+      "prompt_ssml": "Each practice turn makes your Hindi sharper! Your parrot whispers: Improvement in Hindi is <lang xml:lang='hi-IN'>सुधार</lang>. <break time='300ms'/>. Say sudhaar to celebrate!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "rukawat",
+      "is_review": false,
+      "prompt_ssml": "A fallen branch sits across the dirt trail! Your parrot whispers: Obstacle in Hindi is <lang xml:lang='hi-IN'>रुकावट</lang>. <break time='300ms'/>. Say rukawat to hop over!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "paristhiti",
+      "is_review": false,
+      "prompt_ssml": "Stay cool and clever whatever pops up! Your parrot whispers: Situation in Hindi is <lang xml:lang='hi-IN'>परिस्थिति</lang>. <break time='300ms'/>. Say paristhiti to adapt!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "sambhaavna",
+      "is_review": false,
+      "prompt_ssml": "Rain clouds hint at a chance of puddles! Your parrot whispers: Possibility in Hindi is <lang xml:lang='hi-IN'>संभावना</lang>. <break time='300ms'/>. Say sambhaavna to pack boots!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "parichay",
+      "is_review": false,
+      "prompt_ssml": "Shake hands and share your name warmly! Your parrot whispers: Introduction in Hindi is <lang xml:lang='hi-IN'>परिचय</lang>. <break time='300ms'/>. Say parichay to start!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "nishkarsh",
+      "is_review": false,
+      "prompt_ssml": "Tie every clue together into the final answer! Your parrot whispers: Conclusion in Hindi is <lang xml:lang='hi-IN'>निष्कर्ष</lang>. <break time='300ms'/>. Say nishkarsh to win!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "aadat",
+      "prompt_ssml": "Recall Lock 1! Build a smart nightly brushing routine—what is habit in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with aa...",
+      "choice_hint_ssml": "Try saying aadat!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>आदत</lang>, aadat! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "sudhaar",
+      "prompt_ssml": "Recall Lock 2! Celebrate getting sharper every day—say improvement in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with su...",
+      "choice_hint_ssml": "Try saying sudhaar!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>सुधार</lang>, sudhaar! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "rukawat",
+      "prompt_ssml": "Recall Lock 3! Hop over the branch blocking the trail—what is obstacle in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ru...",
+      "choice_hint_ssml": "Try saying rukawat!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>रुकावट</lang>, rukawat! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "nishkarsh",
+      "prompt_ssml": "Recall Lock 4! Wrap up every clue into the final answer—say conclusion in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ni...",
+      "choice_hint_ssml": "Try saying nishkarsh!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>निष्कर्ष</lang>, nishkarsh! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

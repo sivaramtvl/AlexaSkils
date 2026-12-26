@@ -1,0 +1,126 @@
+{
+  "short_id": "l3_s11",
+  "mode": "magic_doors",
+  "level": 3,
+  "title": "The Action Obstacle Course",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "koodna",
+      "is_review": false,
+      "prompt_ssml": "A wide mud puddle blocks the lane! Your parrot whispers: To jump in Hindi is <lang xml:lang='hi-IN'>कूदना</lang>. <break time='300ms'/>. Say koodna to spring over!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "uchhalna",
+      "is_review": false,
+      "prompt_ssml": "A giant trampoline waits in the courtyard! Your parrot whispers: To bounce in Hindi is <lang xml:lang='hi-IN'>उछलना</lang>. <break time='300ms'/>. Say uchhalna to soar up!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "tairna",
+      "is_review": false,
+      "prompt_ssml": "Cool blue water fills the moat ahead! Your parrot whispers: To swim in Hindi is <lang xml:lang='hi-IN'>तैरना</lang>. <break time='300ms'/>. Say tairna to splash across!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "udna",
+      "is_review": false,
+      "prompt_ssml": "Feathered wings sprout on your backpack! Your parrot whispers: To fly in Hindi is <lang xml:lang='hi-IN'>उड़ना</lang>. <break time='300ms'/>. Say udna to lift off!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "chadhna",
+      "is_review": false,
+      "prompt_ssml": "A knotted rope hangs down the cliff! Your parrot whispers: To climb in Hindi is <lang xml:lang='hi-IN'>चढ़ना</lang>. <break time='300ms'/>. Say chadhna to reach the top!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "utarna",
+      "is_review": false,
+      "prompt_ssml": "A smooth slide drops down to the meadow! Your parrot whispers: To climb down in Hindi is <lang xml:lang='hi-IN'>उतरना</lang>. <break time='300ms'/>. Say utarna to whoosh down!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "girna",
+      "is_review": false,
+      "prompt_ssml": "Watch out for a sneaky banana peel! Your parrot whispers: To fall in Hindi is <lang xml:lang='hi-IN'>गिरना</lang>. <break time='300ms'/>. Say girna to catch your balance!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "bhaagna",
+      "is_review": false,
+      "prompt_ssml": "A goofy goose chases after your hat! Your parrot whispers: To run away in Hindi is <lang xml:lang='hi-IN'>भागना</lang>. <break time='300ms'/>. Say bhaagna to sprint!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "rukna",
+      "is_review": false,
+      "prompt_ssml": "A glowing red circle flashes on the floor! Your parrot whispers: To stop in Hindi is <lang xml:lang='hi-IN'>रुकना</lang>. <break time='300ms'/>. Say rukna to freeze!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "ghoomna",
+      "is_review": false,
+      "prompt_ssml": "A giant merry-go-round spins in the square! Your parrot whispers: To spin in Hindi is <lang xml:lang='hi-IN'>घूमना</lang>. <break time='300ms'/>. Say ghoomna to hop on!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "koodna",
+      "prompt_ssml": "Recall Lock 1! Spring over the wide puddle—what is to jump in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ko...",
+      "choice_hint_ssml": "Try saying koodna!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>कूदना</lang>, koodna! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "tairna",
+      "prompt_ssml": "Recall Lock 2! Splash across the cool moat—say to swim in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ta...",
+      "choice_hint_ssml": "Try saying tairna!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>तैरना</lang>, tairna! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "udna",
+      "prompt_ssml": "Recall Lock 3! Soar with feathered wings—what is to fly in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ud...",
+      "choice_hint_ssml": "Try saying udna!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>उड़ना</lang>, udna! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "rukna",
+      "prompt_ssml": "Recall Lock 4! Freeze on the glowing red circle—say to stop in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ru...",
+      "choice_hint_ssml": "Try saying rukna!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>रुकना</lang>, rukna! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

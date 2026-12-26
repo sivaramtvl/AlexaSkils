@@ -1,0 +1,126 @@
+{
+  "short_id": "l7_s13",
+  "mode": "magic_doors",
+  "level": 7,
+  "title": "The Wild World Relay (Review)",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "titli",
+      "is_review": true,
+      "prompt_ssml": "Follow painted wings into the forest! Your parrot whispers: Butterfly in Hindi is <lang xml:lang='hi-IN'>तितली</lang>. <break time='300ms'/> . Say titli to begin!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "mendhak",
+      "is_review": true,
+      "prompt_ssml": "A green hopper guards the lily pad! Your parrot whispers: Frog in Hindi is <lang xml:lang='hi-IN'>मेंढक</lang>. <break time='300ms'/> . Say mendhak to bounce!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "magarmachh",
+      "is_review": true,
+      "prompt_ssml": "Steer clear of the bumpy swamp snout! Your parrot whispers: Crocodile in Hindi is <lang xml:lang='hi-IN'>मगरमच्छ</lang>. <break time='300ms'/> . Say magarmachh to paddle!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "ullu",
+      "is_review": true,
+      "prompt_ssml": "Spot big wise eyes blinking at night! Your parrot whispers: Owl in Hindi is <lang xml:lang='hi-IN'>उल्लू</lang>. <break time='300ms'/> . Say ullu to listen!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "oont",
+      "is_review": true,
+      "prompt_ssml": "Hop on across the golden dunes! Your parrot whispers: Camel in Hindi is <lang xml:lang='hi-IN'>ऊँट</lang>. <break time='300ms'/> . Say oont to march!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "beej",
+      "is_review": true,
+      "prompt_ssml": "Plant a tiny oak treasure in soil! Your parrot whispers: Seed in Hindi is <lang xml:lang='hi-IN'>बीज</lang>. <break time='300ms'/> . Say beej to grow!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "jheel",
+      "is_review": true,
+      "prompt_ssml": "Row across the glassy blue basin! Your parrot whispers: Lake in Hindi is <lang xml:lang='hi-IN'>झील</lang>. <break time='300ms'/> . Say jheel to cross!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "jharna",
+      "is_review": true,
+      "prompt_ssml": "Feel cool mist from tumbling silver water! Your parrot whispers: Waterfall in Hindi is <lang xml:lang='hi-IN'>झरना</lang>. <break time='300ms'/> . Say jharna to splash!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "indradhanush",
+      "is_review": true,
+      "prompt_ssml": "Spot seven bright colors after rain! Your parrot whispers: Rainbow in Hindi is <lang xml:lang='hi-IN'>इंद्रधनुष</lang>. <break time='300ms'/> . Say indradhanush to cheer!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "prithvi",
+      "is_review": true,
+      "prompt_ssml": "Spin gently above our blue-green marble! Your parrot whispers: Earth in Hindi is <lang xml:lang='hi-IN'>पृथ्वी</lang>. <break time='300ms'/> . Say prithvi to finish!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "titli",
+      "prompt_ssml": "Recall Lock 1! Chase painted fluttering wings—what is butterfly in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ti...",
+      "choice_hint_ssml": "Try saying titli!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>तितली</lang>, titli! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "oont",
+      "prompt_ssml": "Recall Lock 2! Cross golden dunes high on a bumpy back—say camel in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with oo...",
+      "choice_hint_ssml": "Try saying oont!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>ऊँट</lang>, oont! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "jharna",
+      "prompt_ssml": "Recall Lock 3! Splash in mist from a silver cliff—what is waterfall in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with jh...",
+      "choice_hint_ssml": "Try saying jharna!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>झरना</lang>, jharna! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "indradhanush",
+      "prompt_ssml": "Recall Lock 4! Admire seven arches after rain—say rainbow in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with in...",
+      "choice_hint_ssml": "Try saying indradhanush!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>इंद्रधनुष</lang>, indradhanush! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

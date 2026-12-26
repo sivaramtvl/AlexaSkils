@@ -1,0 +1,126 @@
+{
+  "short_id": "l7_s02",
+  "mode": "magic_doors",
+  "level": 7,
+  "title": "The Deep Sea & Reef Mission",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "magarmachh",
+      "is_review": false,
+      "prompt_ssml": "A giant bumpy snout peeks out of the swamp! Your parrot whispers: Crocodile in Hindi is <lang xml:lang='hi-IN'>मगरमच्छ</lang>. <break time='300ms'/>. Say magarmachh to steer away!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "chhipkali",
+      "is_review": false,
+      "prompt_ssml": "A tiny wall climber darts behind the lantern! Your parrot whispers: Lizard in Hindi is <lang xml:lang='hi-IN'>छिपकली</lang>. <break time='300ms'/>. Say chhipkali to spot its tail!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "kekda",
+      "is_review": false,
+      "prompt_ssml": "Click-clack! Sideways claws guard the shell cave! Your parrot whispers: Crab in Hindi is <lang xml:lang='hi-IN'>केकड़ा</lang>. <break time='300ms'/>. Say kekda to tiptoe past!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "ghongha",
+      "is_review": false,
+      "prompt_ssml": "A tiny spiral house glides slowly over a leaf! Your parrot whispers: Snail in Hindi is <lang xml:lang='hi-IN'>घोंघा</lang>. <break time='300ms'/>. Say ghongha to trace its trail!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "jhinga",
+      "is_review": false,
+      "prompt_ssml": "A zippy pink swimmer flicks through seaweed! Your parrot whispers: Prawn or shrimp in Hindi is <lang xml:lang='hi-IN'>झींगा</lang>. <break time='300ms'/>. Say jhinga to spot it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "whale",
+      "is_review": false,
+      "prompt_ssml": "A giant gentle spout sprays water like a fountain! Your parrot whispers: Whale in Hindi is <lang xml:lang='hi-IN'>व्हेल</lang>. <break time='300ms'/>. Say whale to ride the wave!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "shaaark",
+      "is_review": false,
+      "prompt_ssml": "A tall gray fin slices past the reef arch! Your parrot whispers: Shark in Hindi is <lang xml:lang='hi-IN'>शार्क</lang>. <break time='300ms'/>. Say shaaark to swim faster!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "samundri_ghoda",
+      "is_review": false,
+      "prompt_ssml": "A tiny curled swimmer clings to coral grass! Your parrot whispers: Seahorse in Hindi is <lang xml:lang='hi-IN'>समुद्री घोड़ा</lang>. <break time='300ms'/>. Say samundri ghoda to say hi!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "jugnu",
+      "is_review": false,
+      "prompt_ssml": "A twinkling golden beetle lights up the dark! Your parrot whispers: Firefly in Hindi is <lang xml:lang='hi-IN'>जुगनू</lang>. <break time='300ms'/>. Say jugnu to catch its glow!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "bichchhoo",
+      "is_review": false,
+      "prompt_ssml": "A curling tail waits under a desert rock! Your parrot whispers: Scorpion in Hindi is <lang xml:lang='hi-IN'>बिच्छू</lang>. <break time='300ms'/>. Say bichchhoo to step back safely!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "magarmachh",
+      "prompt_ssml": "Recall Lock 1! Steer clear of the bumpy swamp snout—what is crocodile in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ma...",
+      "choice_hint_ssml": "Try saying magarmachh!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>मगरमच्छ</lang>, magarmachh! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "kekda",
+      "prompt_ssml": "Recall Lock 2! Dodge the sideways clicking claws—say crab in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ke...",
+      "choice_hint_ssml": "Try saying kekda!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>केकड़ा</lang>, kekda! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "jugnu",
+      "prompt_ssml": "Recall Lock 3! Follow the twinkling golden glow—what is firefly in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ju...",
+      "choice_hint_ssml": "Try saying jugnu!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>जुगनू</lang>, jugnu! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "samundri_ghoda",
+      "prompt_ssml": "Recall Lock 4! Spot the tiny curled coral swimmer—say seahorse in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with sa...",
+      "choice_hint_ssml": "Try saying samundri ghoda!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>समुद्री घोड़ा</lang>, samundri ghoda! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

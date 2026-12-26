@@ -1,0 +1,126 @@
+{
+  "short_id": "l2_s07",
+  "mode": "magic_doors",
+  "level": 2,
+  "title": "The Robot Repair Lab",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "sir",
+      "is_review": false,
+      "prompt_ssml": "The robot's top dome keeps wobbling! Your parrot whispers: Head in Hindi is <lang xml:lang='hi-IN'>सिर</lang>. <break time='300ms'/>. Say sir to tighten the screw!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "baal",
+      "is_review": false,
+      "prompt_ssml": "Wild silver strands stick straight up! Your parrot whispers: Hair in Hindi is <lang xml:lang='hi-IN'>बाल</lang>. <break time='300ms'/>. Say baal to comb them flat!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "aankh",
+      "is_review": false,
+      "prompt_ssml": "One blinking blue lens stays shut! Your parrot whispers: Eye in Hindi is <lang xml:lang='hi-IN'>आँख</lang>. <break time='300ms'/>. Say aankh to switch it on!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "kaan",
+      "is_review": false,
+      "prompt_ssml": "A shiny dish helps the robot hear whispers! Your parrot whispers: Ear in Hindi is <lang xml:lang='hi-IN'>कान</lang>. <break time='300ms'/>. Say kaan to tune it in!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "naak",
+      "is_review": false,
+      "prompt_ssml": "A red button sits in the middle of its face! Your parrot whispers: Nose in Hindi is <lang xml:lang='hi-IN'>नाक</lang>. <break time='300ms'/>. Say naak to beep it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "munh",
+      "is_review": false,
+      "prompt_ssml": "The robot's speaker grille clicks open! Your parrot whispers: Mouth in Hindi is <lang xml:lang='hi-IN'>मुँह</lang>. <break time='300ms'/>. Say munh to let it say hello!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "daant",
+      "is_review": false,
+      "prompt_ssml": "Twenty tiny white tiles gleam inside! Your parrot whispers: Tooth in Hindi is <lang xml:lang='hi-IN'>दाँत</lang>. <break time='300ms'/>. Say daant to polish them!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "jeebh",
+      "is_review": false,
+      "prompt_ssml": "A playful sensor pops out for a taste test! Your parrot whispers: Tongue in Hindi is <lang xml:lang='hi-IN'>जीभ</lang>. <break time='300ms'/>. Say jeebh to test it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "gardan",
+      "is_review": false,
+      "prompt_ssml": "A swivel ring turns the dome left and right! Your parrot whispers: Neck in Hindi is <lang xml:lang='hi-IN'>गर्दन</lang>. <break time='300ms'/>. Say gardan to oil the ring!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "kandha",
+      "is_review": false,
+      "prompt_ssml": "A sturdy hinge lifts the jetpack straps! Your parrot whispers: Shoulder in Hindi is <lang xml:lang='hi-IN'>कंधा</lang>. <break time='300ms'/>. Say kandha to lock it in!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "aankh",
+      "prompt_ssml": "Recall Lock 1! Fix the blinking blue lens—what is eye in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with aa...",
+      "choice_hint_ssml": "Try saying aankh!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>आँख</lang>, aankh! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "kaan",
+      "prompt_ssml": "Recall Lock 2! Tune the listening dish—say ear in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ka...",
+      "choice_hint_ssml": "Try saying kaan!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>कान</lang>, kaan! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "naak",
+      "prompt_ssml": "Recall Lock 3! Beep the red button—what is nose in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with na...",
+      "choice_hint_ssml": "Try saying naak!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>नाक</lang>, naak! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "daant",
+      "prompt_ssml": "Recall Lock 4! Polish the white smile tiles—say tooth in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with da...",
+      "choice_hint_ssml": "Try saying daant!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>दाँत</lang>, daant! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

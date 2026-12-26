@@ -1,0 +1,1616 @@
+[
+  {
+    "num": 1081,
+    "id": "azaadi",
+    "level": 10,
+    "transliteration": "azaadi",
+    "devanagari": "आज़ादी",
+    "meaning": "freedom",
+    "accepted_phonetics": [
+      "azaadi",
+      "azadi",
+      "आज़ादी"
+    ],
+    "hint": "Starts with az..."
+  },
+  {
+    "num": 1082,
+    "id": "shaanti",
+    "level": 10,
+    "transliteration": "shaanti",
+    "devanagari": "शांति",
+    "meaning": "peace",
+    "accepted_phonetics": [
+      "shaanti",
+      "shanti",
+      "शांति"
+    ],
+    "hint": "Starts with sh..."
+  },
+  {
+    "num": 1083,
+    "id": "ekta",
+    "level": 10,
+    "transliteration": "ekta",
+    "devanagari": "एकता",
+    "meaning": "unity",
+    "accepted_phonetics": [
+      "ekta",
+      "एकता"
+    ],
+    "hint": "Starts with ek..."
+  },
+  {
+    "num": 1084,
+    "id": "sammaan",
+    "level": 10,
+    "transliteration": "sammaan",
+    "devanagari": "सम्मान",
+    "meaning": "respect",
+    "accepted_phonetics": [
+      "sammaan",
+      "samman",
+      "सम्मान"
+    ],
+    "hint": "Starts with sa..."
+  },
+  {
+    "num": 1085,
+    "id": "nyay",
+    "level": 10,
+    "transliteration": "nyay",
+    "devanagari": "न्याय",
+    "meaning": "justice",
+    "accepted_phonetics": [
+      "nyay",
+      "न्याय"
+    ],
+    "hint": "Starts with ny..."
+  },
+  {
+    "num": 1086,
+    "id": "kartavya",
+    "level": 10,
+    "transliteration": "kartavya",
+    "devanagari": "कर्तव्य",
+    "meaning": "duty",
+    "accepted_phonetics": [
+      "kartavya",
+      "कर्तव्य"
+    ],
+    "hint": "Starts with ka..."
+  },
+  {
+    "num": 1087,
+    "id": "adhikaar",
+    "level": 10,
+    "transliteration": "adhikaar",
+    "devanagari": "अधिकार",
+    "meaning": "right (entitlement)",
+    "accepted_phonetics": [
+      "adhikaar",
+      "adhikar",
+      "अधिकार"
+    ],
+    "hint": "Starts with ad..."
+  },
+  {
+    "num": 1088,
+    "id": "zimmedari",
+    "level": 10,
+    "transliteration": "zimmedari",
+    "devanagari": "ज़िम्मेदारी",
+    "meaning": "responsibility",
+    "accepted_phonetics": [
+      "zimmedari",
+      "ज़िम्मेदारी"
+    ],
+    "hint": "Starts with zi..."
+  },
+  {
+    "num": 1089,
+    "id": "sanyam",
+    "level": 10,
+    "transliteration": "sanyam",
+    "devanagari": "संयम",
+    "meaning": "patience / self-control",
+    "accepted_phonetics": [
+      "sanyam",
+      "संयम"
+    ],
+    "hint": "Starts with sa..."
+  },
+  {
+    "num": 1090,
+    "id": "dhairy",
+    "level": 10,
+    "transliteration": "dhairy",
+    "devanagari": "धैर्य",
+    "meaning": "patience",
+    "accepted_phonetics": [
+      "dhairy",
+      "धैर्य"
+    ],
+    "hint": "Starts with dh..."
+  },
+  {
+    "num": 1091,
+    "id": "mehnat",
+    "level": 10,
+    "transliteration": "mehnat",
+    "devanagari": "मेहनत",
+    "meaning": "hard work",
+    "accepted_phonetics": [
+      "mehnat",
+      "मेहनत"
+    ],
+    "hint": "Starts with me..."
+  },
+  {
+    "num": 1092,
+    "id": "safalta",
+    "level": 10,
+    "transliteration": "safalta",
+    "devanagari": "सफलता",
+    "meaning": "success",
+    "accepted_phonetics": [
+      "safalta",
+      "सफलता"
+    ],
+    "hint": "Starts with sa..."
+  },
+  {
+    "num": 1093,
+    "id": "asafalta",
+    "level": 10,
+    "transliteration": "asafalta",
+    "devanagari": "असफलता",
+    "meaning": "failure",
+    "accepted_phonetics": [
+      "asafalta",
+      "असफलता"
+    ],
+    "hint": "Starts with as..."
+  },
+  {
+    "num": 1094,
+    "id": "anubhav",
+    "level": 10,
+    "transliteration": "anubhav",
+    "devanagari": "अनुभव",
+    "meaning": "experience",
+    "accepted_phonetics": [
+      "anubhav",
+      "अनुभव"
+    ],
+    "hint": "Starts with an..."
+  },
+  {
+    "num": 1095,
+    "id": "avsar",
+    "level": 10,
+    "transliteration": "avsar",
+    "devanagari": "अवसर",
+    "meaning": "opportunity",
+    "accepted_phonetics": [
+      "avsar",
+      "अवसर"
+    ],
+    "hint": "Starts with av..."
+  },
+  {
+    "num": 1096,
+    "id": "lakshya",
+    "level": 10,
+    "transliteration": "lakshya",
+    "devanagari": "लक्ष्य",
+    "meaning": "goal / target",
+    "accepted_phonetics": [
+      "lakshya",
+      "लक्ष्य"
+    ],
+    "hint": "Starts with la..."
+  },
+  {
+    "num": 1097,
+    "id": "prerna",
+    "level": 10,
+    "transliteration": "prerna",
+    "devanagari": "प्रेरणा",
+    "meaning": "inspiration",
+    "accepted_phonetics": [
+      "prerna",
+      "प्रेरणा"
+    ],
+    "hint": "Starts with pr..."
+  },
+  {
+    "num": 1098,
+    "id": "ummeed",
+    "level": 10,
+    "transliteration": "ummeed",
+    "devanagari": "उम्मीद",
+    "meaning": "hope",
+    "accepted_phonetics": [
+      "ummeed",
+      "ummid",
+      "उम्मीद"
+    ],
+    "hint": "Starts with um..."
+  },
+  {
+    "num": 1099,
+    "id": "aatmvishwas",
+    "level": 10,
+    "transliteration": "aatmvishwas",
+    "devanagari": "आत्मविश्वास",
+    "meaning": "self-confidence",
+    "accepted_phonetics": [
+      "aatmvishwas",
+      "atmvishwas",
+      "आत्मविश्वास"
+    ],
+    "hint": "Starts with aa..."
+  },
+  {
+    "num": 1100,
+    "id": "yaadein",
+    "level": 10,
+    "transliteration": "yaadein",
+    "devanagari": "यादें",
+    "meaning": "memories",
+    "accepted_phonetics": [
+      "yaadein",
+      "yadein",
+      "यादें"
+    ],
+    "hint": "Starts with ya..."
+  },
+  {
+    "num": 1101,
+    "id": "desh",
+    "level": 10,
+    "transliteration": "desh",
+    "devanagari": "देश",
+    "meaning": "country",
+    "accepted_phonetics": [
+      "desh",
+      "देश"
+    ],
+    "hint": "Starts with de..."
+  },
+  {
+    "num": 1102,
+    "id": "raajya",
+    "level": 10,
+    "transliteration": "raajya",
+    "devanagari": "राज्य",
+    "meaning": "state",
+    "accepted_phonetics": [
+      "raajya",
+      "rajya",
+      "राज्य"
+    ],
+    "hint": "Starts with ra..."
+  },
+  {
+    "num": 1103,
+    "id": "raajdhani",
+    "level": 10,
+    "transliteration": "raajdhani",
+    "devanagari": "राजधानी",
+    "meaning": "capital",
+    "accepted_phonetics": [
+      "raajdhani",
+      "rajdhani",
+      "राजधानी"
+    ],
+    "hint": "Starts with ra..."
+  },
+  {
+    "num": 1104,
+    "id": "sarkaar",
+    "level": 10,
+    "transliteration": "sarkaar",
+    "devanagari": "सरकार",
+    "meaning": "government",
+    "accepted_phonetics": [
+      "sarkaar",
+      "sarkar",
+      "सरकार"
+    ],
+    "hint": "Starts with sa..."
+  },
+  {
+    "num": 1105,
+    "id": "naagrik",
+    "level": 10,
+    "transliteration": "naagrik",
+    "devanagari": "नागरिक",
+    "meaning": "citizen",
+    "accepted_phonetics": [
+      "naagrik",
+      "nagrik",
+      "नागरिक"
+    ],
+    "hint": "Starts with na..."
+  },
+  {
+    "num": 1106,
+    "id": "kanoon",
+    "level": 10,
+    "transliteration": "kanoon",
+    "devanagari": "क़ानून",
+    "meaning": "law",
+    "accepted_phonetics": [
+      "kanoon",
+      "kanun",
+      "क़ानून"
+    ],
+    "hint": "Starts with ka..."
+  },
+  {
+    "num": 1107,
+    "id": "chunaav",
+    "level": 10,
+    "transliteration": "chunaav",
+    "devanagari": "चुनाव",
+    "meaning": "election",
+    "accepted_phonetics": [
+      "chunaav",
+      "chunav",
+      "चुनाव"
+    ],
+    "hint": "Starts with ch..."
+  },
+  {
+    "num": 1108,
+    "id": "neta",
+    "level": 10,
+    "transliteration": "neta",
+    "devanagari": "नेता",
+    "meaning": "leader",
+    "accepted_phonetics": [
+      "neta",
+      "नेता"
+    ],
+    "hint": "Starts with ne..."
+  },
+  {
+    "num": 1109,
+    "id": "samaaj",
+    "level": 10,
+    "transliteration": "samaaj",
+    "devanagari": "समाज",
+    "meaning": "society",
+    "accepted_phonetics": [
+      "samaaj",
+      "samaj",
+      "समाज"
+    ],
+    "hint": "Starts with sa..."
+  },
+  {
+    "num": 1110,
+    "id": "sanskriti",
+    "level": 10,
+    "transliteration": "sanskriti",
+    "devanagari": "संस्कृति",
+    "meaning": "culture",
+    "accepted_phonetics": [
+      "sanskriti",
+      "संस्कृति"
+    ],
+    "hint": "Starts with sa..."
+  },
+  {
+    "num": 1111,
+    "id": "parampara",
+    "level": 10,
+    "transliteration": "parampara",
+    "devanagari": "परंपरा",
+    "meaning": "tradition",
+    "accepted_phonetics": [
+      "parampara",
+      "परंपरा"
+    ],
+    "hint": "Starts with pa..."
+  },
+  {
+    "num": 1112,
+    "id": "samasya",
+    "level": 10,
+    "transliteration": "samasya",
+    "devanagari": "समस्या",
+    "meaning": "problem / issue",
+    "accepted_phonetics": [
+      "samasya",
+      "समस्या"
+    ],
+    "hint": "Starts with sa..."
+  },
+  {
+    "num": 1113,
+    "id": "samaadhaan",
+    "level": 10,
+    "transliteration": "samaadhaan",
+    "devanagari": "समाधान",
+    "meaning": "solution",
+    "accepted_phonetics": [
+      "samaadhaan",
+      "samadhan",
+      "समाधान"
+    ],
+    "hint": "Starts with sa..."
+  },
+  {
+    "num": 1114,
+    "id": "yojana",
+    "level": 10,
+    "transliteration": "yojana",
+    "devanagari": "योजना",
+    "meaning": "plan / scheme",
+    "accepted_phonetics": [
+      "yojana",
+      "योजना"
+    ],
+    "hint": "Starts with yo..."
+  },
+  {
+    "num": 1115,
+    "id": "pragati",
+    "level": 10,
+    "transliteration": "pragati",
+    "devanagari": "प्रगति",
+    "meaning": "progress",
+    "accepted_phonetics": [
+      "pragati",
+      "प्रगति"
+    ],
+    "hint": "Starts with pr..."
+  },
+  {
+    "num": 1116,
+    "id": "vikaas",
+    "level": 10,
+    "transliteration": "vikaas",
+    "devanagari": "विकास",
+    "meaning": "development",
+    "accepted_phonetics": [
+      "vikaas",
+      "vikas",
+      "विकास"
+    ],
+    "hint": "Starts with vi..."
+  },
+  {
+    "num": 1117,
+    "id": "jansankhya",
+    "level": 10,
+    "transliteration": "jansankhya",
+    "devanagari": "जनसंख्या",
+    "meaning": "population",
+    "accepted_phonetics": [
+      "jansankhya",
+      "जनसंख्या"
+    ],
+    "hint": "Starts with ja..."
+  },
+  {
+    "num": 1118,
+    "id": "seema",
+    "level": 10,
+    "transliteration": "seema",
+    "devanagari": "सीमा",
+    "meaning": "border / limit",
+    "accepted_phonetics": [
+      "seema",
+      "sima",
+      "सीमा"
+    ],
+    "hint": "Starts with se..."
+  },
+  {
+    "num": 1119,
+    "id": "vyavastha",
+    "level": 10,
+    "transliteration": "vyavastha",
+    "devanagari": "व्यवस्था",
+    "meaning": "arrangement / system",
+    "accepted_phonetics": [
+      "vyavastha",
+      "व्यवस्था"
+    ],
+    "hint": "Starts with vy..."
+  },
+  {
+    "num": 1120,
+    "id": "sahyog",
+    "level": 10,
+    "transliteration": "sahyog",
+    "devanagari": "सहयोग",
+    "meaning": "cooperation",
+    "accepted_phonetics": [
+      "sahyog",
+      "सहयोग"
+    ],
+    "hint": "Starts with sa..."
+  },
+  {
+    "num": 1121,
+    "id": "utsav",
+    "level": 10,
+    "transliteration": "utsav",
+    "devanagari": "उत्सव",
+    "meaning": "celebration",
+    "accepted_phonetics": [
+      "utsav",
+      "उत्सव"
+    ],
+    "hint": "Starts with ut..."
+  },
+  {
+    "num": 1122,
+    "id": "janmdin",
+    "level": 10,
+    "transliteration": "janmdin",
+    "devanagari": "जन्मदिन",
+    "meaning": "birthday",
+    "accepted_phonetics": [
+      "janmdin",
+      "जन्मदिन"
+    ],
+    "hint": "Starts with ja..."
+  },
+  {
+    "num": 1123,
+    "id": "shaadi",
+    "level": 10,
+    "transliteration": "shaadi",
+    "devanagari": "शादी",
+    "meaning": "wedding",
+    "accepted_phonetics": [
+      "shaadi",
+      "shadi",
+      "शादी"
+    ],
+    "hint": "Starts with sh..."
+  },
+  {
+    "num": 1124,
+    "id": "badhai",
+    "level": 10,
+    "transliteration": "badhai",
+    "devanagari": "बधाई",
+    "meaning": "congratulations",
+    "accepted_phonetics": [
+      "badhai",
+      "बधाई"
+    ],
+    "hint": "Starts with ba..."
+  },
+  {
+    "num": 1125,
+    "id": "upahaar",
+    "level": 10,
+    "transliteration": "upahaar",
+    "devanagari": "उपहार",
+    "meaning": "gift",
+    "accepted_phonetics": [
+      "upahaar",
+      "upahar",
+      "उपहार"
+    ],
+    "hint": "Starts with up..."
+  },
+  {
+    "num": 1126,
+    "id": "prasaad",
+    "level": 10,
+    "transliteration": "prasaad",
+    "devanagari": "प्रसाद",
+    "meaning": "sacred offering",
+    "accepted_phonetics": [
+      "prasaad",
+      "prasad",
+      "प्रसाद"
+    ],
+    "hint": "Starts with pr..."
+  },
+  {
+    "num": 1127,
+    "id": "pooja",
+    "level": 10,
+    "transliteration": "pooja",
+    "devanagari": "पूजा",
+    "meaning": "worship / prayer",
+    "accepted_phonetics": [
+      "pooja",
+      "puja",
+      "पूजा"
+    ],
+    "hint": "Starts with po..."
+  },
+  {
+    "num": 1128,
+    "id": "prarthana",
+    "level": 10,
+    "transliteration": "prarthana",
+    "devanagari": "प्रार्थना",
+    "meaning": "prayer",
+    "accepted_phonetics": [
+      "prarthana",
+      "प्रार्थना"
+    ],
+    "hint": "Starts with pr..."
+  },
+  {
+    "num": 1129,
+    "id": "diya",
+    "level": 10,
+    "transliteration": "diya",
+    "devanagari": "दिया",
+    "meaning": "oil lamp",
+    "accepted_phonetics": [
+      "diya",
+      "दिया"
+    ],
+    "hint": "Starts with di..."
+  },
+  {
+    "num": 1130,
+    "id": "mombatti",
+    "level": 10,
+    "transliteration": "mombatti",
+    "devanagari": "मोमबत्ती",
+    "meaning": "candle",
+    "accepted_phonetics": [
+      "mombatti",
+      "मोमबत्ती"
+    ],
+    "hint": "Starts with mo..."
+  },
+  {
+    "num": 1131,
+    "id": "patakha",
+    "level": 10,
+    "transliteration": "patakha",
+    "devanagari": "पटाखा",
+    "meaning": "firecracker",
+    "accepted_phonetics": [
+      "patakha",
+      "पटाखा"
+    ],
+    "hint": "Starts with pa..."
+  },
+  {
+    "num": 1132,
+    "id": "mehandi",
+    "level": 10,
+    "transliteration": "mehandi",
+    "devanagari": "मेहँदी",
+    "meaning": "henna",
+    "accepted_phonetics": [
+      "mehandi",
+      "मेहँदी"
+    ],
+    "hint": "Starts with me..."
+  },
+  {
+    "num": 1133,
+    "id": "dholak",
+    "level": 10,
+    "transliteration": "dholak",
+    "devanagari": "ढोलक",
+    "meaning": "folk drum",
+    "accepted_phonetics": [
+      "dholak",
+      "ढोलक"
+    ],
+    "hint": "Starts with dh..."
+  },
+  {
+    "num": 1134,
+    "id": "mithaai",
+    "level": 10,
+    "transliteration": "mithaai",
+    "devanagari": "मिठाई",
+    "meaning": "sweet / dessert",
+    "accepted_phonetics": [
+      "mithaai",
+      "mithai",
+      "मिठाई"
+    ],
+    "hint": "Starts with mi..."
+  },
+  {
+    "num": 1135,
+    "id": "daawat",
+    "level": 10,
+    "transliteration": "daawat",
+    "devanagari": "दावत",
+    "meaning": "feast",
+    "accepted_phonetics": [
+      "daawat",
+      "dawat",
+      "दावत"
+    ],
+    "hint": "Starts with da..."
+  },
+  {
+    "num": 1136,
+    "id": "aashirvaad",
+    "level": 10,
+    "transliteration": "aashirvaad",
+    "devanagari": "आशीर्वाद",
+    "meaning": "blessing",
+    "accepted_phonetics": [
+      "aashirvaad",
+      "ashirvad",
+      "आशीर्वाद"
+    ],
+    "hint": "Starts with aa..."
+  },
+  {
+    "num": 1137,
+    "id": "shubhkaamna",
+    "level": 10,
+    "transliteration": "shubhkaamna",
+    "devanagari": "शुभकामना",
+    "meaning": "good wish",
+    "accepted_phonetics": [
+      "shubhkaamna",
+      "shubhkamna",
+      "शुभकामना"
+    ],
+    "hint": "Starts with sh..."
+  },
+  {
+    "num": 1138,
+    "id": "mela",
+    "level": 10,
+    "transliteration": "mela",
+    "devanagari": "मेला",
+    "meaning": "fair / carnival",
+    "accepted_phonetics": [
+      "mela",
+      "मेला"
+    ],
+    "hint": "Starts with me..."
+  },
+  {
+    "num": 1139,
+    "id": "juloos",
+    "level": 10,
+    "transliteration": "juloos",
+    "devanagari": "जुलूस",
+    "meaning": "procession",
+    "accepted_phonetics": [
+      "juloos",
+      "julus",
+      "जुलूस"
+    ],
+    "hint": "Starts with ju..."
+  },
+  {
+    "num": 1140,
+    "id": "mandali",
+    "level": 10,
+    "transliteration": "mandali",
+    "devanagari": "मंडली",
+    "meaning": "group / troupe",
+    "accepted_phonetics": [
+      "mandali",
+      "मंडली"
+    ],
+    "hint": "Starts with ma..."
+  },
+  {
+    "num": 1141,
+    "id": "bhaada",
+    "level": 10,
+    "transliteration": "bhaada",
+    "devanagari": "भाड़ा",
+    "meaning": "fare",
+    "accepted_phonetics": [
+      "bhaada",
+      "bhada",
+      "भाड़ा"
+    ],
+    "hint": "Starts with bh..."
+  },
+  {
+    "num": 1142,
+    "id": "ticket",
+    "level": 10,
+    "transliteration": "ticket",
+    "devanagari": "टिकट",
+    "meaning": "ticket",
+    "accepted_phonetics": [
+      "ticket",
+      "टिकट"
+    ],
+    "hint": "Starts with ti..."
+  },
+  {
+    "num": 1143,
+    "id": "saamaan",
+    "level": 10,
+    "transliteration": "saamaan",
+    "devanagari": "सामान",
+    "meaning": "luggage / goods",
+    "accepted_phonetics": [
+      "saamaan",
+      "saman",
+      "सामान"
+    ],
+    "hint": "Starts with sa..."
+  },
+  {
+    "num": 1144,
+    "id": "baksa",
+    "level": 10,
+    "transliteration": "baksa",
+    "devanagari": "बक्सा",
+    "meaning": "suitcase / box",
+    "accepted_phonetics": [
+      "baksa",
+      "बक्सा"
+    ],
+    "hint": "Starts with ba..."
+  },
+  {
+    "num": 1145,
+    "id": "praveesh",
+    "level": 10,
+    "transliteration": "praveesh",
+    "devanagari": "प्रवेश",
+    "meaning": "entrance",
+    "accepted_phonetics": [
+      "praveesh",
+      "pravish",
+      "प्रवेश"
+    ],
+    "hint": "Starts with pr..."
+  },
+  {
+    "num": 1146,
+    "id": "nikaas",
+    "level": 10,
+    "transliteration": "nikaas",
+    "devanagari": "निकास",
+    "meaning": "exit",
+    "accepted_phonetics": [
+      "nikaas",
+      "nikas",
+      "निकास"
+    ],
+    "hint": "Starts with ni..."
+  },
+  {
+    "num": 1147,
+    "id": "mod",
+    "level": 10,
+    "transliteration": "mod",
+    "devanagari": "मोड़",
+    "meaning": "turn / bend",
+    "accepted_phonetics": [
+      "mod",
+      "मोड़"
+    ],
+    "hint": "Starts with mo..."
+  },
+  {
+    "num": 1148,
+    "id": "chadhaai",
+    "level": 10,
+    "transliteration": "chadhaai",
+    "devanagari": "चढ़ाई",
+    "meaning": "uphill climb",
+    "accepted_phonetics": [
+      "chadhaai",
+      "chadhai",
+      "चढ़ाई"
+    ],
+    "hint": "Starts with ch..."
+  },
+  {
+    "num": 1149,
+    "id": "dhalan",
+    "level": 10,
+    "transliteration": "dhalan",
+    "devanagari": "ढलान",
+    "meaning": "slope",
+    "accepted_phonetics": [
+      "dhalan",
+      "ढलान"
+    ],
+    "hint": "Starts with dh..."
+  },
+  {
+    "num": 1150,
+    "id": "surang",
+    "level": 10,
+    "transliteration": "surang",
+    "devanagari": "सुरंग",
+    "meaning": "tunnel",
+    "accepted_phonetics": [
+      "surang",
+      "सुरंग"
+    ],
+    "hint": "Starts with su..."
+  },
+  {
+    "num": 1151,
+    "id": "baandh",
+    "level": 10,
+    "transliteration": "baandh",
+    "devanagari": "बाँध",
+    "meaning": "dam",
+    "accepted_phonetics": [
+      "baandh",
+      "bandh",
+      "बाँध"
+    ],
+    "hint": "Starts with ba..."
+  },
+  {
+    "num": 1152,
+    "id": "bandargaah",
+    "level": 10,
+    "transliteration": "bandargaah",
+    "devanagari": "बंदरगाह",
+    "meaning": "port / harbor",
+    "accepted_phonetics": [
+      "bandargaah",
+      "bandargah",
+      "बंदरगाह"
+    ],
+    "hint": "Starts with ba..."
+  },
+  {
+    "num": 1153,
+    "id": "hawai_adda",
+    "level": 10,
+    "transliteration": "hawai adda",
+    "devanagari": "हवाई अड्डा",
+    "meaning": "airport",
+    "accepted_phonetics": [
+      "hawai adda",
+      "हवाई अड्डा"
+    ],
+    "hint": "Starts with ha..."
+  },
+  {
+    "num": 1154,
+    "id": "vishraam",
+    "level": 10,
+    "transliteration": "vishraam",
+    "devanagari": "विश्राम",
+    "meaning": "halt / break",
+    "accepted_phonetics": [
+      "vishraam",
+      "vishram",
+      "विश्राम"
+    ],
+    "hint": "Starts with vi..."
+  },
+  {
+    "num": 1155,
+    "id": "ghat",
+    "level": 10,
+    "transliteration": "ghat",
+    "devanagari": "घाट",
+    "meaning": "riverbank steps / pass",
+    "accepted_phonetics": [
+      "ghat",
+      "घाट"
+    ],
+    "hint": "Starts with gh..."
+  },
+  {
+    "num": 1156,
+    "id": "kuaan",
+    "level": 10,
+    "transliteration": "kuaan",
+    "devanagari": "कुआँ",
+    "meaning": "well",
+    "accepted_phonetics": [
+      "kuaan",
+      "kuan",
+      "कुआँ"
+    ],
+    "hint": "Starts with ku..."
+  },
+  {
+    "num": 1157,
+    "id": "baawdi",
+    "level": 10,
+    "transliteration": "baawdi",
+    "devanagari": "बावड़ी",
+    "meaning": "stepwell",
+    "accepted_phonetics": [
+      "baawdi",
+      "bawdi",
+      "बावड़ी"
+    ],
+    "hint": "Starts with ba..."
+  },
+  {
+    "num": 1158,
+    "id": "stambh",
+    "level": 10,
+    "transliteration": "stambh",
+    "devanagari": "स्तंभ",
+    "meaning": "pillar / monument",
+    "accepted_phonetics": [
+      "stambh",
+      "स्तंभ"
+    ],
+    "hint": "Starts with st..."
+  },
+  {
+    "num": 1159,
+    "id": "smarak",
+    "level": 10,
+    "transliteration": "smarak",
+    "devanagari": "स्मारक",
+    "meaning": "memorial",
+    "accepted_phonetics": [
+      "smarak",
+      "स्मारक"
+    ],
+    "hint": "Starts with sm..."
+  },
+  {
+    "num": 1160,
+    "id": "sangrahaalay",
+    "level": 10,
+    "transliteration": "sangrahaalay",
+    "devanagari": "संग्रहालय",
+    "meaning": "museum",
+    "accepted_phonetics": [
+      "sangrahaalay",
+      "sangrahalay",
+      "संग्रहालय"
+    ],
+    "hint": "Starts with sa..."
+  },
+  {
+    "num": 1161,
+    "id": "kaaran",
+    "level": 10,
+    "transliteration": "kaaran",
+    "devanagari": "कारण",
+    "meaning": "reason / cause",
+    "accepted_phonetics": [
+      "kaaran",
+      "karan",
+      "कारण"
+    ],
+    "hint": "Starts with ka..."
+  },
+  {
+    "num": 1162,
+    "id": "nateeja",
+    "level": 10,
+    "transliteration": "nateeja",
+    "devanagari": "नतीजा",
+    "meaning": "outcome",
+    "accepted_phonetics": [
+      "nateeja",
+      "natija",
+      "नतीजा"
+    ],
+    "hint": "Starts with na..."
+  },
+  {
+    "num": 1163,
+    "id": "tark",
+    "level": 10,
+    "transliteration": "tark",
+    "devanagari": "तर्क",
+    "meaning": "logic / argument",
+    "accepted_phonetics": [
+      "tark",
+      "तर्क"
+    ],
+    "hint": "Starts with ta..."
+  },
+  {
+    "num": 1164,
+    "id": "saboot",
+    "level": 10,
+    "transliteration": "saboot",
+    "devanagari": "सबूत",
+    "meaning": "proof / evidence",
+    "accepted_phonetics": [
+      "saboot",
+      "sabut",
+      "सबूत"
+    ],
+    "hint": "Starts with sa..."
+  },
+  {
+    "num": 1165,
+    "id": "sanket",
+    "level": 10,
+    "transliteration": "sanket",
+    "devanagari": "संकेत",
+    "meaning": "clue / signal",
+    "accepted_phonetics": [
+      "sanket",
+      "संकेत"
+    ],
+    "hint": "Starts with sa..."
+  },
+  {
+    "num": 1166,
+    "id": "vikalp",
+    "level": 10,
+    "transliteration": "vikalp",
+    "devanagari": "विकल्प",
+    "meaning": "option / alternative",
+    "accepted_phonetics": [
+      "vikalp",
+      "विकल्प"
+    ],
+    "hint": "Starts with vi..."
+  },
+  {
+    "num": 1167,
+    "id": "antar",
+    "level": 10,
+    "transliteration": "antar",
+    "devanagari": "अंतर",
+    "meaning": "difference",
+    "accepted_phonetics": [
+      "antar",
+      "अंतर"
+    ],
+    "hint": "Starts with an..."
+  },
+  {
+    "num": 1168,
+    "id": "samaanta",
+    "level": 10,
+    "transliteration": "samaanta",
+    "devanagari": "समानता",
+    "meaning": "similarity",
+    "accepted_phonetics": [
+      "samaanta",
+      "samanta",
+      "समानता"
+    ],
+    "hint": "Starts with sa..."
+  },
+  {
+    "num": 1169,
+    "id": "uddeshya",
+    "level": 10,
+    "transliteration": "uddeshya",
+    "devanagari": "उद्देश्य",
+    "meaning": "purpose",
+    "accepted_phonetics": [
+      "uddeshya",
+      "उद्देश्य"
+    ],
+    "hint": "Starts with ud..."
+  },
+  {
+    "num": 1170,
+    "id": "bhavishya",
+    "level": 10,
+    "transliteration": "bhavishya",
+    "devanagari": "भविष्य",
+    "meaning": "future",
+    "accepted_phonetics": [
+      "bhavishya",
+      "भविष्य"
+    ],
+    "hint": "Starts with bh..."
+  },
+  {
+    "num": 1171,
+    "id": "vartamaan",
+    "level": 10,
+    "transliteration": "vartamaan",
+    "devanagari": "वर्तमान",
+    "meaning": "present (time)",
+    "accepted_phonetics": [
+      "vartamaan",
+      "vartaman",
+      "वर्तमान"
+    ],
+    "hint": "Starts with va..."
+  },
+  {
+    "num": 1172,
+    "id": "ateet",
+    "level": 10,
+    "transliteration": "ateet",
+    "devanagari": "अतीत",
+    "meaning": "past",
+    "accepted_phonetics": [
+      "ateet",
+      "atit",
+      "अतीत"
+    ],
+    "hint": "Starts with at..."
+  },
+  {
+    "num": 1173,
+    "id": "aadat",
+    "level": 10,
+    "transliteration": "aadat",
+    "devanagari": "आदत",
+    "meaning": "habit",
+    "accepted_phonetics": [
+      "aadat",
+      "adat",
+      "आदत"
+    ],
+    "hint": "Starts with aa..."
+  },
+  {
+    "num": 1174,
+    "id": "kshamta",
+    "level": 10,
+    "transliteration": "kshamta",
+    "devanagari": "क्षमता",
+    "meaning": "capability",
+    "accepted_phonetics": [
+      "kshamta",
+      "क्षमता"
+    ],
+    "hint": "Starts with ks..."
+  },
+  {
+    "num": 1175,
+    "id": "sudhaar",
+    "level": 10,
+    "transliteration": "sudhaar",
+    "devanagari": "सुधार",
+    "meaning": "improvement",
+    "accepted_phonetics": [
+      "sudhaar",
+      "sudhar",
+      "सुधार"
+    ],
+    "hint": "Starts with su..."
+  },
+  {
+    "num": 1176,
+    "id": "rukawat",
+    "level": 10,
+    "transliteration": "rukawat",
+    "devanagari": "रुकावट",
+    "meaning": "obstacle",
+    "accepted_phonetics": [
+      "rukawat",
+      "रुकावट"
+    ],
+    "hint": "Starts with ru..."
+  },
+  {
+    "num": 1177,
+    "id": "paristhiti",
+    "level": 10,
+    "transliteration": "paristhiti",
+    "devanagari": "परिस्थिति",
+    "meaning": "situation",
+    "accepted_phonetics": [
+      "paristhiti",
+      "परिस्थिति"
+    ],
+    "hint": "Starts with pa..."
+  },
+  {
+    "num": 1178,
+    "id": "sambhaavna",
+    "level": 10,
+    "transliteration": "sambhaavna",
+    "devanagari": "संभावना",
+    "meaning": "possibility",
+    "accepted_phonetics": [
+      "sambhaavna",
+      "sambhavna",
+      "संभावना"
+    ],
+    "hint": "Starts with sa..."
+  },
+  {
+    "num": 1179,
+    "id": "parichay",
+    "level": 10,
+    "transliteration": "parichay",
+    "devanagari": "परिचय",
+    "meaning": "introduction",
+    "accepted_phonetics": [
+      "parichay",
+      "परिचय"
+    ],
+    "hint": "Starts with pa..."
+  },
+  {
+    "num": 1180,
+    "id": "nishkarsh",
+    "level": 10,
+    "transliteration": "nishkarsh",
+    "devanagari": "निष्कर्ष",
+    "meaning": "conclusion",
+    "accepted_phonetics": [
+      "nishkarsh",
+      "निष्कर्ष"
+    ],
+    "hint": "Starts with ni..."
+  },
+  {
+    "num": 1181,
+    "id": "suniye",
+    "level": 10,
+    "transliteration": "suniye",
+    "devanagari": "सुनिए",
+    "meaning": "excuse me / listen",
+    "accepted_phonetics": [
+      "suniye",
+      "सुनिए"
+    ],
+    "hint": "Starts with su..."
+  },
+  {
+    "num": 1182,
+    "id": "dekhiye",
+    "level": 10,
+    "transliteration": "dekhiye",
+    "devanagari": "देखिए",
+    "meaning": "look / see here",
+    "accepted_phonetics": [
+      "dekhiye",
+      "देखिए"
+    ],
+    "hint": "Starts with de..."
+  },
+  {
+    "num": 1183,
+    "id": "samjhe",
+    "level": 10,
+    "transliteration": "samjhe",
+    "devanagari": "समझे",
+    "meaning": "got it? / understood?",
+    "accepted_phonetics": [
+      "samjhe",
+      "समझे"
+    ],
+    "hint": "Starts with sa..."
+  },
+  {
+    "num": 1184,
+    "id": "sach_mein",
+    "level": 10,
+    "transliteration": "sach mein",
+    "devanagari": "सच में",
+    "meaning": "really? / truly",
+    "accepted_phonetics": [
+      "sach mein",
+      "सच में"
+    ],
+    "hint": "Starts with sa..."
+  },
+  {
+    "num": 1185,
+    "id": "sahi_baat_hai",
+    "level": 10,
+    "transliteration": "sahi baat hai",
+    "devanagari": "सही बात है",
+    "meaning": "that's true",
+    "accepted_phonetics": [
+      "sahi baat hai",
+      "sahi bat hai",
+      "सही बात है"
+    ],
+    "hint": "Starts with sa..."
+  },
+  {
+    "num": 1186,
+    "id": "kya_hua",
+    "level": 10,
+    "transliteration": "kya hua",
+    "devanagari": "क्या हुआ",
+    "meaning": "what happened?",
+    "accepted_phonetics": [
+      "kya hua",
+      "क्या हुआ"
+    ],
+    "hint": "Starts with ky..."
+  },
+  {
+    "num": 1187,
+    "id": "chalta_hai",
+    "level": 10,
+    "transliteration": "chalta hai",
+    "devanagari": "चलता है",
+    "meaning": "it works / that's okay",
+    "accepted_phonetics": [
+      "chalta hai",
+      "चलता है"
+    ],
+    "hint": "Starts with ch..."
+  },
+  {
+    "num": 1188,
+    "id": "rehne_do",
+    "level": 10,
+    "transliteration": "rehne do",
+    "devanagari": "रहने दो",
+    "meaning": "leave it / never mind",
+    "accepted_phonetics": [
+      "rehne do",
+      "रहने दो"
+    ],
+    "hint": "Starts with re..."
+  },
+  {
+    "num": 1189,
+    "id": "chinta_mat_karo",
+    "level": 10,
+    "transliteration": "chinta mat karo",
+    "devanagari": "चिंता मत करो",
+    "meaning": "don't worry",
+    "accepted_phonetics": [
+      "chinta mat karo",
+      "चिंता मत करो"
+    ],
+    "hint": "Starts with ch..."
+  },
+  {
+    "num": 1190,
+    "id": "koi_shak_nahi",
+    "level": 10,
+    "transliteration": "koi shak nahi",
+    "devanagari": "कोई शक नहीं",
+    "meaning": "no doubt",
+    "accepted_phonetics": [
+      "koi shak nahi",
+      "कोई शक नहीं"
+    ],
+    "hint": "Starts with ko..."
+  },
+  {
+    "num": 1191,
+    "id": "kaash",
+    "level": 10,
+    "transliteration": "kaash",
+    "devanagari": "काश",
+    "meaning": "I wish",
+    "accepted_phonetics": [
+      "kaash",
+      "kash",
+      "काश"
+    ],
+    "hint": "Starts with ka..."
+  },
+  {
+    "num": 1192,
+    "id": "aakhirkaar",
+    "level": 10,
+    "transliteration": "aakhirkaar",
+    "devanagari": "आख़िरकार",
+    "meaning": "after all / eventually",
+    "accepted_phonetics": [
+      "aakhirkaar",
+      "akhirkar",
+      "आख़िरकार"
+    ],
+    "hint": "Starts with aa..."
+  },
+  {
+    "num": 1193,
+    "id": "maano",
+    "level": 10,
+    "transliteration": "maano",
+    "devanagari": "मानो",
+    "meaning": "suppose / as if",
+    "accepted_phonetics": [
+      "maano",
+      "mano",
+      "मानो"
+    ],
+    "hint": "Starts with ma..."
+  },
+  {
+    "num": 1194,
+    "id": "filhaal",
+    "level": 10,
+    "transliteration": "filhaal",
+    "devanagari": "फ़िलहाल",
+    "meaning": "for now / currently",
+    "accepted_phonetics": [
+      "filhaal",
+      "filhal",
+      "फ़िलहाल"
+    ],
+    "hint": "Starts with fi..."
+  },
+  {
+    "num": 1195,
+    "id": "khaaskar_ke",
+    "level": 10,
+    "transliteration": "khaaskar ke",
+    "devanagari": "ख़ास तौर पर",
+    "meaning": "particularly",
+    "accepted_phonetics": [
+      "khaaskar ke",
+      "khaskar ke",
+      "ख़ास तौर पर"
+    ],
+    "hint": "Starts with kh..."
+  },
+  {
+    "num": 1196,
+    "id": "seedhe_seedhe",
+    "level": 10,
+    "transliteration": "seedhe-seedhe",
+    "devanagari": "सीधे-सीधे",
+    "meaning": "directly / plainly",
+    "accepted_phonetics": [
+      "seedhe-seedhe",
+      "sidhe-sidhe",
+      "सीधे-सीधे"
+    ],
+    "hint": "Starts with se..."
+  },
+  {
+    "num": 1197,
+    "id": "haal_chaal",
+    "level": 10,
+    "transliteration": "haal-chaal",
+    "devanagari": "हाल-चाल",
+    "meaning": "how things are",
+    "accepted_phonetics": [
+      "haal-chaal",
+      "hal-chal",
+      "हाल-चाल"
+    ],
+    "hint": "Starts with ha..."
+  },
+  {
+    "num": 1198,
+    "id": "phir_milenge",
+    "level": 10,
+    "transliteration": "phir milenge",
+    "devanagari": "फिर मिलेंगे",
+    "meaning": "see you again",
+    "accepted_phonetics": [
+      "phir milenge",
+      "फिर मिलेंगे"
+    ],
+    "hint": "Starts with ph..."
+  },
+  {
+    "num": 1199,
+    "id": "apna_khayal_rakhna",
+    "level": 10,
+    "transliteration": "apna khayal rakhna",
+    "devanagari": "अपना ख़्याल रखना",
+    "meaning": "take care of yourself",
+    "accepted_phonetics": [
+      "apna khayal rakhna",
+      "अपना ख़्याल रखना"
+    ],
+    "hint": "Starts with ap..."
+  },
+  {
+    "num": 1200,
+    "id": "bahut_badhiya",
+    "level": 10,
+    "transliteration": "bahut badhiya",
+    "devanagari": "बहुत बढ़िया",
+    "meaning": "awesome / very good",
+    "accepted_phonetics": [
+      "bahut badhiya",
+      "बहुत बढ़िया"
+    ],
+    "hint": "Starts with ba..."
+  }
+]

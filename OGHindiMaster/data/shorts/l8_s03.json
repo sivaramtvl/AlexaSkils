@@ -1,0 +1,126 @@
+{
+  "short_id": "l8_s03",
+  "mode": "magic_doors",
+  "level": 8,
+  "title": "The Helper Town Parade",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "kisaan",
+      "is_review": false,
+      "prompt_ssml": "A cheerful grower waves from a green tractor! Your parrot whispers: Farmer in Hindi is <lang xml:lang='hi-IN'>किसान</lang>. <break time='300ms'/>. Say kisaan to cheer!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "chikitsak",
+      "is_review": false,
+      "prompt_ssml": "A kind healer wears a shiny stethoscope! Your parrot whispers: Doctor in Hindi is <lang xml:lang='hi-IN'>चिकित्सक</lang>. <break time='300ms'/>. Say chikitsak to salute!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "nurse",
+      "is_review": false,
+      "prompt_ssml": "A smiling helper carries a bright first-aid tray! Your parrot whispers: Nurse in Hindi is <lang xml:lang='hi-IN'>नर्स</lang>. <break time='300ms'/>. Say nurse to thank her!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "abhiyanta",
+      "is_review": false,
+      "prompt_ssml": "A clever builder studies a bridge blueprint! Your parrot whispers: Engineer in Hindi is <lang xml:lang='hi-IN'>अभियंता</lang>. <break time='300ms'/>. Say abhiyanta to test the gear!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "vaigyanik",
+      "is_review": false,
+      "prompt_ssml": "A curious thinker holds a fizzing beaker! Your parrot whispers: Scientist in Hindi is <lang xml:lang='hi-IN'>वैज्ञानिक</lang>. <break time='300ms'/>. Say vaigyanik to watch!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "lekhak",
+      "is_review": false,
+      "prompt_ssml": "A storyteller types a brand-new mystery! Your parrot whispers: Writer in Hindi is <lang xml:lang='hi-IN'>लेखक</lang>. <break time='300ms'/>. Say lekhak to read page one!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "kavi",
+      "is_review": false,
+      "prompt_ssml": "A dreamer spins rhymes in a notebook! Your parrot whispers: Poet in Hindi is <lang xml:lang='hi-IN'>कवि</lang>. <break time='300ms'/>. Say kavi to clap!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "kalakaar",
+      "is_review": false,
+      "prompt_ssml": "A painter dips a brush in bright blue! Your parrot whispers: Artist in Hindi is <lang xml:lang='hi-IN'>कलाकार</lang>. <break time='300ms'/>. Say kalakaar to admire!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "gaayak",
+      "is_review": false,
+      "prompt_ssml": "A bright voice hits a soaring high note! Your parrot whispers: Singer in Hindi is <lang xml:lang='hi-IN'>गायक</lang>. <break time='300ms'/>. Say gaayak to hum along!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "abhineta",
+      "is_review": false,
+      "prompt_ssml": "A star leaps onto the glowing theater stage! Your parrot whispers: Actor in Hindi is <lang xml:lang='hi-IN'>अभिनेता</lang>. <break time='300ms'/>. Say abhineta to applaud!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "kisaan",
+      "prompt_ssml": "Recall Lock 1! Wave to the tractor in the green field—what is farmer in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ki...",
+      "choice_hint_ssml": "Try saying kisaan!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>किसान</lang>, kisaan! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "chikitsak",
+      "prompt_ssml": "Recall Lock 2! Salute the healer with a stethoscope—say doctor in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ch...",
+      "choice_hint_ssml": "Try saying chikitsak!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>चिकित्सक</lang>, chikitsak! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "vaigyanik",
+      "prompt_ssml": "Recall Lock 3! Watch the thinker with a fizzing beaker—what is scientist in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with va...",
+      "choice_hint_ssml": "Try saying vaigyanik!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>वैज्ञानिक</lang>, vaigyanik! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "gaayak",
+      "prompt_ssml": "Recall Lock 4! Hum along with the bright stage voice—say singer in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ga...",
+      "choice_hint_ssml": "Try saying gaayak!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>गायक</lang>, gaayak! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

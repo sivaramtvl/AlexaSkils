@@ -1,0 +1,126 @@
+{
+  "short_id": "l1_s03",
+  "mode": "magic_doors",
+  "level": 1,
+  "title": "The Mirror Cave",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "main",
+      "is_review": false,
+      "prompt_ssml": "A glowing gate asks who stands before it! Your parrot whispers: I in Hindi is <lang xml:lang='hi-IN'>मैं</lang>. <break time='300ms'/>. Say main to step inside!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "tum",
+      "is_review": false,
+      "prompt_ssml": "A talking squirrel points at your backpack! Your parrot whispers: You (casual) in Hindi is <lang xml:lang='hi-IN'>तुम</lang>. <break time='300ms'/>. Say tum to trade badges!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "aap",
+      "is_review": false,
+      "prompt_ssml": "The wise old owl queen enters the hall! Your parrot whispers: You (polite) in Hindi is <lang xml:lang='hi-IN'>आप</lang>. <break time='300ms'/>. Say aap to bow respectfully!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "tu",
+      "is_review": false,
+      "prompt_ssml": "A tiny firefly zooms near your friend's nose! Your parrot whispers: You (close/intimate) in Hindi is <lang xml:lang='hi-IN'>तू</lang>. <break time='300ms'/>. Say tu to make it giggle!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "hum",
+      "is_review": false,
+      "prompt_ssml": "All the forest animals team up with you! Your parrot whispers: We in Hindi is <lang xml:lang='hi-IN'>हम</lang>. <break time='300ms'/>. Say hum to pull the giant rope!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "woh",
+      "is_review": false,
+      "prompt_ssml": "A silhouette glows far across the lake! Your parrot whispers: That / He / She in Hindi is <lang xml:lang='hi-IN'>वह</lang>. <break time='300ms'/>. Say woh to shine a spotlight on it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "yeh",
+      "is_review": false,
+      "prompt_ssml": "A floating feather lands right in front of you! Your parrot whispers: This in Hindi is <lang xml:lang='hi-IN'>यह</lang>. <break time='300ms'/>. Say yeh to catch it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "mera",
+      "is_review": false,
+      "prompt_ssml": "A golden shield matches your crest! Your parrot whispers: My in Hindi is <lang xml:lang='hi-IN'>मेरा</lang>. <break time='300ms'/>. Say mera to claim it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "tera",
+      "is_review": false,
+      "prompt_ssml": "Your tiny robot drops a glowing gear! Your parrot whispers: Your (intimate) in Hindi is <lang xml:lang='hi-IN'>तेरा</lang>. <break time='300ms'/>. Say tera to return it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "achha",
+      "is_review": true,
+      "prompt_ssml": "A friendly genie asks whose turn it is! Your parrot whispers: Good in Hindi is <lang xml:lang='hi-IN'>अच्छा</lang>. <break time='300ms'/> . Say achha to unlock the cave!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "main",
+      "prompt_ssml": "Recall Lock 1! Point to yourself to pass the sensor—what is I in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ma...",
+      "choice_hint_ssml": "Try saying main!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>मैं</lang>, main! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "hum",
+      "prompt_ssml": "Recall Lock 2! The whole team lifts the log—say we in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with hu...",
+      "choice_hint_ssml": "Try saying hum!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>हम</lang>, hum! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "mera",
+      "prompt_ssml": "Recall Lock 3! A golden compass drops near you—say my in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with me...",
+      "choice_hint_ssml": "Try saying mera!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>मेरा</lang>, mera! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "woh",
+      "prompt_ssml": "Recall Lock 4! A dragon sleeps across the bridge—what is that in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with wo...",
+      "choice_hint_ssml": "Try saying woh!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>वह</lang>, woh! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

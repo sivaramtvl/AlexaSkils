@@ -1,0 +1,126 @@
+{
+  "short_id": "l2_s05",
+  "mode": "magic_doors",
+  "level": 2,
+  "title": "The Magic Kitchen Race",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "paani",
+      "is_review": false,
+      "prompt_ssml": "A thirsty puppy paws at an empty bowl! Your parrot whispers: Water in Hindi is <lang xml:lang='hi-IN'>पानी</lang>. <break time='300ms'/>. Say paani to fill it up!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "doodh",
+      "is_review": false,
+      "prompt_ssml": "A sleepy kitten curls up by a white jug! Your parrot whispers: Milk in Hindi is <lang xml:lang='hi-IN'>दूध</lang>. <break time='300ms'/>. Say doodh to pour a saucer!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "chaawal",
+      "is_review": false,
+      "prompt_ssml": "Fluffy white grains steam in a clay pot! Your parrot whispers: Rice in Hindi is <lang xml:lang='hi-IN'>चावल</lang>. <break time='300ms'/>. Say chaawal to lift the lid!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "roti",
+      "is_review": false,
+      "prompt_ssml": "A puffy golden flatbread pops on the griddle! Your parrot whispers: Flatbread in Hindi is <lang xml:lang='hi-IN'>रोटी</lang>. <break time='300ms'/>. Say roti to flip it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "daal",
+      "is_review": false,
+      "prompt_ssml": "A warm yellow bowl bubbles with spices! Your parrot whispers: Lentils in Hindi is <lang xml:lang='hi-IN'>दाल</lang>. <break time='300ms'/>. Say daal to stir it well!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "sabzi",
+      "is_review": false,
+      "prompt_ssml": "A basket of crisp green peppers rolls in! Your parrot whispers: Vegetable in Hindi is <lang xml:lang='hi-IN'>सब्ज़ी</lang>. <break time='300ms'/>. Say sabzi to chop them fast!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "phal",
+      "is_review": false,
+      "prompt_ssml": "A rainbow crate drops from a parachute! Your parrot whispers: Fruit in Hindi is <lang xml:lang='hi-IN'>फल</lang>. <break time='300ms'/>. Say phal to unpack it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "seb",
+      "is_review": false,
+      "prompt_ssml": "A crisp red snack rolls off the counter! Your parrot whispers: Apple in Hindi is <lang xml:lang='hi-IN'>सेब</lang>. <break time='300ms'/>. Say seb to catch it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "kela",
+      "is_review": false,
+      "prompt_ssml": "A playful monkey points at a yellow bunch! Your parrot whispers: Banana in Hindi is <lang xml:lang='hi-IN'>केला</lang>. <break time='300ms'/>. Say kela to toss him one!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "aam",
+      "is_review": false,
+      "prompt_ssml": "The king of summer fruits glows on a plate! Your parrot whispers: Mango in Hindi is <lang xml:lang='hi-IN'>आम</lang>. <break time='300ms'/>. Say aam to win the race!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "paani",
+      "prompt_ssml": "Recall Lock 1! Fill the thirsty puppy's bowl—what is water in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with pa...",
+      "choice_hint_ssml": "Try saying paani!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>पानी</lang>, paani! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "doodh",
+      "prompt_ssml": "Recall Lock 2! Pour a white saucer for the kitten—say milk in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with do...",
+      "choice_hint_ssml": "Try saying doodh!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>दूध</lang>, doodh! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "seb",
+      "prompt_ssml": "Recall Lock 3! Catch the crisp red snack—what is apple in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with se...",
+      "choice_hint_ssml": "Try saying seb!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>सेब</lang>, seb! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "aam",
+      "prompt_ssml": "Recall Lock 4! Grab the king of summer fruits—say mango in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with aa...",
+      "choice_hint_ssml": "Try saying aam!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>आम</lang>, aam! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

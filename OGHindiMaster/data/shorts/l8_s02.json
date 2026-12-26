@@ -1,0 +1,126 @@
+{
+  "short_id": "l8_s02",
+  "mode": "magic_doors",
+  "level": 8,
+  "title": "The Wellness Express",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "chakkar",
+      "is_review": false,
+      "prompt_ssml": "Whoa, the merry-go-round spun too fast! Your parrot whispers: Dizziness in Hindi is <lang xml:lang='hi-IN'>चक्कर</lang>. <break time='300ms'/>. Say chakkar to sit steady!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "neend",
+      "is_review": false,
+      "prompt_ssml": "A fluffy cloud pillow invites a cozy nap! Your parrot whispers: Sleep in Hindi is <lang xml:lang='hi-IN'>नींद</lang>. <break time='300ms'/>. Say neend to yawn!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "aaraam",
+      "is_review": false,
+      "prompt_ssml": "A sunny hammock swings between two palms! Your parrot whispers: Rest in Hindi is <lang xml:lang='hi-IN'>आराम</lang>. <break time='300ms'/>. Say aaraam to relax!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "ilaaj",
+      "is_review": false,
+      "prompt_ssml": "A gentle healer mixes a soothing balm! Your parrot whispers: Treatment in Hindi is <lang xml:lang='hi-IN'>इलाज</lang>. <break time='300ms'/>. Say ilaaj to open the kit!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "teeka",
+      "is_review": false,
+      "prompt_ssml": "A tiny shield badge protects against bugs! Your parrot whispers: Vaccine in Hindi is <lang xml:lang='hi-IN'>टीका</lang>. <break time='300ms'/>. Say teeka to be brave!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "patti",
+      "is_review": false,
+      "prompt_ssml": "A neat white strip wraps around a scratch! Your parrot whispers: Bandage in Hindi is <lang xml:lang='hi-IN'>पट्टी</lang>. <break time='300ms'/>. Say patti to patch it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "kasrat",
+      "is_review": false,
+      "prompt_ssml": "Ten jumping jacks power up the team! Your parrot whispers: Exercise in Hindi is <lang xml:lang='hi-IN'>कसरत</lang>. <break time='300ms'/>. Say kasrat to stretch!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "rog",
+      "is_review": false,
+      "prompt_ssml": "A microscope zooms in on a sneaky germ! Your parrot whispers: Disease in Hindi is <lang xml:lang='hi-IN'>रोग</lang>. <break time='300ms'/>. Say rog to blast it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "saans_lena",
+      "is_review": false,
+      "prompt_ssml": "Take a slow calm puff of fresh air! Your parrot whispers: To breathe in Hindi is <lang xml:lang='hi-IN'>साँस लेना</lang>. <break time='300ms'/>. Say saans lena to reset!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "theek_hona",
+      "is_review": false,
+      "prompt_ssml": "The teddy bear hops up smiling brightly! Your parrot whispers: To get well in Hindi is <lang xml:lang='hi-IN'>ठीक होना</lang>. <break time='300ms'/>. Say theek hona to cheer!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "aaraam",
+      "prompt_ssml": "Recall Lock 1! Swing in the cozy sunny hammock—what is rest in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with aa...",
+      "choice_hint_ssml": "Try saying aaraam!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>आराम</lang>, aaraam! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "patti",
+      "prompt_ssml": "Recall Lock 2! Wrap a neat white strip on the scratch—say bandage in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with pa...",
+      "choice_hint_ssml": "Try saying patti!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>पट्टी</lang>, patti! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "kasrat",
+      "prompt_ssml": "Recall Lock 3! Power up with jumping jacks—what is exercise in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ka...",
+      "choice_hint_ssml": "Try saying kasrat!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>कसरत</lang>, kasrat! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "saans_lena",
+      "prompt_ssml": "Recall Lock 4! Take a slow calm puff of air—say to breathe in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with sa...",
+      "choice_hint_ssml": "Try saying saans lena!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>साँस लेना</lang>, saans lena! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

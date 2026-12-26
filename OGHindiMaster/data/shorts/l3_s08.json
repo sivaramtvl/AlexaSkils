@@ -1,0 +1,126 @@
+{
+  "short_id": "l3_s08",
+  "mode": "magic_doors",
+  "level": 3,
+  "title": "The Weeklong Express",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "samay",
+      "is_review": false,
+      "prompt_ssml": "A golden hourglass flips in the engine room! Your parrot whispers: Time in Hindi is <lang xml:lang='hi-IN'>समय</lang>. <break time='300ms'/>. Say samay to start the race!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "ghanta",
+      "is_review": false,
+      "prompt_ssml": "Sixty ticks spin around the giant brass dial! Your parrot whispers: Hour in Hindi is <lang xml:lang='hi-IN'>घंटा</lang>. <break time='300ms'/>. Say ghanta to chime once!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "minute",
+      "is_review": false,
+      "prompt_ssml": "A tiny hand darts to the next notch! Your parrot whispers: Minute in Hindi is <lang xml:lang='hi-IN'>मिनट</lang>. <break time='300ms'/>. Say minute to sprint fast!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "somwaar",
+      "is_review": false,
+      "prompt_ssml": "Gate one opens the brand-new week! Your parrot whispers: Monday in Hindi is <lang xml:lang='hi-IN'>सोमवार</lang>. <break time='300ms'/>. Say somwaar to roll out!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "mangalwaar",
+      "is_review": false,
+      "prompt_ssml": "Gate two shines bright red! Your parrot whispers: Tuesday in Hindi is <lang xml:lang='hi-IN'>मंगलवार</lang>. <break time='300ms'/>. Say mangalwaar to zoom through!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "budhwaar",
+      "is_review": false,
+      "prompt_ssml": "Gate three sits right in the middle! Your parrot whispers: Wednesday in Hindi is <lang xml:lang='hi-IN'>बुधवार</lang>. <break time='300ms'/>. Say budhwaar to blow the whistle!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "guruwaar",
+      "is_review": false,
+      "prompt_ssml": "Gate four gleams bright yellow! Your parrot whispers: Thursday in Hindi is <lang xml:lang='hi-IN'>गुरुवार</lang>. <break time='300ms'/>. Say guruwaar to wave the flag!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "shukrwaar",
+      "is_review": false,
+      "prompt_ssml": "Gate five sparkles before the weekend! Your parrot whispers: Friday in Hindi is <lang xml:lang='hi-IN'>शुक्रवार</lang>. <break time='300ms'/>. Say shukrwaar to high-five!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "shaniwaar",
+      "is_review": false,
+      "prompt_ssml": "Gate six opens to playground fun! Your parrot whispers: Saturday in Hindi is <lang xml:lang='hi-IN'>शनिवार</lang>. <break time='300ms'/>. Say shaniwaar to leap out!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "raviwaar",
+      "is_review": false,
+      "prompt_ssml": "Gate seven chimes for holiday rest! Your parrot whispers: Sunday in Hindi is <lang xml:lang='hi-IN'>रविवार</lang>. <break time='300ms'/>. Say raviwaar to cheer loud!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "samay",
+      "prompt_ssml": "Recall Lock 1! Flip the golden hourglass—what is time in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with sa...",
+      "choice_hint_ssml": "Try saying samay!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>समय</lang>, samay! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "somwaar",
+      "prompt_ssml": "Recall Lock 2! Open the first day of the week—say Monday in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with so...",
+      "choice_hint_ssml": "Try saying somwaar!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>सोमवार</lang>, somwaar! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "budhwaar",
+      "prompt_ssml": "Recall Lock 3! Reach the middle of the week—what is Wednesday in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with bu...",
+      "choice_hint_ssml": "Try saying budhwaar!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>बुधवार</lang>, budhwaar! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "raviwaar",
+      "prompt_ssml": "Recall Lock 4! Chime the final holiday gate—say Sunday in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ra...",
+      "choice_hint_ssml": "Try saying raviwaar!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>रविवार</lang>, raviwaar! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

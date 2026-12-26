@@ -1,0 +1,126 @@
+{
+  "short_id": "l1_s04",
+  "mode": "magic_doors",
+  "level": 1,
+  "title": "The Lost Crown Vault",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "tumhara",
+      "is_review": false,
+      "prompt_ssml": "A blue parrot drops a silver whistle! Your parrot whispers: Your (casual) in Hindi is <lang xml:lang='hi-IN'>तुम्हारा</lang>. <break time='300ms'/>. Say tumhara to hand it over!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "aapka",
+      "is_review": false,
+      "prompt_ssml": "The king dropped his royal scarf! Your parrot whispers: Your (polite) in Hindi is <lang xml:lang='hi-IN'>आपका</lang>. <break time='300ms'/>. Say aapka to return it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "hamara",
+      "is_review": false,
+      "prompt_ssml": "You and your squad built a treehouse! Your parrot whispers: Our in Hindi is <lang xml:lang='hi-IN'>हमारा</lang>. <break time='300ms'/>. Say hamara to raise the flag!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "uska",
+      "is_review": false,
+      "prompt_ssml": "A fox left a tiny lantern on a rock! Your parrot whispers: His / Her in Hindi is <lang xml:lang='hi-IN'>उसका</lang>. <break time='300ms'/>. Say uska to light it back!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "iska",
+      "is_review": false,
+      "prompt_ssml": "A glowing egg shakes on the velvet pillow! Your parrot whispers: Its / This one's in Hindi is <lang xml:lang='hi-IN'>इसका</lang>. <break time='300ms'/>. Say iska to open the shell!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "unka",
+      "is_review": false,
+      "prompt_ssml": "Three elves left their sleigh outside! Your parrot whispers: Their in Hindi is <lang xml:lang='hi-IN'>उनका</lang>. <break time='300ms'/>. Say unka to park it safely!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "inka",
+      "is_review": false,
+      "prompt_ssml": "These dancing penguins dropped a drum! Your parrot whispers: These people's in Hindi is <lang xml:lang='hi-IN'>इनका</lang>. <break time='300ms'/>. Say inka to pass it back!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "koi",
+      "is_review": false,
+      "prompt_ssml": "Footprints rattle behind the curtain! Your parrot whispers: Someone in Hindi is <lang xml:lang='hi-IN'>कोई</lang>. <break time='300ms'/>. Say koi to peek behind it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "kuch",
+      "is_review": false,
+      "prompt_ssml": "A sparkling jar hides behind a brick! Your parrot whispers: Something in Hindi is <lang xml:lang='hi-IN'>कुछ</lang>. <break time='300ms'/>. Say kuch to grab the prize!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "sab",
+      "is_review": false,
+      "prompt_ssml": "Every door in the vault clicks open! Your parrot whispers: All / Everyone in Hindi is <lang xml:lang='hi-IN'>सब</lang>. <break time='300ms'/>. Say sab to cheer together!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "hamara",
+      "prompt_ssml": "Recall Lock 1! Your team won the shiny banner—say our in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ha...",
+      "choice_hint_ssml": "Try saying hamara!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>हमारा</lang>, hamara! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "koi",
+      "prompt_ssml": "Recall Lock 2! A shadow moved in the bushes—what is someone in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ko...",
+      "choice_hint_ssml": "Try saying koi!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>कोई</lang>, koi! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "kuch",
+      "prompt_ssml": "Recall Lock 3! You feel a surprise inside the chest—say something in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ku...",
+      "choice_hint_ssml": "Try saying kuch!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>कुछ</lang>, kuch! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "sab",
+      "prompt_ssml": "Recall Lock 4! Every star lights up—what is all / everyone in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with sa...",
+      "choice_hint_ssml": "Try saying sab!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>सब</lang>, sab! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

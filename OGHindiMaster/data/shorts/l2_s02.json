@@ -1,0 +1,126 @@
+{
+  "short_id": "l2_s02",
+  "mode": "magic_doors",
+  "level": 2,
+  "title": "The Village Festival Parade",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "mama",
+      "is_review": false,
+      "prompt_ssml": "A drummer elephant bows at the arch! Your parrot whispers: Maternal uncle in Hindi is <lang xml:lang='hi-IN'>मामा</lang>. <break time='300ms'/>. Say mama to start the beat!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "mami",
+      "is_review": false,
+      "prompt_ssml": "A peacock opens its sparkling feathers! Your parrot whispers: Maternal aunt in Hindi is <lang xml:lang='hi-IN'>मामी</lang>. <break time='300ms'/>. Say mami to march forward!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "dost",
+      "is_review": false,
+      "prompt_ssml": "A puppy brings your lucky cricket cap! Your parrot whispers: Friend in Hindi is <lang xml:lang='hi-IN'>दोस्त</lang>. <break time='300ms'/>. Say dost to team up!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "shikshak",
+      "is_review": false,
+      "prompt_ssml": "A wise parrot holds a glowing chalk stick! Your parrot whispers: Teacher in Hindi is <lang xml:lang='hi-IN'>शिक्षक</lang>. <break time='300ms'/>. Say shikshak to hear the secret riddle!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "baccha",
+      "is_review": false,
+      "prompt_ssml": "A tiny rabbit hops onto the parade float! Your parrot whispers: Child in Hindi is <lang xml:lang='hi-IN'>बच्चा</lang>. <break time='300ms'/>. Say baccha to ring the bell!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "ladka",
+      "is_review": false,
+      "prompt_ssml": "A young acrobat flips over a ribbon! Your parrot whispers: Boy in Hindi is <lang xml:lang='hi-IN'>लड़का</lang>. <break time='300ms'/>. Say ladka to catch the star!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "ladki",
+      "is_review": false,
+      "prompt_ssml": "A clever gymnast spins a golden hoop! Your parrot whispers: Girl in Hindi is <lang xml:lang='hi-IN'>लड़की</lang>. <break time='300ms'/>. Say ladki to clear the path!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "aadmi",
+      "is_review": false,
+      "prompt_ssml": "A strong baker carries a tray of sweets! Your parrot whispers: Man in Hindi is <lang xml:lang='hi-IN'>आदमी</lang>. <break time='300ms'/>. Say aadmi to wave hello!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "aurat",
+      "is_review": false,
+      "prompt_ssml": "A cheerful florist hands you a garland! Your parrot whispers: Woman in Hindi is <lang xml:lang='hi-IN'>औरत</lang>. <break time='300ms'/>. Say aurat to hang it high!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "parivaar",
+      "is_review": false,
+      "prompt_ssml": "Everyone gathers under the glowing banner! Your parrot whispers: Family in Hindi is <lang xml:lang='hi-IN'>परिवार</lang>. <break time='300ms'/>. Say parivaar to burst the confetti!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "dost",
+      "prompt_ssml": "Recall Lock 1! High-five your best teammate—what is friend in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with do...",
+      "choice_hint_ssml": "Try saying dost!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>दोस्त</lang>, dost! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "shikshak",
+      "prompt_ssml": "Recall Lock 2! The wise parrot holds the chalk—say teacher in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with sh...",
+      "choice_hint_ssml": "Try saying shikshak!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>शिक्षक</lang>, shikshak! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "ladka",
+      "prompt_ssml": "Recall Lock 3! The acrobat flips for the star—what is boy in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with la...",
+      "choice_hint_ssml": "Try saying ladka!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>लड़का</lang>, ladka! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "parivaar",
+      "prompt_ssml": "Recall Lock 4! Everyone cheers under one banner—say family in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with pa...",
+      "choice_hint_ssml": "Try saying parivaar!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>परिवार</lang>, parivaar! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "short_id": "l1_s06",
+  "mode": "magic_doors",
+  "level": 1,
+  "title": "The Rocket Countdown (11 to 20)",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "gyarah",
+      "is_review": false,
+      "prompt_ssml": "The fuel gauge blinks past ten! Your parrot whispers: Eleven in Hindi is <lang xml:lang='hi-IN'>ग्यारह</lang>. <break time='300ms'/>. Say gyarah to charge the engine!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "baarah",
+      "is_review": false,
+      "prompt_ssml": "A dozen moon rocks float past the hatch! Your parrot whispers: Twelve in Hindi is <lang xml:lang='hi-IN'>बारह</lang>. <break time='300ms'/>. Say baarah to dodge them!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "terah",
+      "is_review": false,
+      "prompt_ssml": "Thirteen blinking buttons light the panel! Your parrot whispers: Thirteen in Hindi is <lang xml:lang='hi-IN'>तेरह</lang>. <break time='300ms'/>. Say terah to turn on shields!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "chaudah",
+      "is_review": false,
+      "prompt_ssml": "Fourteen comets zoom around the ring! Your parrot whispers: Fourteen in Hindi is <lang xml:lang='hi-IN'>चौदह</lang>. <break time='300ms'/>. Say chaudah to steer left!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "pandrah",
+      "is_review": false,
+      "prompt_ssml": "Fifteen tiny astronauts wave from Mars! Your parrot whispers: Fifteen in Hindi is <lang xml:lang='hi-IN'>पंद्रह</lang>. <break time='300ms'/>. Say pandrah to beam hello!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "solah",
+      "is_review": false,
+      "prompt_ssml": "Sixteen solar panels fold open! Your parrot whispers: Sixteen in Hindi is <lang xml:lang='hi-IN'>सोलह</lang>. <break time='300ms'/>. Say solah to catch sunlight!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "satrah",
+      "is_review": false,
+      "prompt_ssml": "Seventeen satellite dishes spin in sync! Your parrot whispers: Seventeen in Hindi is <lang xml:lang='hi-IN'>सत्रह</lang>. <break time='300ms'/>. Say satrah to tune in!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "atharah",
+      "is_review": false,
+      "prompt_ssml": "Eighteen space gears click into place! Your parrot whispers: Eighteen in Hindi is <lang xml:lang='hi-IN'>अठारह</lang>. <break time='300ms'/>. Say atharah to lock the hatch!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "unnees",
+      "is_review": false,
+      "prompt_ssml": "Nineteen sparkles burst from the thrusters! Your parrot whispers: Nineteen in Hindi is <lang xml:lang='hi-IN'>उन्नीस</lang>. <break time='300ms'/>. Say unnees to hold tight!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "bees",
+      "is_review": false,
+      "prompt_ssml": "The blast-off switch glows bright green! Your parrot whispers: Twenty in Hindi is <lang xml:lang='hi-IN'>बीस</lang>. <break time='300ms'/>. Say bees to launch!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "baarah",
+      "prompt_ssml": "Recall Lock 1! A dozen eggs on the space kitchen counter—say twelve in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ba...",
+      "choice_hint_ssml": "Try saying baarah!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>बारह</lang>, baarah! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "pandrah",
+      "prompt_ssml": "Recall Lock 2! Halfway to twenty—what is fifteen in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with pa...",
+      "choice_hint_ssml": "Try saying pandrah!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>पंद्रह</lang>, pandrah! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "unnees",
+      "prompt_ssml": "Recall Lock 3! Almost ready for blast-off—say nineteen in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with un...",
+      "choice_hint_ssml": "Try saying unnees!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>उन्नीस</lang>, unnees! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "bees",
+      "prompt_ssml": "Recall Lock 4! Hit the launch button—what is twenty in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with be...",
+      "choice_hint_ssml": "Try saying bees!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>बीस</lang>, bees! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

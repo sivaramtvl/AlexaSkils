@@ -1,0 +1,126 @@
+{
+  "short_id": "l6_s03",
+  "mode": "magic_doors",
+  "level": 6,
+  "title": "The Secret Spice Bazaar",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "haldi",
+      "is_review": false,
+      "prompt_ssml": "A bright yellow powder colors the curry! Your parrot whispers: Turmeric in Hindi is <lang xml:lang='hi-IN'>हल्दी</lang>. <break time='300ms'/>. Say haldi to add a pinch!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "mirch",
+      "is_review": false,
+      "prompt_ssml": "A fiery red pod makes the chef sneeze! Your parrot whispers: Chili in Hindi is <lang xml:lang='hi-IN'>मिर्च</lang>. <break time='300ms'/>. Say mirch to spice it up!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "pyaaz",
+      "is_review": false,
+      "prompt_ssml": "A crunchy purple bulb makes your eyes blink! Your parrot whispers: Onion in Hindi is <lang xml:lang='hi-IN'>प्याज़</lang>. <break time='300ms'/>. Say pyaaz to chop it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "lehsun",
+      "is_review": false,
+      "prompt_ssml": "Tiny white cloves perfume the warm pan! Your parrot whispers: Garlic in Hindi is <lang xml:lang='hi-IN'>लहसुन</lang>. <break time='300ms'/>. Say lehsun to toss them in!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "adrak",
+      "is_review": false,
+      "prompt_ssml": "A knobby golden root zings up hot tea! Your parrot whispers: Ginger in Hindi is <lang xml:lang='hi-IN'>अदरक</lang>. <break time='300ms'/>. Say adrak to grate it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "dhaniya",
+      "is_review": false,
+      "prompt_ssml": "Fresh green leaves sprinkle over warm soup! Your parrot whispers: Coriander in Hindi is <lang xml:lang='hi-IN'>धनिया</lang>. <break time='300ms'/>. Say dhaniya to garnish!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "jeera",
+      "is_review": false,
+      "prompt_ssml": "Tiny brown seeds crackle in hot oil! Your parrot whispers: Cumin in Hindi is <lang xml:lang='hi-IN'>जीरा</lang>. <break time='300ms'/>. Say jeera to pop them!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "rai",
+      "is_review": false,
+      "prompt_ssml": "Tiny black specks dance inside the skillet! Your parrot whispers: Mustard seeds in Hindi is <lang xml:lang='hi-IN'>राई</lang>. <break time='300ms'/>. Say rai to hear them sizzle!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "elaichi",
+      "is_review": false,
+      "prompt_ssml": "Sweet green pods scent the creamy kheer! Your parrot whispers: Cardamom in Hindi is <lang xml:lang='hi-IN'>इलायची</lang>. <break time='300ms'/>. Say elaichi to crush them!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "laung",
+      "is_review": false,
+      "prompt_ssml": "A tiny dark bud sparks a warm aroma! Your parrot whispers: Clove in Hindi is <lang xml:lang='hi-IN'>लौंग</lang>. <break time='300ms'/>. Say laung to complete the spice box!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "haldi",
+      "prompt_ssml": "Recall Lock 1! Sprinkle the bright yellow powder—what is turmeric in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ha...",
+      "choice_hint_ssml": "Try saying haldi!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>हल्दी</lang>, haldi! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "pyaaz",
+      "prompt_ssml": "Recall Lock 2! Chop the crunchy purple bulb—say onion in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with py...",
+      "choice_hint_ssml": "Try saying pyaaz!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>प्याज़</lang>, pyaaz! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "lehsun",
+      "prompt_ssml": "Recall Lock 3! Toss in tiny white fragrant cloves—what is garlic in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with le...",
+      "choice_hint_ssml": "Try saying lehsun!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>लहसुन</lang>, lehsun! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "dhaniya",
+      "prompt_ssml": "Recall Lock 4! Garnish soup with fresh green leaves—say coriander in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with dh...",
+      "choice_hint_ssml": "Try saying dhaniya!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>धनिया</lang>, dhaniya! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

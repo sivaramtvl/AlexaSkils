@@ -1,0 +1,126 @@
+{
+  "short_id": "l8_s15",
+  "mode": "magic_doors",
+  "level": 8,
+  "title": "The Level 8 Grand Champion Gate (Review)",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "namaste",
+      "is_review": false,
+      "prompt_ssml": "Morning sun shines across the city! Your parrot whispers: Hello in Hindi is <lang xml:lang='hi-IN'>नमस्ते</lang>. <break time='300ms'/> (Level 1 review). Say namaste to enter!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "kitaab",
+      "is_review": false,
+      "prompt_ssml": "Open the library gate with your card! Your parrot whispers: Book in Hindi is <lang xml:lang='hi-IN'>किताब</lang>. <break time='300ms'/> (Level 3 review). Say kitaab to pass!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "swasthya",
+      "is_review": true,
+      "prompt_ssml": "A sparkling heart glows on your jacket! Your parrot whispers: Health in Hindi is <lang xml:lang='hi-IN'>स्वास्थ्य</lang>. <break time='300ms'/> . Say swasthya to unlock gate one!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "inaam",
+      "is_review": true,
+      "prompt_ssml": "A shiny golden trophy sits on velvet! Your parrot whispers: Prize in Hindi is <lang xml:lang='hi-IN'>इनाम</lang>. <break time='300ms'/> . Say inaam to lift!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "baansuri",
+      "is_review": true,
+      "prompt_ssml": "Sweet bamboo notes unlock the archway! Your parrot whispers: Flute in Hindi is <lang xml:lang='hi-IN'>बाँसुरी</lang>. <break time='300ms'/> . Say baansuri to dance!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "ganit",
+      "is_review": true,
+      "prompt_ssml": "Numbers sparkle on the puzzle door! Your parrot whispers: Mathematics in Hindi is <lang xml:lang='hi-IN'>गणित</lang>. <break time='300ms'/> . Say ganit to solve!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "suraksha_taala",
+      "is_review": true,
+      "prompt_ssml": "Type the secret code at the terminal! Your parrot whispers: Password in Hindi is <lang xml:lang='hi-IN'>पासवर्ड</lang>. <break time='300ms'/> . Say suraksha-taala to unlock gate two!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "padosi",
+      "is_review": true,
+      "prompt_ssml": "Your friendly street waves goodbye! Your parrot whispers: Neighbor in Hindi is <lang xml:lang='hi-IN'>पड़ोसी</lang>. <break time='300ms'/> . Say padosi to smile!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "dhanyavaad",
+      "is_review": false,
+      "prompt_ssml": "You turn around to hug your parrot! Your parrot whispers: Thank you in Hindi is <lang xml:lang='hi-IN'>धन्यवाद</lang>. <break time='300ms'/> (Level 1 review). Say dhanyavaad for Level 8!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "alvida",
+      "is_review": false,
+      "prompt_ssml": "The portal to Level 9 sparkles silver! Your parrot whispers: Goodbye in Hindi is <lang xml:lang='hi-IN'>अलविदा</lang>. <break time='300ms'/> (Level 1 review). Say alvida to Level 8!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "swasthya",
+      "prompt_ssml": "Recall Lock 1! Light up the glowing wellness heart—what is health in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with sw...",
+      "choice_hint_ssml": "Try saying swasthya!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>स्वास्थ्य</lang>, swasthya! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "inaam",
+      "prompt_ssml": "Recall Lock 2! Lift the shiny golden trophy—say prize in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with in...",
+      "choice_hint_ssml": "Try saying inaam!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>इनाम</lang>, inaam! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "suraksha_taala",
+      "prompt_ssml": "Recall Lock 3! Guard your terminal with secret digits—what is password in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with su...",
+      "choice_hint_ssml": "Try saying suraksha-taala!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>पासवर्ड</lang>, suraksha-taala! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "padosi",
+      "prompt_ssml": "Recall Lock 4! Wave to the folks next door—say neighbor in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with pa...",
+      "choice_hint_ssml": "Try saying padosi!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>पड़ोसी</lang>, padosi! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

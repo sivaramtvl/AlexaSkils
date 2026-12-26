@@ -1,0 +1,126 @@
+{
+  "short_id": "l2_s15",
+  "mode": "magic_doors",
+  "level": 2,
+  "title": "The Level 2 Grand Champion Gate (Review)",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "namaste",
+      "is_review": false,
+      "prompt_ssml": "Morning light spills over your castle! Your parrot whispers: Hello in Hindi is <lang xml:lang='hi-IN'>नमस्ते</lang>. <break time='300ms'/> (Level 1 review). Say namaste to wake the guards!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "maa",
+      "is_review": true,
+      "prompt_ssml": "Your parents cheer from the balcony! Your parrot whispers: Mother in Hindi is <lang xml:lang='hi-IN'>माँ</lang>. <break time='300ms'/> . Say maa to wave up!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "pita",
+      "is_review": true,
+      "prompt_ssml": "A golden trophy shines on the stand! Your parrot whispers: Father in Hindi is <lang xml:lang='hi-IN'>पिता</lang>. <break time='300ms'/> . Say pita to bow proudly!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "aankh",
+      "is_review": true,
+      "prompt_ssml": "A robot blinks its bright blue eyes! Your parrot whispers: Eye in Hindi is <lang xml:lang='hi-IN'>आँख</lang>. <break time='300ms'/> . Say aankh to unlock gate one!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "dil",
+      "is_review": true,
+      "prompt_ssml": "A drum beats inside your brave chest! Your parrot whispers: Heart in Hindi is <lang xml:lang='hi-IN'>दिल</lang>. <break time='300ms'/> . Say dil to unlock gate two!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "aam",
+      "is_review": true,
+      "prompt_ssml": "A mango smoothie appears on the tray! Your parrot whispers: Mango in Hindi is <lang xml:lang='hi-IN'>आम</lang>. <break time='300ms'/> . Say aam to take a sip!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "pankha",
+      "is_review": true,
+      "prompt_ssml": "A cool breeze spins the silver blades! Your parrot whispers: Fan in Hindi is <lang xml:lang='hi-IN'>पंखा</lang>. <break time='300ms'/> . Say pankha to cool the hall!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "samajhna",
+      "is_review": true,
+      "prompt_ssml": "You cracked every riddle this level! Your parrot whispers: To understand in Hindi is <lang xml:lang='hi-IN'>समझना</lang>. <break time='300ms'/> . Say samajhna to shine bright!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "dhanyavaad",
+      "is_review": false,
+      "prompt_ssml": "You turn around to cheer your parrot! Your parrot whispers: Thank you in Hindi is <lang xml:lang='hi-IN'>धन्यवाद</lang>. <break time='300ms'/> (Level 1 review). Say dhanyavaad for the adventure!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "alvida",
+      "is_review": false,
+      "prompt_ssml": "The glowing portal to Level 3 swings open! Your parrot whispers: Goodbye in Hindi is <lang xml:lang='hi-IN'>अलविदा</lang>. <break time='300ms'/> (Level 1 review). Say alvida to Level 2!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "namaste",
+      "prompt_ssml": "Recall Lock 1! Greet the castle guards—what is hello in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with na-mas...",
+      "choice_hint_ssml": "Try saying namaste!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>नमस्ते</lang>, namaste! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "aankh",
+      "prompt_ssml": "Recall Lock 2! Unlock the robot's bright lens—say eye in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with aa...",
+      "choice_hint_ssml": "Try saying aankh!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>आँख</lang>, aankh! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "aam",
+      "prompt_ssml": "Recall Lock 3! Sip the golden smoothie—what is mango in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with aa...",
+      "choice_hint_ssml": "Try saying aam!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>आम</lang>, aam! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "samajhna",
+      "prompt_ssml": "Recall Lock 4! Finish Level 2 with flair—say to understand in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with sa...",
+      "choice_hint_ssml": "Try saying samajhna!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>समझना</lang>, samajhna! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+# Dependencies & build artifacts
+node_modules/
+*.zip
+*.apk
+
+# Android / Gradle
+.gradle/
+.kotlin/
+**/build/
+local.properties
+
+# OS & logs
+.DS_Store
+*.log

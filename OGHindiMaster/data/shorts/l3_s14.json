@@ -1,0 +1,126 @@
+{
+  "short_id": "l3_s14",
+  "mode": "magic_doors",
+  "level": 3,
+  "title": "The School Day Challenge (Review)",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "subah",
+      "is_review": true,
+      "prompt_ssml": "The morning sun greets you early! Your parrot whispers: Morning in Hindi is <lang xml:lang='hi-IN'>सुबह</lang>. <break time='300ms'/> . Say subah to pack up!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "basta",
+      "is_review": true,
+      "prompt_ssml": "Sling your gear over both shoulders! Your parrot whispers: School bag in Hindi is <lang xml:lang='hi-IN'>बस्ता</lang>. <break time='300ms'/> . Say basta to head out!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "kitaab",
+      "is_review": true,
+      "prompt_ssml": "Open your favorite adventure story! Your parrot whispers: Book in Hindi is <lang xml:lang='hi-IN'>किताब</lang>. <break time='300ms'/> . Say kitaab to turn to page one!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "kalam",
+      "is_review": true,
+      "prompt_ssml": "Sketch a dragon with your blue ink! Your parrot whispers: Pen in Hindi is <lang xml:lang='hi-IN'>कलम</lang>. <break time='300ms'/> . Say kalam to draw fast!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "prashna",
+      "is_review": true,
+      "prompt_ssml": "A tricky riddle pops on the board! Your parrot whispers: Question in Hindi is <lang xml:lang='hi-IN'>प्रश्न</lang>. <break time='300ms'/> . Say prashna to read it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "uttar",
+      "is_review": true,
+      "prompt_ssml": "Shout out your clever solution! Your parrot whispers: Answer in Hindi is <lang xml:lang='hi-IN'>उत्तर</lang>. <break time='300ms'/> . Say uttar to earn a gold star!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "kahani",
+      "is_review": true,
+      "prompt_ssml": "Read a fun tale with your classmates! Your parrot whispers: Story in Hindi is <lang xml:lang='hi-IN'>कहानी</lang>. <break time='300ms'/> . Say kahani to cheer!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "khel",
+      "is_review": true,
+      "prompt_ssml": "Sprint outside to the swings! Your parrot whispers: Game in Hindi is <lang xml:lang='hi-IN'>खेल</lang>. <break time='300ms'/> . Say khel to start recess!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "koodna",
+      "is_review": true,
+      "prompt_ssml": "Leap over the playground chalk line! Your parrot whispers: To jump in Hindi is <lang xml:lang='hi-IN'>कूदना</lang>. <break time='300ms'/> . Say koodna to win!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "cycle",
+      "is_review": true,
+      "prompt_ssml": "Ring-ring! Time to ride home! Your parrot whispers: Bicycle in Hindi is <lang xml:lang='hi-IN'>साइकिल</lang>. <break time='300ms'/> . Say cycle to pedal off!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "basta",
+      "prompt_ssml": "Recall Lock 1! Sling your packed gear on—what is school bag in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ba...",
+      "choice_hint_ssml": "Try saying basta!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>बस्ता</lang>, basta! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "kitaab",
+      "prompt_ssml": "Recall Lock 2! Open your favorite adventure story—say book in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ki...",
+      "choice_hint_ssml": "Try saying kitaab!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>किताब</lang>, kitaab! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "uttar",
+      "prompt_ssml": "Recall Lock 3! Earn a star with your reply—what is answer in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ut...",
+      "choice_hint_ssml": "Try saying uttar!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>उत्तर</lang>, uttar! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "cycle",
+      "prompt_ssml": "Recall Lock 4! Pedal fast toward home—say bicycle in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with cy...",
+      "choice_hint_ssml": "Try saying cycle!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>साइकिल</lang>, cycle! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

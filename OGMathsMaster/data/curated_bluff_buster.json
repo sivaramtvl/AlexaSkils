@@ -1,0 +1,2702 @@
+[
+  {
+    "id": "bluff_l1_01",
+    "mode": "BLUFF_BUSTER",
+    "level": 1,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 5 times 6 is 30.",
+    "answer": true,
+    "reveal": "True! 5 times 6 is 30."
+  },
+  {
+    "id": "bluff_l1_02",
+    "mode": "BLUFF_BUSTER",
+    "level": 1,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 4 times 8 is 36.",
+    "answer": false,
+    "reveal": "False! 4 times 8 is 32."
+  },
+  {
+    "id": "bluff_l1_03",
+    "mode": "BLUFF_BUSTER",
+    "level": 1,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 15 plus 15 is 30.",
+    "answer": true,
+    "reveal": "True! 15 plus 15 is 30."
+  },
+  {
+    "id": "bluff_l1_04",
+    "mode": "BLUFF_BUSTER",
+    "level": 1,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 20 minus 7 is 14.",
+    "answer": false,
+    "reveal": "False! 20 minus 7 is 13."
+  },
+  {
+    "id": "bluff_l1_05",
+    "mode": "BLUFF_BUSTER",
+    "level": 1,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 3 times 9 is 27.",
+    "answer": true,
+    "reveal": "True! 3 times 9 is 27."
+  },
+  {
+    "id": "bluff_l1_06",
+    "mode": "BLUFF_BUSTER",
+    "level": 1,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 10 times 7 is 75.",
+    "answer": false,
+    "reveal": "False! 10 times 7 is 70."
+  },
+  {
+    "id": "bluff_l1_07",
+    "mode": "BLUFF_BUSTER",
+    "level": 1,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 12 plus 9 is 21.",
+    "answer": true,
+    "reveal": "True! 12 plus 9 is 21."
+  },
+  {
+    "id": "bluff_l1_08",
+    "mode": "BLUFF_BUSTER",
+    "level": 1,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 25 minus 8 is 18.",
+    "answer": false,
+    "reveal": "False! 25 minus 8 is 17."
+  },
+  {
+    "id": "bluff_l1_09",
+    "mode": "BLUFF_BUSTER",
+    "level": 1,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 2 times 14 is 28.",
+    "answer": true,
+    "reveal": "True! 2 times 14 is 28."
+  },
+  {
+    "id": "bluff_l1_10",
+    "mode": "BLUFF_BUSTER",
+    "level": 1,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 30 plus 15 is 55.",
+    "answer": false,
+    "reveal": "False! 30 plus 15 is 45."
+  },
+  {
+    "id": "bluff_l1_11",
+    "mode": "BLUFF_BUSTER",
+    "level": 1,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 4 times 6 is 24.",
+    "answer": true,
+    "reveal": "True! 4 times 6 is 24."
+  },
+  {
+    "id": "bluff_l1_12",
+    "mode": "BLUFF_BUSTER",
+    "level": 1,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 5 times 8 is 45.",
+    "answer": false,
+    "reveal": "False! 5 times 8 is 40."
+  },
+  {
+    "id": "bluff_l1_13",
+    "mode": "BLUFF_BUSTER",
+    "level": 1,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 18 plus 12 is 30.",
+    "answer": true,
+    "reveal": "True! 18 plus 12 is 30."
+  },
+  {
+    "id": "bluff_l1_14",
+    "mode": "BLUFF_BUSTER",
+    "level": 1,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 40 minus 15 is 35.",
+    "answer": false,
+    "reveal": "False! 40 minus 15 is 25."
+  },
+  {
+    "id": "bluff_l1_15",
+    "mode": "BLUFF_BUSTER",
+    "level": 1,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 3 times 6 is 18.",
+    "answer": true,
+    "reveal": "True! 3 times 6 is 18."
+  },
+  {
+    "id": "bluff_l1_16",
+    "mode": "BLUFF_BUSTER",
+    "level": 1,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 2 times 9 is 16.",
+    "answer": false,
+    "reveal": "False! 2 times 9 is 18."
+  },
+  {
+    "id": "bluff_l1_17",
+    "mode": "BLUFF_BUSTER",
+    "level": 1,
+    "kind": "NUMBER",
+    "prompt": "Is 28 closer to 20 or 30?",
+    "answer": 30,
+    "reveal": "28 is closer to 30."
+  },
+  {
+    "id": "bluff_l1_18",
+    "mode": "BLUFF_BUSTER",
+    "level": 1,
+    "kind": "NUMBER",
+    "prompt": "Is 42 closer to 40 or 50?",
+    "answer": 40,
+    "reveal": "42 is closer to 40."
+  },
+  {
+    "id": "bluff_l1_19",
+    "mode": "BLUFF_BUSTER",
+    "level": 1,
+    "kind": "NUMBER",
+    "prompt": "Is 19 closer to 10 or 20?",
+    "answer": 20,
+    "reveal": "19 is closer to 20."
+  },
+  {
+    "id": "bluff_l1_20",
+    "mode": "BLUFF_BUSTER",
+    "level": 1,
+    "kind": "NUMBER",
+    "prompt": "Is 33 closer to 30 or 40?",
+    "answer": 30,
+    "reveal": "33 is closer to 30."
+  },
+  {
+    "id": "bluff_l2_01",
+    "mode": "BLUFF_BUSTER",
+    "level": 2,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 8 times 7 is 54.",
+    "answer": false,
+    "reveal": "False! 8 times 7 is 56."
+  },
+  {
+    "id": "bluff_l2_02",
+    "mode": "BLUFF_BUSTER",
+    "level": 2,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 6 times 9 is 54.",
+    "answer": true,
+    "reveal": "True! 6 times 9 is 54."
+  },
+  {
+    "id": "bluff_l2_03",
+    "mode": "BLUFF_BUSTER",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "Is 39 plus 44 closer to 80 or 90?",
+    "answer": 80,
+    "reveal": "39 plus 44 is 83, so it is closer to 80."
+  },
+  {
+    "id": "bluff_l2_04",
+    "mode": "BLUFF_BUSTER",
+    "level": 2,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 9 times 8 is 72.",
+    "answer": true,
+    "reveal": "True! 9 times 8 is 72."
+  },
+  {
+    "id": "bluff_l2_05",
+    "mode": "BLUFF_BUSTER",
+    "level": 2,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 7 times 6 is 44.",
+    "answer": false,
+    "reveal": "False! 7 times 6 is 42."
+  },
+  {
+    "id": "bluff_l2_06",
+    "mode": "BLUFF_BUSTER",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "Is 28 plus 59 closer to 80 or 90?",
+    "answer": 90,
+    "reveal": "28 plus 59 is 87, so it is closer to 90."
+  },
+  {
+    "id": "bluff_l2_07",
+    "mode": "BLUFF_BUSTER",
+    "level": 2,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 49 plus 36 is 85.",
+    "answer": true,
+    "reveal": "True! 49 plus 36 is 85."
+  },
+  {
+    "id": "bluff_l2_08",
+    "mode": "BLUFF_BUSTER",
+    "level": 2,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 73 minus 28 is 46.",
+    "answer": false,
+    "reveal": "False! 73 minus 28 is 45."
+  },
+  {
+    "id": "bluff_l2_09",
+    "mode": "BLUFF_BUSTER",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "Is 61 minus 19 closer to 40 or 50?",
+    "answer": 40,
+    "reveal": "61 minus 19 is 42, so it is closer to 40."
+  },
+  {
+    "id": "bluff_l2_10",
+    "mode": "BLUFF_BUSTER",
+    "level": 2,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 9 times 9 is 82.",
+    "answer": false,
+    "reveal": "False! 9 times 9 is 81."
+  },
+  {
+    "id": "bluff_l2_11",
+    "mode": "BLUFF_BUSTER",
+    "level": 2,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 8 times 8 is 64.",
+    "answer": true,
+    "reveal": "True! 8 times 8 is 64."
+  },
+  {
+    "id": "bluff_l2_12",
+    "mode": "BLUFF_BUSTER",
+    "level": 2,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 7 times 9 is 64.",
+    "answer": false,
+    "reveal": "False! 7 times 9 is 63."
+  },
+  {
+    "id": "bluff_l2_13",
+    "mode": "BLUFF_BUSTER",
+    "level": 2,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 6 times 8 is 48.",
+    "answer": true,
+    "reveal": "True! 6 times 8 is 48."
+  },
+  {
+    "id": "bluff_l2_14",
+    "mode": "BLUFF_BUSTER",
+    "level": 2,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 7 times 7 is 48.",
+    "answer": false,
+    "reveal": "False! 7 times 7 is 49."
+  },
+  {
+    "id": "bluff_l2_15",
+    "mode": "BLUFF_BUSTER",
+    "level": 2,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 6 times 6 is 36.",
+    "answer": true,
+    "reveal": "True! 6 times 6 is 36."
+  },
+  {
+    "id": "bluff_l2_16",
+    "mode": "BLUFF_BUSTER",
+    "level": 2,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 9 times 7 is 62.",
+    "answer": false,
+    "reveal": "False! 9 times 7 is 63."
+  },
+  {
+    "id": "bluff_l2_17",
+    "mode": "BLUFF_BUSTER",
+    "level": 2,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 8 times 6 is 46.",
+    "answer": false,
+    "reveal": "False! 8 times 6 is 48."
+  },
+  {
+    "id": "bluff_l2_18",
+    "mode": "BLUFF_BUSTER",
+    "level": 2,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 9 times 6 is 56.",
+    "answer": false,
+    "reveal": "False! 9 times 6 is 54."
+  },
+  {
+    "id": "bluff_l2_19",
+    "mode": "BLUFF_BUSTER",
+    "level": 2,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 57 plus 26 is 83.",
+    "answer": true,
+    "reveal": "True! 57 plus 26 is 83."
+  },
+  {
+    "id": "bluff_l2_20",
+    "mode": "BLUFF_BUSTER",
+    "level": 2,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 84 minus 39 is 46.",
+    "answer": false,
+    "reveal": "False! 84 minus 39 is 45."
+  },
+  {
+    "id": "bluff_l2_21",
+    "mode": "BLUFF_BUSTER",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "Is 27 plus 45 closer to 70 or 80?",
+    "answer": 70,
+    "reveal": "27 plus 45 is 72, so it is closer to 70."
+  },
+  {
+    "id": "bluff_l2_22",
+    "mode": "BLUFF_BUSTER",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "Is 38 plus 29 closer to 60 or 70?",
+    "answer": 70,
+    "reveal": "38 plus 29 is 67, so it is closer to 70."
+  },
+  {
+    "id": "bluff_l2_23",
+    "mode": "BLUFF_BUSTER",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "Is 52 plus 19 closer to 70 or 80?",
+    "answer": 70,
+    "reveal": "52 plus 19 is 71, so it is closer to 70."
+  },
+  {
+    "id": "bluff_l2_24",
+    "mode": "BLUFF_BUSTER",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "Is 47 plus 49 closer to 90 or 100?",
+    "answer": 100,
+    "reveal": "47 plus 49 is 96, so it is closer to 100."
+  },
+  {
+    "id": "bluff_l2_25",
+    "mode": "BLUFF_BUSTER",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "Is 78 minus 26 closer to 50 or 60?",
+    "answer": 50,
+    "reveal": "78 minus 26 is 52, so it is closer to 50."
+  },
+  {
+    "id": "bluff_l2_26",
+    "mode": "BLUFF_BUSTER",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "Is 93 minus 27 closer to 60 or 70?",
+    "answer": 70,
+    "reveal": "93 minus 27 is 66, so it is closer to 70."
+  },
+  {
+    "id": "bluff_l2_27",
+    "mode": "BLUFF_BUSTER",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "Is 84 minus 36 closer to 40 or 50?",
+    "answer": 50,
+    "reveal": "84 minus 36 is 48, so it is closer to 50."
+  },
+  {
+    "id": "bluff_l2_28",
+    "mode": "BLUFF_BUSTER",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "Is 69 minus 28 closer to 40 or 50?",
+    "answer": 40,
+    "reveal": "69 minus 28 is 41, so it is closer to 40."
+  },
+  {
+    "id": "bluff_l2_29",
+    "mode": "BLUFF_BUSTER",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "Is 18 plus 39 closer to 50 or 60?",
+    "answer": 60,
+    "reveal": "18 plus 39 is 57, so it is closer to 60."
+  },
+  {
+    "id": "bluff_l2_30",
+    "mode": "BLUFF_BUSTER",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "Is 23 plus 41 closer to 60 or 70?",
+    "answer": 60,
+    "reveal": "23 plus 41 is 64, so it is closer to 60."
+  },
+  {
+    "id": "bluff_l2_31",
+    "mode": "BLUFF_BUSTER",
+    "level": 2,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 6 times 8 is bigger than 50.",
+    "answer": false,
+    "reveal": "False! 6 times 8 is 48."
+  },
+  {
+    "id": "bluff_l2_32",
+    "mode": "BLUFF_BUSTER",
+    "level": 2,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 7 times 8 is bigger than 55.",
+    "answer": true,
+    "reveal": "True! 7 times 8 is 56."
+  },
+  {
+    "id": "bluff_l2_33",
+    "mode": "BLUFF_BUSTER",
+    "level": 2,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 9 times 5 is bigger than 40.",
+    "answer": true,
+    "reveal": "True! 9 times 5 is 45."
+  },
+  {
+    "id": "bluff_l2_34",
+    "mode": "BLUFF_BUSTER",
+    "level": 2,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 8 times 4 is smaller than 30.",
+    "answer": false,
+    "reveal": "False! 8 times 4 is 32."
+  },
+  {
+    "id": "bluff_l2_35",
+    "mode": "BLUFF_BUSTER",
+    "level": 2,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: half of 68 is 34.",
+    "answer": true,
+    "reveal": "True! Half of 68 is 34."
+  },
+  {
+    "id": "bluff_l2_36",
+    "mode": "BLUFF_BUSTER",
+    "level": 2,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: half of 86 is 44.",
+    "answer": false,
+    "reveal": "False! Half of 86 is 43."
+  },
+  {
+    "id": "bluff_l2_37",
+    "mode": "BLUFF_BUSTER",
+    "level": 2,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: half of 94 is 47.",
+    "answer": true,
+    "reveal": "True! Half of 94 is 47."
+  },
+  {
+    "id": "bluff_l2_38",
+    "mode": "BLUFF_BUSTER",
+    "level": 2,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: half of 74 is 38.",
+    "answer": false,
+    "reveal": "False! Half of 74 is 37."
+  },
+  {
+    "id": "bluff_l2_39",
+    "mode": "BLUFF_BUSTER",
+    "level": 2,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 38 plus 47 is 85.",
+    "answer": true,
+    "reveal": "True! 38 plus 47 is 85."
+  },
+  {
+    "id": "bluff_l2_40",
+    "mode": "BLUFF_BUSTER",
+    "level": 2,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 62 minus 27 is 34.",
+    "answer": false,
+    "reveal": "False! 62 minus 27 is 35."
+  },
+  {
+    "id": "bluff_l2_41",
+    "mode": "BLUFF_BUSTER",
+    "level": 2,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 44 plus 38 is 82.",
+    "answer": true,
+    "reveal": "True! 44 plus 38 is 82."
+  },
+  {
+    "id": "bluff_l2_42",
+    "mode": "BLUFF_BUSTER",
+    "level": 2,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 91 minus 45 is 47.",
+    "answer": false,
+    "reveal": "False! 91 minus 45 is 46."
+  },
+  {
+    "id": "bluff_l2_43",
+    "mode": "BLUFF_BUSTER",
+    "level": 2,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 29 plus 56 is 85.",
+    "answer": true,
+    "reveal": "True! 29 plus 56 is 85."
+  },
+  {
+    "id": "bluff_l2_44",
+    "mode": "BLUFF_BUSTER",
+    "level": 2,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 76 minus 38 is 39.",
+    "answer": false,
+    "reveal": "False! 76 minus 38 is 38."
+  },
+  {
+    "id": "bluff_l2_45",
+    "mode": "BLUFF_BUSTER",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "Is 36 plus 57 closer to 90 or 100?",
+    "answer": 90,
+    "reveal": "36 plus 57 is 93, so it is closer to 90."
+  },
+  {
+    "id": "bluff_l2_46",
+    "mode": "BLUFF_BUSTER",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "Is 49 plus 18 closer to 60 or 70?",
+    "answer": 70,
+    "reveal": "49 plus 18 is 67, so it is closer to 70."
+  },
+  {
+    "id": "bluff_l2_47",
+    "mode": "BLUFF_BUSTER",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "Is 72 minus 39 closer to 30 or 40?",
+    "answer": 30,
+    "reveal": "72 minus 39 is 33, so it is closer to 30."
+  },
+  {
+    "id": "bluff_l2_48",
+    "mode": "BLUFF_BUSTER",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "Is 88 minus 21 closer to 60 or 70?",
+    "answer": 70,
+    "reveal": "88 minus 21 is 67, so it is closer to 70."
+  },
+  {
+    "id": "bluff_l2_49",
+    "mode": "BLUFF_BUSTER",
+    "level": 2,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 9 times 4 is 36.",
+    "answer": true,
+    "reveal": "True! 9 times 4 is 36."
+  },
+  {
+    "id": "bluff_l2_50",
+    "mode": "BLUFF_BUSTER",
+    "level": 2,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 6 times 7 is 41.",
+    "answer": false,
+    "reveal": "False! 6 times 7 is 42."
+  },
+  {
+    "id": "bluff_l3_01",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 25 times 4 is bigger than 95.",
+    "answer": true,
+    "reveal": "True! 25 times 4 is 100."
+  },
+  {
+    "id": "bluff_l3_02",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 12 times 8 is 94.",
+    "answer": false,
+    "reveal": "False! 12 times 8 is 96."
+  },
+  {
+    "id": "bluff_l3_03",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "Is 48 plus 79 closer to 120 or 130?",
+    "answer": 130,
+    "reveal": "48 plus 79 is 127, so it is closer to 130."
+  },
+  {
+    "id": "bluff_l3_04",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 11 times 11 is 121.",
+    "answer": true,
+    "reveal": "True! 11 times 11 is 121."
+  },
+  {
+    "id": "bluff_l3_05",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 9 times 12 is smaller than 105.",
+    "answer": false,
+    "reveal": "False! 9 times 12 is 108."
+  },
+  {
+    "id": "bluff_l3_06",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "Is 141 plus 53 closer to 190 or 200?",
+    "answer": 190,
+    "reveal": "141 plus 53 is 194, so it is closer to 190."
+  },
+  {
+    "id": "bluff_l3_07",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 80 divided by 5 is 16.",
+    "answer": true,
+    "reveal": "True! 80 divided by 5 is 16."
+  },
+  {
+    "id": "bluff_l3_08",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 15 times 6 is 80.",
+    "answer": false,
+    "reveal": "False! 15 times 6 is 90."
+  },
+  {
+    "id": "bluff_l3_09",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "Is 88 plus 64 closer to 150 or 160?",
+    "answer": 150,
+    "reveal": "88 plus 64 is 152, so it is closer to 150."
+  },
+  {
+    "id": "bluff_l3_10",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 100 minus 37 is 63.",
+    "answer": true,
+    "reveal": "True! 100 minus 37 is 63."
+  },
+  {
+    "id": "bluff_l3_11",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 12 times 12 is 142.",
+    "answer": false,
+    "reveal": "False! 12 times 12 is 144."
+  },
+  {
+    "id": "bluff_l3_12",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 11 times 12 is 132.",
+    "answer": true,
+    "reveal": "True! 11 times 12 is 132."
+  },
+  {
+    "id": "bluff_l3_13",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 12 times 7 is 82.",
+    "answer": false,
+    "reveal": "False! 12 times 7 is 84."
+  },
+  {
+    "id": "bluff_l3_14",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 12 times 6 is 72.",
+    "answer": true,
+    "reveal": "True! 12 times 6 is 72."
+  },
+  {
+    "id": "bluff_l3_15",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 11 times 9 is 98.",
+    "answer": false,
+    "reveal": "False! 11 times 9 is 99."
+  },
+  {
+    "id": "bluff_l3_16",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 15 times 4 is 60.",
+    "answer": true,
+    "reveal": "True! 15 times 4 is 60."
+  },
+  {
+    "id": "bluff_l3_17",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 15 times 8 is 110.",
+    "answer": false,
+    "reveal": "False! 15 times 8 is 120."
+  },
+  {
+    "id": "bluff_l3_18",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 25 times 6 is 150.",
+    "answer": true,
+    "reveal": "True! 25 times 6 is 150."
+  },
+  {
+    "id": "bluff_l3_19",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 25 times 5 is 135.",
+    "answer": false,
+    "reveal": "False! 25 times 5 is 125."
+  },
+  {
+    "id": "bluff_l3_20",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 25 times 8 is 200.",
+    "answer": true,
+    "reveal": "True! 25 times 8 is 200."
+  },
+  {
+    "id": "bluff_l3_21",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 144 divided by 12 is 12.",
+    "answer": true,
+    "reveal": "True! 144 divided by 12 is 12."
+  },
+  {
+    "id": "bluff_l3_22",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 96 divided by 8 is 14.",
+    "answer": false,
+    "reveal": "False! 96 divided by 8 is 12."
+  },
+  {
+    "id": "bluff_l3_23",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 108 divided by 9 is 12.",
+    "answer": true,
+    "reveal": "True! 108 divided by 9 is 12."
+  },
+  {
+    "id": "bluff_l3_24",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 120 divided by 8 is 14.",
+    "answer": false,
+    "reveal": "False! 120 divided by 8 is 15."
+  },
+  {
+    "id": "bluff_l3_25",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 90 divided by 6 is 15.",
+    "answer": true,
+    "reveal": "True! 90 divided by 6 is 15."
+  },
+  {
+    "id": "bluff_l3_26",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 84 divided by 7 is 11.",
+    "answer": false,
+    "reveal": "False! 84 divided by 7 is 12."
+  },
+  {
+    "id": "bluff_l3_27",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 132 divided by 11 is 12.",
+    "answer": true,
+    "reveal": "True! 132 divided by 11 is 12."
+  },
+  {
+    "id": "bluff_l3_28",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 75 divided by 5 is 13.",
+    "answer": false,
+    "reveal": "False! 75 divided by 5 is 15."
+  },
+  {
+    "id": "bluff_l3_29",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 100 divided by 4 is 25.",
+    "answer": true,
+    "reveal": "True! 100 divided by 4 is 25."
+  },
+  {
+    "id": "bluff_l3_30",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 98 divided by 7 is 16.",
+    "answer": false,
+    "reveal": "False! 98 divided by 7 is 14."
+  },
+  {
+    "id": "bluff_l3_31",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 12 times 9 is bigger than 100.",
+    "answer": true,
+    "reveal": "True! 12 times 9 is 108."
+  },
+  {
+    "id": "bluff_l3_32",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 15 times 5 is bigger than 80.",
+    "answer": false,
+    "reveal": "False! 15 times 5 is 75."
+  },
+  {
+    "id": "bluff_l3_33",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 11 times 8 is smaller than 90.",
+    "answer": true,
+    "reveal": "True! 11 times 8 is 88."
+  },
+  {
+    "id": "bluff_l3_34",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 16 times 5 is bigger than 85.",
+    "answer": false,
+    "reveal": "False! 16 times 5 is 80."
+  },
+  {
+    "id": "bluff_l3_35",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 14 times 5 is equal to 70.",
+    "answer": true,
+    "reveal": "True! 14 times 5 is 70."
+  },
+  {
+    "id": "bluff_l3_36",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 20 times 6 is smaller than 115.",
+    "answer": false,
+    "reveal": "False! 20 times 6 is 120."
+  },
+  {
+    "id": "bluff_l3_37",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 18 times 5 is bigger than 85.",
+    "answer": true,
+    "reveal": "True! 18 times 5 is 90."
+  },
+  {
+    "id": "bluff_l3_38",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 13 times 4 is bigger than 55.",
+    "answer": false,
+    "reveal": "False! 13 times 4 is 52."
+  },
+  {
+    "id": "bluff_l3_39",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 12 times 10 plus 12 is 132.",
+    "answer": true,
+    "reveal": "True! 120 plus 12 is 132."
+  },
+  {
+    "id": "bluff_l3_40",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 10 times 15 minus 15 is 140.",
+    "answer": false,
+    "reveal": "False! 150 minus 15 is 135."
+  },
+  {
+    "id": "bluff_l3_41",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 20 times 4 plus 20 is 100.",
+    "answer": true,
+    "reveal": "True! 80 plus 20 is 100."
+  },
+  {
+    "id": "bluff_l3_42",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 30 times 3 minus 10 is 70.",
+    "answer": false,
+    "reveal": "False! 90 minus 10 is 80."
+  },
+  {
+    "id": "bluff_l3_43",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 50 times 2 plus 45 is 145.",
+    "answer": true,
+    "reveal": "True! 100 plus 45 is 145."
+  },
+  {
+    "id": "bluff_l3_44",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 40 times 4 minus 25 is 145.",
+    "answer": false,
+    "reveal": "False! 160 minus 25 is 135."
+  },
+  {
+    "id": "bluff_l3_45",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: double 65 is 130.",
+    "answer": true,
+    "reveal": "True! Double 65 is 130."
+  },
+  {
+    "id": "bluff_l3_46",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: double 74 is 146.",
+    "answer": false,
+    "reveal": "False! Double 74 is 148."
+  },
+  {
+    "id": "bluff_l3_47",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: double 58 is 116.",
+    "answer": true,
+    "reveal": "True! Double 58 is 116."
+  },
+  {
+    "id": "bluff_l3_48",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: double 69 is 136.",
+    "answer": false,
+    "reveal": "False! Double 69 is 138."
+  },
+  {
+    "id": "bluff_l3_49",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: double 75 is 150.",
+    "answer": true,
+    "reveal": "True! Double 75 is 150."
+  },
+  {
+    "id": "bluff_l3_50",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: double 67 is 136.",
+    "answer": false,
+    "reveal": "False! Double 67 is 134."
+  },
+  {
+    "id": "bluff_l3_51",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "Is 76 plus 58 closer to 130 or 140?",
+    "answer": 130,
+    "reveal": "76 plus 58 is 134, so it is closer to 130."
+  },
+  {
+    "id": "bluff_l3_52",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "Is 94 plus 43 closer to 130 or 140?",
+    "answer": 140,
+    "reveal": "94 plus 43 is 137, so it is closer to 140."
+  },
+  {
+    "id": "bluff_l3_53",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "Is 67 plus 84 closer to 150 or 160?",
+    "answer": 150,
+    "reveal": "67 plus 84 is 151, so it is closer to 150."
+  },
+  {
+    "id": "bluff_l3_54",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "Is 89 plus 77 closer to 160 or 170?",
+    "answer": 170,
+    "reveal": "89 plus 77 is 166, so it is closer to 170."
+  },
+  {
+    "id": "bluff_l3_55",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "Is 123 plus 49 closer to 170 or 180?",
+    "answer": 170,
+    "reveal": "123 plus 49 is 172, so it is closer to 170."
+  },
+  {
+    "id": "bluff_l3_56",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "Is 138 plus 59 closer to 190 or 200?",
+    "answer": 200,
+    "reveal": "138 plus 59 is 197, so it is closer to 200."
+  },
+  {
+    "id": "bluff_l3_57",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "Is 115 plus 68 closer to 180 or 190?",
+    "answer": 180,
+    "reveal": "115 plus 68 is 183, so it is closer to 180."
+  },
+  {
+    "id": "bluff_l3_58",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "Is 147 plus 39 closer to 180 or 190?",
+    "answer": 190,
+    "reveal": "147 plus 39 is 186, so it is closer to 190."
+  },
+  {
+    "id": "bluff_l3_59",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "Is 192 minus 49 closer to 140 or 150?",
+    "answer": 140,
+    "reveal": "192 minus 49 is 143, so it is closer to 140."
+  },
+  {
+    "id": "bluff_l3_60",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "Is 215 minus 38 closer to 170 or 180?",
+    "answer": 180,
+    "reveal": "215 minus 38 is 177, so it is closer to 180."
+  },
+  {
+    "id": "bluff_l3_61",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "Is 184 minus 62 closer to 120 or 130?",
+    "answer": 120,
+    "reveal": "184 minus 62 is 122, so it is closer to 120."
+  },
+  {
+    "id": "bluff_l3_62",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "Is 206 minus 47 closer to 150 or 160?",
+    "answer": 160,
+    "reveal": "206 minus 47 is 159, so it is closer to 160."
+  },
+  {
+    "id": "bluff_l3_63",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "Is 173 minus 29 closer to 140 or 150?",
+    "answer": 140,
+    "reveal": "173 minus 29 is 144, so it is closer to 140."
+  },
+  {
+    "id": "bluff_l3_64",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "Is 231 minus 54 closer to 170 or 180?",
+    "answer": 180,
+    "reveal": "231 minus 54 is 177, so it is closer to 180."
+  },
+  {
+    "id": "bluff_l3_65",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "Is 162 plus 79 closer to 240 or 250?",
+    "answer": 240,
+    "reveal": "162 plus 79 is 241, so it is closer to 240."
+  },
+  {
+    "id": "bluff_l3_66",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "Is 158 plus 88 closer to 240 or 250?",
+    "answer": 250,
+    "reveal": "158 plus 88 is 246, so it is closer to 250."
+  },
+  {
+    "id": "bluff_l3_67",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "Is 133 plus 68 closer to 200 or 210?",
+    "answer": 200,
+    "reveal": "133 plus 68 is 201, so it is closer to 200."
+  },
+  {
+    "id": "bluff_l3_68",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "Is 129 plus 79 closer to 200 or 210?",
+    "answer": 210,
+    "reveal": "129 plus 79 is 208, so it is closer to 210."
+  },
+  {
+    "id": "bluff_l3_69",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "Is 245 minus 63 closer to 180 or 190?",
+    "answer": 180,
+    "reveal": "245 minus 63 is 182, so it is closer to 180."
+  },
+  {
+    "id": "bluff_l3_70",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "Is 250 minus 72 closer to 170 or 180?",
+    "answer": 180,
+    "reveal": "250 minus 72 is 178, so it is closer to 180."
+  },
+  {
+    "id": "bluff_l3_71",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 145 plus 68 is 213.",
+    "answer": true,
+    "reveal": "True! 145 plus 68 is 213."
+  },
+  {
+    "id": "bluff_l3_72",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 210 minus 74 is 138.",
+    "answer": false,
+    "reveal": "False! 210 minus 74 is 136."
+  },
+  {
+    "id": "bluff_l3_73",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 164 plus 59 is 223.",
+    "answer": true,
+    "reveal": "True! 164 plus 59 is 223."
+  },
+  {
+    "id": "bluff_l3_74",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 225 minus 87 is 136.",
+    "answer": false,
+    "reveal": "False! 225 minus 87 is 138."
+  },
+  {
+    "id": "bluff_l3_75",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 136 plus 78 is 214.",
+    "answer": true,
+    "reveal": "True! 136 plus 78 is 214."
+  },
+  {
+    "id": "bluff_l3_76",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 198 minus 69 is 131.",
+    "answer": false,
+    "reveal": "False! 198 minus 69 is 129."
+  },
+  {
+    "id": "bluff_l3_77",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 175 plus 49 is 224.",
+    "answer": true,
+    "reveal": "True! 175 plus 49 is 224."
+  },
+  {
+    "id": "bluff_l3_78",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 240 minus 95 is 155.",
+    "answer": false,
+    "reveal": "False! 240 minus 95 is 145."
+  },
+  {
+    "id": "bluff_l3_79",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 119 plus 96 is 215.",
+    "answer": true,
+    "reveal": "True! 119 plus 96 is 215."
+  },
+  {
+    "id": "bluff_l3_80",
+    "mode": "BLUFF_BUSTER",
+    "level": 3,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 200 minus 64 is 138.",
+    "answer": false,
+    "reveal": "False! 200 minus 64 is 136."
+  },
+  {
+    "id": "bluff_l4_01",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 13 times 6 is 78.",
+    "answer": true,
+    "reveal": "True! 13 times 6 is 78."
+  },
+  {
+    "id": "bluff_l4_02",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 13 times 7 is 92.",
+    "answer": false,
+    "reveal": "False! 13 times 7 is 91."
+  },
+  {
+    "id": "bluff_l4_03",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 13 times 8 is 104.",
+    "answer": true,
+    "reveal": "True! 13 times 8 is 104."
+  },
+  {
+    "id": "bluff_l4_04",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 13 times 9 is 119.",
+    "answer": false,
+    "reveal": "False! 13 times 9 is 117."
+  },
+  {
+    "id": "bluff_l4_05",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 14 times 6 is 84.",
+    "answer": true,
+    "reveal": "True! 14 times 6 is 84."
+  },
+  {
+    "id": "bluff_l4_06",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 14 times 7 is 96.",
+    "answer": false,
+    "reveal": "False! 14 times 7 is 98."
+  },
+  {
+    "id": "bluff_l4_07",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 14 times 8 is 112.",
+    "answer": true,
+    "reveal": "True! 14 times 8 is 112."
+  },
+  {
+    "id": "bluff_l4_08",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 14 times 9 is 128.",
+    "answer": false,
+    "reveal": "False! 14 times 9 is 126."
+  },
+  {
+    "id": "bluff_l4_09",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 15 times 7 is 105.",
+    "answer": true,
+    "reveal": "True! 15 times 7 is 105."
+  },
+  {
+    "id": "bluff_l4_10",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 15 times 9 is 145.",
+    "answer": false,
+    "reveal": "False! 15 times 9 is 135."
+  },
+  {
+    "id": "bluff_l4_11",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 15 times 12 is 180.",
+    "answer": true,
+    "reveal": "True! 15 times 12 is 180."
+  },
+  {
+    "id": "bluff_l4_12",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 16 times 6 is 94.",
+    "answer": false,
+    "reveal": "False! 16 times 6 is 96."
+  },
+  {
+    "id": "bluff_l4_13",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 16 times 7 is 112.",
+    "answer": true,
+    "reveal": "True! 16 times 7 is 112."
+  },
+  {
+    "id": "bluff_l4_14",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 16 times 8 is 126.",
+    "answer": false,
+    "reveal": "False! 16 times 8 is 128."
+  },
+  {
+    "id": "bluff_l4_15",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 17 times 5 is 85.",
+    "answer": true,
+    "reveal": "True! 17 times 5 is 85."
+  },
+  {
+    "id": "bluff_l4_16",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 17 times 6 is 104.",
+    "answer": false,
+    "reveal": "False! 17 times 6 is 102."
+  },
+  {
+    "id": "bluff_l4_17",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 17 times 4 is 68.",
+    "answer": true,
+    "reveal": "True! 17 times 4 is 68."
+  },
+  {
+    "id": "bluff_l4_18",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 18 times 6 is 106.",
+    "answer": false,
+    "reveal": "False! 18 times 6 is 108."
+  },
+  {
+    "id": "bluff_l4_19",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 18 times 7 is 126.",
+    "answer": true,
+    "reveal": "True! 18 times 7 is 126."
+  },
+  {
+    "id": "bluff_l4_20",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 19 times 5 is 90.",
+    "answer": false,
+    "reveal": "False! 19 times 5 is 95."
+  },
+  {
+    "id": "bluff_l4_21",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 19 times 4 is 76.",
+    "answer": true,
+    "reveal": "True! 19 times 4 is 76."
+  },
+  {
+    "id": "bluff_l4_22",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 19 times 6 is 116.",
+    "answer": false,
+    "reveal": "False! 19 times 6 is 114."
+  },
+  {
+    "id": "bluff_l4_23",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 25 times 7 is 175.",
+    "answer": true,
+    "reveal": "True! 25 times 7 is 175."
+  },
+  {
+    "id": "bluff_l4_24",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 25 times 9 is 235.",
+    "answer": false,
+    "reveal": "False! 25 times 9 is 225."
+  },
+  {
+    "id": "bluff_l4_25",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 25 times 12 is 300.",
+    "answer": true,
+    "reveal": "True! 25 times 12 is 300."
+  },
+  {
+    "id": "bluff_l4_26",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 35 times 4 is 150.",
+    "answer": false,
+    "reveal": "False! 35 times 4 is 140."
+  },
+  {
+    "id": "bluff_l4_27",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 45 times 4 is 180.",
+    "answer": true,
+    "reveal": "True! 45 times 4 is 180."
+  },
+  {
+    "id": "bluff_l4_28",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 24 times 5 is 125.",
+    "answer": false,
+    "reveal": "False! 24 times 5 is 120."
+  },
+  {
+    "id": "bluff_l4_29",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 32 times 4 is 128.",
+    "answer": true,
+    "reveal": "True! 32 times 4 is 128."
+  },
+  {
+    "id": "bluff_l4_30",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 23 times 6 is 136.",
+    "answer": false,
+    "reveal": "False! 23 times 6 is 138."
+  },
+  {
+    "id": "bluff_l4_31",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 156 divided by 12 is 13.",
+    "answer": true,
+    "reveal": "True! 156 divided by 12 is 13."
+  },
+  {
+    "id": "bluff_l4_32",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 168 divided by 12 is 16.",
+    "answer": false,
+    "reveal": "False! 168 divided by 12 is 14."
+  },
+  {
+    "id": "bluff_l4_33",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 180 divided by 12 is 15.",
+    "answer": true,
+    "reveal": "True! 180 divided by 12 is 15."
+  },
+  {
+    "id": "bluff_l4_34",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 225 divided by 15 is 14.",
+    "answer": false,
+    "reveal": "False! 225 divided by 15 is 15."
+  },
+  {
+    "id": "bluff_l4_35",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 195 divided by 15 is 13.",
+    "answer": true,
+    "reveal": "True! 195 divided by 15 is 13."
+  },
+  {
+    "id": "bluff_l4_36",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 210 divided by 15 is 16.",
+    "answer": false,
+    "reveal": "False! 210 divided by 15 is 14."
+  },
+  {
+    "id": "bluff_l4_37",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 300 divided by 25 is 12.",
+    "answer": true,
+    "reveal": "True! 300 divided by 25 is 12."
+  },
+  {
+    "id": "bluff_l4_38",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 275 divided by 25 is 13.",
+    "answer": false,
+    "reveal": "False! 275 divided by 25 is 11."
+  },
+  {
+    "id": "bluff_l4_39",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 350 divided by 25 is 14.",
+    "answer": true,
+    "reveal": "True! 350 divided by 25 is 14."
+  },
+  {
+    "id": "bluff_l4_40",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 400 divided by 25 is 18.",
+    "answer": false,
+    "reveal": "False! 400 divided by 25 is 16."
+  },
+  {
+    "id": "bluff_l4_41",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 144 divided by 8 is 18.",
+    "answer": true,
+    "reveal": "True! 144 divided by 8 is 18."
+  },
+  {
+    "id": "bluff_l4_42",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 162 divided by 9 is 17.",
+    "answer": false,
+    "reveal": "False! 162 divided by 9 is 18."
+  },
+  {
+    "id": "bluff_l4_43",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 144 divided by 9 is 16.",
+    "answer": true,
+    "reveal": "True! 144 divided by 9 is 16."
+  },
+  {
+    "id": "bluff_l4_44",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 133 divided by 7 is 18.",
+    "answer": false,
+    "reveal": "False! 133 divided by 7 is 19."
+  },
+  {
+    "id": "bluff_l4_45",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 128 divided by 8 is 16.",
+    "answer": true,
+    "reveal": "True! 128 divided by 8 is 16."
+  },
+  {
+    "id": "bluff_l4_46",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 153 divided by 9 is 18.",
+    "answer": false,
+    "reveal": "False! 153 divided by 9 is 17."
+  },
+  {
+    "id": "bluff_l4_47",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 119 divided by 7 is 17.",
+    "answer": true,
+    "reveal": "True! 119 divided by 7 is 17."
+  },
+  {
+    "id": "bluff_l4_48",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 136 divided by 8 is 16.",
+    "answer": false,
+    "reveal": "False! 136 divided by 8 is 17."
+  },
+  {
+    "id": "bluff_l4_49",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 114 divided by 6 is 19.",
+    "answer": true,
+    "reveal": "True! 114 divided by 6 is 19."
+  },
+  {
+    "id": "bluff_l4_50",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 108 divided by 6 is 17.",
+    "answer": false,
+    "reveal": "False! 108 divided by 6 is 18."
+  },
+  {
+    "id": "bluff_l4_51",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 192 divided by 12 is 16.",
+    "answer": true,
+    "reveal": "True! 192 divided by 12 is 16."
+  },
+  {
+    "id": "bluff_l4_52",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 204 divided by 12 is 18.",
+    "answer": false,
+    "reveal": "False! 204 divided by 12 is 17."
+  },
+  {
+    "id": "bluff_l4_53",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 216 divided by 12 is 18.",
+    "answer": true,
+    "reveal": "True! 216 divided by 12 is 18."
+  },
+  {
+    "id": "bluff_l4_54",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 240 divided by 15 is 15.",
+    "answer": false,
+    "reveal": "False! 240 divided by 15 is 16."
+  },
+  {
+    "id": "bluff_l4_55",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 270 divided by 15 is 18.",
+    "answer": true,
+    "reveal": "True! 270 divided by 15 is 18."
+  },
+  {
+    "id": "bluff_l4_56",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 325 divided by 25 is 14.",
+    "answer": false,
+    "reveal": "False! 325 divided by 25 is 13."
+  },
+  {
+    "id": "bluff_l4_57",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 375 divided by 25 is 15.",
+    "answer": true,
+    "reveal": "True! 375 divided by 25 is 15."
+  },
+  {
+    "id": "bluff_l4_58",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 450 divided by 25 is 16.",
+    "answer": false,
+    "reveal": "False! 450 divided by 25 is 18."
+  },
+  {
+    "id": "bluff_l4_59",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 500 divided by 25 is 20.",
+    "answer": true,
+    "reveal": "True! 500 divided by 25 is 20."
+  },
+  {
+    "id": "bluff_l4_60",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 228 divided by 12 is 18.",
+    "answer": false,
+    "reveal": "False! 228 divided by 12 is 19."
+  },
+  {
+    "id": "bluff_l4_61",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 13 squared is 169.",
+    "answer": true,
+    "reveal": "True! 13 squared is 169."
+  },
+  {
+    "id": "bluff_l4_62",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 14 squared is 194.",
+    "answer": false,
+    "reveal": "False! 14 squared is 196."
+  },
+  {
+    "id": "bluff_l4_63",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 15 squared is 225.",
+    "answer": true,
+    "reveal": "True! 15 squared is 225."
+  },
+  {
+    "id": "bluff_l4_64",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 16 squared is 254.",
+    "answer": false,
+    "reveal": "False! 16 squared is 256."
+  },
+  {
+    "id": "bluff_l4_65",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 17 squared is 289.",
+    "answer": true,
+    "reveal": "True! 17 squared is 289."
+  },
+  {
+    "id": "bluff_l4_66",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 18 squared is 326.",
+    "answer": false,
+    "reveal": "False! 18 squared is 324."
+  },
+  {
+    "id": "bluff_l4_67",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 19 squared is 361.",
+    "answer": true,
+    "reveal": "True! 19 squared is 361."
+  },
+  {
+    "id": "bluff_l4_68",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 20 squared is 420.",
+    "answer": false,
+    "reveal": "False! 20 squared is 400."
+  },
+  {
+    "id": "bluff_l4_69",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 21 squared is 441.",
+    "answer": true,
+    "reveal": "True! 21 squared is 441."
+  },
+  {
+    "id": "bluff_l4_70",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 22 squared is 488.",
+    "answer": false,
+    "reveal": "False! 22 squared is 484."
+  },
+  {
+    "id": "bluff_l4_71",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 23 squared is 529.",
+    "answer": true,
+    "reveal": "True! 23 squared is 529."
+  },
+  {
+    "id": "bluff_l4_72",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 24 squared is 574.",
+    "answer": false,
+    "reveal": "False! 24 squared is 576."
+  },
+  {
+    "id": "bluff_l4_73",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 25 squared is 625.",
+    "answer": true,
+    "reveal": "True! 25 squared is 625."
+  },
+  {
+    "id": "bluff_l4_74",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 12 squared is 148.",
+    "answer": false,
+    "reveal": "False! 12 squared is 144."
+  },
+  {
+    "id": "bluff_l4_75",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 11 squared is 121.",
+    "answer": true,
+    "reveal": "True! 11 squared is 121."
+  },
+  {
+    "id": "bluff_l4_76",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 30 squared is 600.",
+    "answer": false,
+    "reveal": "False! 30 squared is 900."
+  },
+  {
+    "id": "bluff_l4_77",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 245 plus 138 is 383.",
+    "answer": true,
+    "reveal": "True! 245 plus 138 is 383."
+  },
+  {
+    "id": "bluff_l4_78",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 412 minus 167 is 255.",
+    "answer": false,
+    "reveal": "False! 412 minus 167 is 245."
+  },
+  {
+    "id": "bluff_l4_79",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 358 plus 174 is 532.",
+    "answer": true,
+    "reveal": "True! 358 plus 174 is 532."
+  },
+  {
+    "id": "bluff_l4_80",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 500 minus 236 is 274.",
+    "answer": false,
+    "reveal": "False! 500 minus 236 is 264."
+  },
+  {
+    "id": "bluff_l4_81",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 289 plus 195 is 484.",
+    "answer": true,
+    "reveal": "True! 289 plus 195 is 484."
+  },
+  {
+    "id": "bluff_l4_82",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 640 minus 285 is 345.",
+    "answer": false,
+    "reveal": "False! 640 minus 285 is 355."
+  },
+  {
+    "id": "bluff_l4_83",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 467 plus 256 is 723.",
+    "answer": true,
+    "reveal": "True! 467 plus 256 is 723."
+  },
+  {
+    "id": "bluff_l4_84",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 725 minus 348 is 387.",
+    "answer": false,
+    "reveal": "False! 725 minus 348 is 377."
+  },
+  {
+    "id": "bluff_l4_85",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 394 plus 219 is 613.",
+    "answer": true,
+    "reveal": "True! 394 plus 219 is 613."
+  },
+  {
+    "id": "bluff_l4_86",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 800 minus 347 is 463.",
+    "answer": false,
+    "reveal": "False! 800 minus 347 is 453."
+  },
+  {
+    "id": "bluff_l4_87",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 516 plus 287 is 803.",
+    "answer": true,
+    "reveal": "True! 516 plus 287 is 803."
+  },
+  {
+    "id": "bluff_l4_88",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 615 minus 249 is 356.",
+    "answer": false,
+    "reveal": "False! 615 minus 249 is 366."
+  },
+  {
+    "id": "bluff_l4_89",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 278 plus 346 is 624.",
+    "answer": true,
+    "reveal": "True! 278 plus 346 is 624."
+  },
+  {
+    "id": "bluff_l4_90",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 910 minus 455 is 465.",
+    "answer": false,
+    "reveal": "False! 910 minus 455 is 455."
+  },
+  {
+    "id": "bluff_l4_91",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 435 plus 298 is 733.",
+    "answer": true,
+    "reveal": "True! 435 plus 298 is 733."
+  },
+  {
+    "id": "bluff_l4_92",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 750 minus 389 is 351.",
+    "answer": false,
+    "reveal": "False! 750 minus 389 is 361."
+  },
+  {
+    "id": "bluff_l4_93",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 624 plus 189 is 813.",
+    "answer": true,
+    "reveal": "True! 624 plus 189 is 813."
+  },
+  {
+    "id": "bluff_l4_94",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 832 minus 276 is 546.",
+    "answer": false,
+    "reveal": "False! 832 minus 276 is 556."
+  },
+  {
+    "id": "bluff_l4_95",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 349 plus 465 is 814.",
+    "answer": true,
+    "reveal": "True! 349 plus 465 is 814."
+  },
+  {
+    "id": "bluff_l4_96",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 1000 minus 365 is 645.",
+    "answer": false,
+    "reveal": "False! 1000 minus 365 is 635."
+  },
+  {
+    "id": "bluff_l4_97",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 187 plus 429 is 616.",
+    "answer": true,
+    "reveal": "True! 187 plus 429 is 616."
+  },
+  {
+    "id": "bluff_l4_98",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 543 minus 198 is 355.",
+    "answer": false,
+    "reveal": "False! 543 minus 198 is 345."
+  },
+  {
+    "id": "bluff_l4_99",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 576 plus 239 is 815.",
+    "answer": true,
+    "reveal": "True! 576 plus 239 is 815."
+  },
+  {
+    "id": "bluff_l4_100",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 900 minus 428 is 482.",
+    "answer": false,
+    "reveal": "False! 900 minus 428 is 472."
+  },
+  {
+    "id": "bluff_l4_101",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 488 plus 377 is 865.",
+    "answer": true,
+    "reveal": "True! 488 plus 377 is 865."
+  },
+  {
+    "id": "bluff_l4_102",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 671 minus 294 is 367.",
+    "answer": false,
+    "reveal": "False! 671 minus 294 is 377."
+  },
+  {
+    "id": "bluff_l4_103",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 319 plus 586 is 905.",
+    "answer": true,
+    "reveal": "True! 319 plus 586 is 905."
+  },
+  {
+    "id": "bluff_l4_104",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 784 minus 396 is 398.",
+    "answer": false,
+    "reveal": "False! 784 minus 396 is 388."
+  },
+  {
+    "id": "bluff_l4_105",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 645 plus 278 is 923.",
+    "answer": true,
+    "reveal": "True! 645 plus 278 is 923."
+  },
+  {
+    "id": "bluff_l4_106",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 1000 minus 542 is 468.",
+    "answer": false,
+    "reveal": "False! 1000 minus 542 is 458."
+  },
+  {
+    "id": "bluff_l4_107",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 312 plus 289 is 601.",
+    "answer": true,
+    "reveal": "True! 312 plus 289 is 601."
+  },
+  {
+    "id": "bluff_l4_108",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 742 minus 268 is 484.",
+    "answer": false,
+    "reveal": "False! 742 minus 268 is 474."
+  },
+  {
+    "id": "bluff_l4_109",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 476 plus 348 is 824.",
+    "answer": true,
+    "reveal": "True! 476 plus 348 is 824."
+  },
+  {
+    "id": "bluff_l4_110",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 865 minus 379 is 476.",
+    "answer": false,
+    "reveal": "False! 865 minus 379 is 486."
+  },
+  {
+    "id": "bluff_l4_111",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 589 plus 246 is 835.",
+    "answer": true,
+    "reveal": "True! 589 plus 246 is 835."
+  },
+  {
+    "id": "bluff_l4_112",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 940 minus 485 is 445.",
+    "answer": false,
+    "reveal": "False! 940 minus 485 is 455."
+  },
+  {
+    "id": "bluff_l4_113",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 637 plus 275 is 912.",
+    "answer": true,
+    "reveal": "True! 637 plus 275 is 912."
+  },
+  {
+    "id": "bluff_l4_114",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 1000 minus 275 is 735.",
+    "answer": false,
+    "reveal": "False! 1000 minus 275 is 725."
+  },
+  {
+    "id": "bluff_l4_115",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 425 plus 375 is 800.",
+    "answer": true,
+    "reveal": "True! 425 plus 375 is 800."
+  },
+  {
+    "id": "bluff_l4_116",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "TRUE_FALSE",
+    "prompt": "True or false: 850 minus 375 is 465.",
+    "answer": false,
+    "reveal": "False! 850 minus 375 is 475."
+  },
+  {
+    "id": "bluff_l4_117",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "Is 248 plus 139 closer to 300 or 400?",
+    "answer": 400,
+    "reveal": "248 plus 139 is 387, which is closer to 400."
+  },
+  {
+    "id": "bluff_l4_118",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "Is 312 plus 276 closer to 500 or 600?",
+    "answer": 600,
+    "reveal": "312 plus 276 is 588, which is closer to 600."
+  },
+  {
+    "id": "bluff_l4_119",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "Is 489 plus 192 closer to 600 or 700?",
+    "answer": 700,
+    "reveal": "489 plus 192 is 681, which is closer to 700."
+  },
+  {
+    "id": "bluff_l4_120",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "Is 564 plus 218 closer to 700 or 800?",
+    "answer": 800,
+    "reveal": "564 plus 218 is 782, which is closer to 800."
+  },
+  {
+    "id": "bluff_l4_121",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "Is 621 plus 145 closer to 700 or 800?",
+    "answer": 800,
+    "reveal": "621 plus 145 is 766, which is closer to 800."
+  },
+  {
+    "id": "bluff_l4_122",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "Is 387 plus 249 closer to 600 or 700?",
+    "answer": 600,
+    "reveal": "387 plus 249 is 636, which is closer to 600."
+  },
+  {
+    "id": "bluff_l4_123",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "Is 415 plus 338 closer to 700 or 800?",
+    "answer": 800,
+    "reveal": "415 plus 338 is 753, which is closer to 800."
+  },
+  {
+    "id": "bluff_l4_124",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "Is 528 plus 294 closer to 800 or 900?",
+    "answer": 800,
+    "reveal": "528 plus 294 is 822, which is closer to 800."
+  },
+  {
+    "id": "bluff_l4_125",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "Is 672 plus 189 closer to 800 or 900?",
+    "answer": 900,
+    "reveal": "672 plus 189 is 861, which is closer to 900."
+  },
+  {
+    "id": "bluff_l4_126",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "Is 741 plus 126 closer to 800 or 900?",
+    "answer": 900,
+    "reveal": "741 plus 126 is 867, which is closer to 900."
+  },
+  {
+    "id": "bluff_l4_127",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "Is 194 plus 287 closer to 400 or 500?",
+    "answer": 500,
+    "reveal": "194 plus 287 is 481, which is closer to 500."
+  },
+  {
+    "id": "bluff_l4_128",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "Is 263 plus 358 closer to 600 or 700?",
+    "answer": 600,
+    "reveal": "263 plus 358 is 621, which is closer to 600."
+  },
+  {
+    "id": "bluff_l4_129",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "Is 349 plus 412 closer to 700 or 800?",
+    "answer": 800,
+    "reveal": "349 plus 412 is 761, which is closer to 800."
+  },
+  {
+    "id": "bluff_l4_130",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "Is 476 plus 285 closer to 700 or 800?",
+    "answer": 800,
+    "reveal": "476 plus 285 is 761, which is closer to 800."
+  },
+  {
+    "id": "bluff_l4_131",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "Is 533 plus 319 closer to 800 or 900?",
+    "answer": 900,
+    "reveal": "533 plus 319 is 852, which is closer to 900."
+  },
+  {
+    "id": "bluff_l4_132",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "Is 618 plus 247 closer to 800 or 900?",
+    "answer": 900,
+    "reveal": "618 plus 247 is 865, which is closer to 900."
+  },
+  {
+    "id": "bluff_l4_133",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "Is 709 plus 164 closer to 800 or 900?",
+    "answer": 900,
+    "reveal": "709 plus 164 is 873, which is closer to 900."
+  },
+  {
+    "id": "bluff_l4_134",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "Is 227 plus 495 closer to 700 or 800?",
+    "answer": 700,
+    "reveal": "227 plus 495 is 722, which is closer to 700."
+  },
+  {
+    "id": "bluff_l4_135",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "Is 381 plus 362 closer to 700 or 800?",
+    "answer": 700,
+    "reveal": "381 plus 362 is 743, which is closer to 700."
+  },
+  {
+    "id": "bluff_l4_136",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "Is 454 plus 417 closer to 800 or 900?",
+    "answer": 900,
+    "reveal": "454 plus 417 is 871, which is closer to 900."
+  },
+  {
+    "id": "bluff_l4_137",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "Is 592 plus 269 closer to 800 or 900?",
+    "answer": 900,
+    "reveal": "592 plus 269 is 861, which is closer to 900."
+  },
+  {
+    "id": "bluff_l4_138",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "Is 648 plus 213 closer to 800 or 900?",
+    "answer": 900,
+    "reveal": "648 plus 213 is 861, which is closer to 900."
+  },
+  {
+    "id": "bluff_l4_139",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "Is 715 plus 198 closer to 900 or 1000?",
+    "answer": 900,
+    "reveal": "715 plus 198 is 913, which is closer to 900."
+  },
+  {
+    "id": "bluff_l4_140",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "Is 284 plus 347 closer to 600 or 700?",
+    "answer": 600,
+    "reveal": "284 plus 347 is 631, which is closer to 600."
+  },
+  {
+    "id": "bluff_l4_141",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "Is 336 plus 488 closer to 800 or 900?",
+    "answer": 800,
+    "reveal": "336 plus 488 is 824, which is closer to 800."
+  },
+  {
+    "id": "bluff_l4_142",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "Is 419 plus 396 closer to 800 or 900?",
+    "answer": 800,
+    "reveal": "419 plus 396 is 815, which is closer to 800."
+  },
+  {
+    "id": "bluff_l4_143",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "Is 547 plus 278 closer to 800 or 900?",
+    "answer": 800,
+    "reveal": "547 plus 278 is 825, which is closer to 800."
+  },
+  {
+    "id": "bluff_l4_144",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "Is 632 plus 314 closer to 900 or 1000?",
+    "answer": 900,
+    "reveal": "632 plus 314 is 946, which is closer to 900."
+  },
+  {
+    "id": "bluff_l4_145",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "Is 758 plus 167 closer to 900 or 1000?",
+    "answer": 900,
+    "reveal": "758 plus 167 is 925, which is closer to 900."
+  },
+  {
+    "id": "bluff_l4_146",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "Is 291 plus 438 closer to 700 or 800?",
+    "answer": 700,
+    "reveal": "291 plus 438 is 729, which is closer to 700."
+  },
+  {
+    "id": "bluff_l4_147",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "Is 364 plus 259 closer to 600 or 700?",
+    "answer": 600,
+    "reveal": "364 plus 259 is 623, which is closer to 600."
+  },
+  {
+    "id": "bluff_l4_148",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "Is 483 plus 342 closer to 800 or 900?",
+    "answer": 800,
+    "reveal": "483 plus 342 is 825, which is closer to 800."
+  },
+  {
+    "id": "bluff_l4_149",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "Is 516 plus 395 closer to 900 or 1000?",
+    "answer": 900,
+    "reveal": "516 plus 395 is 911, which is closer to 900."
+  },
+  {
+    "id": "bluff_l4_150",
+    "mode": "BLUFF_BUSTER",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "Is 629 plus 286 closer to 900 or 1000?",
+    "answer": 900,
+    "reveal": "629 plus 286 is 915, which is closer to 900."
+  }
+]

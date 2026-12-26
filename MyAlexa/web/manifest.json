@@ -1,0 +1,17 @@
+{
+  "name": "SPV Alexa",
+  "short_name": "SPV Alexa",
+  "description": "Household Hub for Milk Tracker and Alexa learning skills.",
+  "start_url": "/preview.html",
+  "display": "standalone",
+  "background_color": "#0B0B0C",
+  "theme_color": "#0B0B0C",
+  "icons": [
+    {
+      "src": "spv-logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

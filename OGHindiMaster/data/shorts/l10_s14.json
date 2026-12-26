@@ -1,0 +1,126 @@
+{
+  "short_id": "l10_s14",
+  "mode": "magic_doors",
+  "level": 10,
+  "title": "The Travel, Logic & Fluency Sprint (Review)",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "ticket",
+      "is_review": true,
+      "prompt_ssml": "Scan your punched paper slip! Your parrot whispers: Ticket in Hindi is <lang xml:lang='hi-IN'>टिकट</lang>. <break time='300ms'/> . Say ticket to board!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "hawai_adda",
+      "is_review": true,
+      "prompt_ssml": "Watch jumbo jets taxi down wide strips! Your parrot whispers: Airport in Hindi is <lang xml:lang='hi-IN'>हवाई अड्डा</lang>. <break time='300ms'/> . Say hawai adda to soar!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "sangrahaalay",
+      "is_review": true,
+      "prompt_ssml": "Explore ancient coins inside glass cases! Your parrot whispers: Museum in Hindi is <lang xml:lang='hi-IN'>संग्रहालय</lang>. <break time='300ms'/> . Say sangrahaalay to peek!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "sanket",
+      "is_review": true,
+      "prompt_ssml": "Follow the glowing yellow arrow clue! Your parrot whispers: Clue in Hindi is <lang xml:lang='hi-IN'>संकेत</lang>. <break time='300ms'/> . Say sanket to trace!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "saboot",
+      "is_review": true,
+      "prompt_ssml": "Snap a picture of the muddy footprint! Your parrot whispers: Proof in Hindi is <lang xml:lang='hi-IN'>सबूत</lang>. <break time='300ms'/> . Say saboot to verify!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "sudhaar",
+      "is_review": true,
+      "prompt_ssml": "Celebrate sharpening your Hindi daily! Your parrot whispers: Improvement in Hindi is <lang xml:lang='hi-IN'>सुधार</lang>. <break time='300ms'/> . Say sudhaar to grin!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "suniye",
+      "is_review": true,
+      "prompt_ssml": "Ask politely for the shopkeeper's help! Your parrot whispers: Excuse me in Hindi is <lang xml:lang='hi-IN'>सुनिए</lang>. <break time='300ms'/> . Say suniye to wave!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "chinta_mat_karo",
+      "is_review": true,
+      "prompt_ssml": "Comfort your puppy during thunder! Your parrot whispers: Don't worry in Hindi is <lang xml:lang='hi-IN'>चिंता मत करो</lang>. <break time='300ms'/> . Say chinta mat karo to hug!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "phir_milenge",
+      "is_review": true,
+      "prompt_ssml": "Wave happily until the next game! Your parrot whispers: See you again in Hindi is <lang xml:lang='hi-IN'>फिर मिलेंगे</lang>. <break time='300ms'/> . Say phir milenge!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "bahut_badhiya",
+      "is_review": true,
+      "prompt_ssml": "Shout out your biggest cheer! Your parrot whispers: Awesome in Hindi is <lang xml:lang='hi-IN'>बहुत बढ़िया</lang>. <break time='300ms'/> . Say bahut badhiya to pass!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "hawai_adda",
+      "prompt_ssml": "Recall Lock 1! Watch jumbo jets lift off—what is airport in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ha...",
+      "choice_hint_ssml": "Try saying hawai adda!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>हवाई अड्डा</lang>, hawai adda! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "sanket",
+      "prompt_ssml": "Recall Lock 2! Follow the glowing yellow hint—say clue in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with sa...",
+      "choice_hint_ssml": "Try saying sanket!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>संकेत</lang>, sanket! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "chinta_mat_karo",
+      "prompt_ssml": "Recall Lock 3! Comfort your scared puppy—what is don't worry in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ch...",
+      "choice_hint_ssml": "Try saying chinta mat karo!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>चिंता मत करो</lang>, chinta mat karo! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "bahut_badhiya",
+      "prompt_ssml": "Recall Lock 4! Shout your biggest cheer—say awesome in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ba...",
+      "choice_hint_ssml": "Try saying bahut badhiya!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>बहुत बढ़िया</lang>, bahut badhiya! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

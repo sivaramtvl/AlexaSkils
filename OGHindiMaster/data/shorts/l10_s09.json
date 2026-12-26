@@ -1,0 +1,126 @@
+{
+  "short_id": "l10_s09",
+  "mode": "magic_doors",
+  "level": 10,
+  "title": "The Master Detective's Logic Lab",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "kaaran",
+      "is_review": false,
+      "prompt_ssml": "Find out why the bridge alarm buzzed! Your parrot whispers: Reason in Hindi is <lang xml:lang='hi-IN'>कारण</lang>. <break time='300ms'/>. Say kaaran to inspect!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "nateeja",
+      "is_review": false,
+      "prompt_ssml": "See what popped out after pressing button B! Your parrot whispers: Outcome in Hindi is <lang xml:lang='hi-IN'>नतीजा</lang>. <break time='300ms'/>. Say nateeja to check!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "tark",
+      "is_review": false,
+      "prompt_ssml": "Use smart thinking to crack the code! Your parrot whispers: Logic in Hindi is <lang xml:lang='hi-IN'>तर्क</lang>. <break time='300ms'/>. Say tark to unlock!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "saboot",
+      "is_review": false,
+      "prompt_ssml": "A muddy footprint backs up your theory! Your parrot whispers: Proof in Hindi is <lang xml:lang='hi-IN'>सबूत</lang>. <break time='300ms'/>. Say saboot to snap a pic!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "sanket",
+      "is_review": false,
+      "prompt_ssml": "A glowing yellow arrow hints at the key! Your parrot whispers: Clue in Hindi is <lang xml:lang='hi-IN'>संकेत</lang>. <break time='300ms'/>. Say sanket to follow!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "vikalp",
+      "is_review": false,
+      "prompt_ssml": "Three buttons offer different paths forward! Your parrot whispers: Option in Hindi is <lang xml:lang='hi-IN'>विकल्प</lang>. <break time='300ms'/>. Say vikalp to pick!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "antar",
+      "is_review": false,
+      "prompt_ssml": "Spot the tiny change between both pictures! Your parrot whispers: Difference in Hindi is <lang xml:lang='hi-IN'>अंतर</lang>. <break time='300ms'/>. Say antar to circle it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "samaanta",
+      "is_review": false,
+      "prompt_ssml": "Both twin shields share the exact same crest! Your parrot whispers: Similarity in Hindi is <lang xml:lang='hi-IN'>समानता</lang>. <break time='300ms'/>. Say samaanta to match!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "uddeshya",
+      "is_review": false,
+      "prompt_ssml": "Every gadget serves one clear mission! Your parrot whispers: Purpose in Hindi is <lang xml:lang='hi-IN'>उद्देश्य</lang>. <break time='300ms'/>. Say uddeshya to reveal!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "bhavishya",
+      "is_review": false,
+      "prompt_ssml": "A glowing crystal previews tomorrow's sky! Your parrot whispers: Future in Hindi is <lang xml:lang='hi-IN'>भविष्य</lang>. <break time='300ms'/>. Say bhavishya to peek!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "kaaran",
+      "prompt_ssml": "Recall Lock 1! Find out why the alarm buzzed—what is reason in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ka...",
+      "choice_hint_ssml": "Try saying kaaran!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>कारण</lang>, kaaran! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "saboot",
+      "prompt_ssml": "Recall Lock 2! Snap a photo of the muddy footprint—say proof in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with sa...",
+      "choice_hint_ssml": "Try saying saboot!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>सबूत</lang>, saboot! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "sanket",
+      "prompt_ssml": "Recall Lock 3! Follow the glowing yellow arrow—what is clue in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with sa...",
+      "choice_hint_ssml": "Try saying sanket!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>संकेत</lang>, sanket! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "bhavishya",
+      "prompt_ssml": "Recall Lock 4! Peek into the crystal showing tomorrow—say future in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with bh...",
+      "choice_hint_ssml": "Try saying bhavishya!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>भविष्य</lang>, bhavishya! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

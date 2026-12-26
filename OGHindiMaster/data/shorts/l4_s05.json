@@ -1,0 +1,126 @@
+{
+  "short_id": "l4_s05",
+  "mode": "magic_doors",
+  "level": 4,
+  "title": "The Secret Direction Maze",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "oopar",
+      "is_review": false,
+      "prompt_ssml": "A golden bird perches high on the arch! Your parrot whispers: Up or above in Hindi is <lang xml:lang='hi-IN'>ऊपर</lang>. <break time='300ms'/>. Say oopar to look skyward!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "neeche",
+      "is_review": false,
+      "prompt_ssml": "A tiny rabbit peeks beneath the bench! Your parrot whispers: Down or below in Hindi is <lang xml:lang='hi-IN'>नीचे</lang>. <break time='300ms'/>. Say neeche to spot him!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "andar",
+      "is_review": false,
+      "prompt_ssml": "A sparkling gem hides within the box! Your parrot whispers: Inside in Hindi is <lang xml:lang='hi-IN'>अंदर</lang>. <break time='300ms'/>. Say andar to step in!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "baahar",
+      "is_review": false,
+      "prompt_ssml": "Sunny grass waits beyond the tunnel! Your parrot whispers: Outside in Hindi is <lang xml:lang='hi-IN'>बाहर</lang>. <break time='300ms'/>. Say baahar to run out!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "aage",
+      "is_review": false,
+      "prompt_ssml": "The finish arch glows down the trail! Your parrot whispers: Ahead in Hindi is <lang xml:lang='hi-IN'>आगे</lang>. <break time='300ms'/>. Say aage to march on!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "peeche",
+      "is_review": false,
+      "prompt_ssml": "A playful echo follows your boots! Your parrot whispers: Behind in Hindi is <lang xml:lang='hi-IN'>पीछे</lang>. <break time='300ms'/>. Say peeche to check!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "daayen",
+      "is_review": false,
+      "prompt_ssml": "A silver arrow bends toward your writing hand! Your parrot whispers: Right direction in Hindi is <lang xml:lang='hi-IN'>दायें</lang>. <break time='300ms'/>. Say daayen to turn!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "baayen",
+      "is_review": false,
+      "prompt_ssml": "A glowing sign points the opposite way! Your parrot whispers: Left direction in Hindi is <lang xml:lang='hi-IN'>बायें</lang>. <break time='300ms'/>. Say baayen to pivot!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "beech",
+      "is_review": false,
+      "prompt_ssml": "A golden statue stands between two doors! Your parrot whispers: Middle in Hindi is <lang xml:lang='hi-IN'>बीच</lang>. <break time='300ms'/>. Say beech to step right there!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "paas",
+      "is_review": false,
+      "prompt_ssml": "A friendly owl lands right beside your hat! Your parrot whispers: Near in Hindi is <lang xml:lang='hi-IN'>पास</lang>. <break time='300ms'/>. Say paas to greet him!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "oopar",
+      "prompt_ssml": "Recall Lock 1! Look high at the golden bird—what is up in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with oo...",
+      "choice_hint_ssml": "Try saying oopar!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>ऊपर</lang>, oopar! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "andar",
+      "prompt_ssml": "Recall Lock 2! Step within the sparkling cave—say inside in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with an...",
+      "choice_hint_ssml": "Try saying andar!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>अंदर</lang>, andar! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "baayen",
+      "prompt_ssml": "Recall Lock 3! Turn toward the glowing left sign—what is left in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ba...",
+      "choice_hint_ssml": "Try saying baayen!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>बायें</lang>, baayen! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "paas",
+      "prompt_ssml": "Recall Lock 4! Wave at the owl landing close by—say near in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with pa...",
+      "choice_hint_ssml": "Try saying paas!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>पास</lang>, paas! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

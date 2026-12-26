@@ -1,0 +1,126 @@
+{
+  "short_id": "l7_s09",
+  "mode": "magic_doors",
+  "level": 7,
+  "title": "The Shape-Puzzle Fortress",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "aakaar",
+      "is_review": false,
+      "prompt_ssml": "A glowing stencil outlines the locked slot! Your parrot whispers: Shape in Hindi is <lang xml:lang='hi-IN'>आकार</lang>. <break time='300ms'/>. Say aakaar to match it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "gol",
+      "is_review": false,
+      "prompt_ssml": "A bouncy wheel rolls straight into the ring! Your parrot whispers: Round or circle in Hindi is <lang xml:lang='hi-IN'>गोल</lang>. <break time='300ms'/>. Say gol to lock it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "chaukour",
+      "is_review": false,
+      "prompt_ssml": "Four equal sides click neatly into place! Your parrot whispers: Square in Hindi is <lang xml:lang='hi-IN'>चौकोर</lang>. <break time='300ms'/>. Say chaukour to chime!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "trikon",
+      "is_review": false,
+      "prompt_ssml": "A sharp three-sided badge opens gate three! Your parrot whispers: Triangle in Hindi is <lang xml:lang='hi-IN'>त्रिकोण</lang>. <break time='300ms'/>. Say trikon to flash!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "aayat",
+      "is_review": false,
+      "prompt_ssml": "Two long sides and two short sides glow blue! Your parrot whispers: Rectangle in Hindi is <lang xml:lang='hi-IN'>आयत</lang>. <break time='300ms'/>. Say aayat to slide!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "andakaar",
+      "is_review": false,
+      "prompt_ssml": "An egg-shaped gem rests on the pedestal! Your parrot whispers: Oval in Hindi is <lang xml:lang='hi-IN'>अंडाकार</lang>. <break time='300ms'/>. Say andakaar to lift it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "rekha",
+      "is_review": false,
+      "prompt_ssml": "A glowing laser stretches across the floor! Your parrot whispers: Line in Hindi is <lang xml:lang='hi-IN'>रेखा</lang>. <break time='300ms'/>. Say rekha to leap over!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "bindu",
+      "is_review": false,
+      "prompt_ssml": "A tiny sparkling speck marks the exact spot! Your parrot whispers: Dot or point in Hindi is <lang xml:lang='hi-IN'>बिंदु</lang>. <break time='300ms'/>. Say bindu to tap it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "kon",
+      "is_review": false,
+      "prompt_ssml": "Two laser beams meet at a sharp bend! Your parrot whispers: Angle in Hindi is <lang xml:lang='hi-IN'>कोण</lang>. <break time='300ms'/>. Say kon to measure it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "lambai",
+      "is_review": false,
+      "prompt_ssml": "A giant measuring tape unrolls down the hall! Your parrot whispers: Length in Hindi is <lang xml:lang='hi-IN'>लंबाई</lang>. <break time='300ms'/>. Say lambai to read it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "gol",
+      "prompt_ssml": "Recall Lock 1! Roll the wheel into the smooth ring—what is circle / round in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with go...",
+      "choice_hint_ssml": "Try saying gol!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>गोल</lang>, gol! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "chaukour",
+      "prompt_ssml": "Recall Lock 2! Snap four equal sides into place—say square in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ch...",
+      "choice_hint_ssml": "Try saying chaukour!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>चौकोर</lang>, chaukour! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "trikon",
+      "prompt_ssml": "Recall Lock 3! Unlock the sharp three-sided badge—what is triangle in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with tr...",
+      "choice_hint_ssml": "Try saying trikon!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>त्रिकोण</lang>, trikon! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "bindu",
+      "prompt_ssml": "Recall Lock 4! Tap the tiny sparkling map speck—say dot / point in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with bi...",
+      "choice_hint_ssml": "Try saying bindu!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>बिंदु</lang>, bindu! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

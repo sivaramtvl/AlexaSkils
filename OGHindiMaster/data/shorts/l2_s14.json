@@ -1,0 +1,126 @@
+{
+  "short_id": "l2_s14",
+  "mode": "magic_doors",
+  "level": 2,
+  "title": "The Color & Action Relay (Review)",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "laal",
+      "is_review": true,
+      "prompt_ssml": "A red flag waves at the starting line! Your parrot whispers: Red in Hindi is <lang xml:lang='hi-IN'>लाल</lang>. <break time='300ms'/> . Say laal to sprint!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "neela",
+      "is_review": true,
+      "prompt_ssml": "A blue ribbon hangs across the path! Your parrot whispers: Blue in Hindi is <lang xml:lang='hi-IN'>नीला</lang>. <break time='300ms'/> . Say neela to duck under!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "hara",
+      "is_review": true,
+      "prompt_ssml": "A green mat marks the jumping zone! Your parrot whispers: Green in Hindi is <lang xml:lang='hi-IN'>हरा</lang>. <break time='300ms'/> . Say hara to bounce high!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "pakadna",
+      "is_review": true,
+      "prompt_ssml": "A shiny ball zooms toward your hands! Your parrot whispers: To catch in Hindi is <lang xml:lang='hi-IN'>पकड़ना</lang>. <break time='300ms'/> . Say pakadna to snag it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "kholna",
+      "is_review": true,
+      "prompt_ssml": "Open the yellow bonus crate! Your parrot whispers: To open in Hindi is <lang xml:lang='hi-IN'>खोलना</lang>. <break time='300ms'/> . Say kholna to lift the lid!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "dost",
+      "is_review": true,
+      "prompt_ssml": "Your friend passes a water bottle! Your parrot whispers: Friend in Hindi is <lang xml:lang='hi-IN'>दोस्त</lang>. <break time='300ms'/> . Say dost to high-five!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "topi",
+      "is_review": true,
+      "prompt_ssml": "Put on your lucky blue cap! Your parrot whispers: Cap in Hindi is <lang xml:lang='hi-IN'>टोपी</lang>. <break time='300ms'/> . Say topi to wear it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "joota",
+      "is_review": true,
+      "prompt_ssml": "Lace up your fast sneakers! Your parrot whispers: Shoe in Hindi is <lang xml:lang='hi-IN'>जूता</lang>. <break time='300ms'/> . Say joota to dash!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "dhona",
+      "is_review": true,
+      "prompt_ssml": "Wash off the relay dust! Your parrot whispers: To wash in Hindi is <lang xml:lang='hi-IN'>धोना</lang>. <break time='300ms'/> . Say dhona to sparkle!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "hansna",
+      "is_review": true,
+      "prompt_ssml": "Cross the finish line with a big grin! Your parrot whispers: To laugh in Hindi is <lang xml:lang='hi-IN'>हँसना</lang>. <break time='300ms'/> . Say hansna to celebrate!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "pakadna",
+      "prompt_ssml": "Recall Lock 1! Catch the zooming ball—what is to catch in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with pa...",
+      "choice_hint_ssml": "Try saying pakadna!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>पकड़ना</lang>, pakadna! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "dost",
+      "prompt_ssml": "Recall Lock 2! High-five your buddy—say friend in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with do...",
+      "choice_hint_ssml": "Try saying dost!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>दोस्त</lang>, dost! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "joota",
+      "prompt_ssml": "Recall Lock 3! Lace up your sneakers—what is shoe in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with jo...",
+      "choice_hint_ssml": "Try saying joota!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>जूता</lang>, joota! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "dhona",
+      "prompt_ssml": "Recall Lock 4! Rinse off the relay dust—say to wash in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with dh...",
+      "choice_hint_ssml": "Try saying dhona!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>धोना</lang>, dhona! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

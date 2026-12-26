@@ -1,0 +1,126 @@
+{
+  "short_id": "l7_s04",
+  "mode": "magic_doors",
+  "level": 7,
+  "title": "The Wild Horizon Safari",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "lomdi",
+      "is_review": false,
+      "prompt_ssml": "A bushy orange tail slips behind a rock! Your parrot whispers: Fox in Hindi is <lang xml:lang='hi-IN'>लोमड़ी</lang>. <break time='300ms'/>. Say lomdi to spot her grin!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "bhediya",
+      "is_review": false,
+      "prompt_ssml": "A gray pack howls softly at the silver moon! Your parrot whispers: Wolf in Hindi is <lang xml:lang='hi-IN'>भेड़िया</lang>. <break time='300ms'/>. Say bhediya to hush the wind!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "tendua",
+      "is_review": false,
+      "prompt_ssml": "Spotted golden paws balance high on a branch! Your parrot whispers: Leopard in Hindi is <lang xml:lang='hi-IN'>तेंदुआ</lang>. <break time='300ms'/>. Say tendua to look up!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "cheetah",
+      "is_review": false,
+      "prompt_ssml": "A lightning-fast runner blasts past the jeep! Your parrot whispers: Cheetah in Hindi is <lang xml:lang='hi-IN'>चीता</lang>. <break time='300ms'/>. Say cheetah to clock its speed!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "oont",
+      "is_review": false,
+      "prompt_ssml": "A tall bumpy back crosses the golden dunes! Your parrot whispers: Camel in Hindi is <lang xml:lang='hi-IN'>ऊँट</lang>. <break time='300ms'/>. Say oont to hop aboard!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "gadha",
+      "is_review": false,
+      "prompt_ssml": "Long gray ears wiggle beside a heavy cart! Your parrot whispers: Donkey in Hindi is <lang xml:lang='hi-IN'>गधा</lang>. <break time='300ms'/>. Say gadha to give a carrot!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "gilhari",
+      "is_review": false,
+      "prompt_ssml": "A tiny striped tail zips up the palm trunk! Your parrot whispers: Squirrel in Hindi is <lang xml:lang='hi-IN'>गिलहरी</lang>. <break time='300ms'/>. Say gilhari to wave hi!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "chamgaadad",
+      "is_review": false,
+      "prompt_ssml": "Leather wings flap gently out of the twilight cave! Your parrot whispers: Bat in Hindi is <lang xml:lang='hi-IN'>चमगादड़</lang>. <break time='300ms'/>. Say chamgaadad to light your torch!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "genda",
+      "is_review": false,
+      "prompt_ssml": "A thick armored giant shows off its nose horn! Your parrot whispers: Rhinoceros in Hindi is <lang xml:lang='hi-IN'>गैंडा</lang>. <break time='300ms'/>. Say genda to cheer!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "daryaai_ghoda",
+      "is_review": false,
+      "prompt_ssml": "A giant pink yawn erupts from the muddy river! Your parrot whispers: Hippopotamus in Hindi is <lang xml:lang='hi-IN'>दरियाई घोड़ा</lang>. <break time='300ms'/>. Say daryaai ghoda to splash by!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "lomdi",
+      "prompt_ssml": "Recall Lock 1! Spot the bushy orange tail behind the rock—what is fox in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with lo...",
+      "choice_hint_ssml": "Try saying lomdi!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>लोमड़ी</lang>, lomdi! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "oont",
+      "prompt_ssml": "Recall Lock 2! Climb aboard across the golden dunes—say camel in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with oo...",
+      "choice_hint_ssml": "Try saying oont!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>ऊँट</lang>, oont! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "gilhari",
+      "prompt_ssml": "Recall Lock 3! Watch the tiny striped tail zip up the trunk—what is squirrel in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with gi...",
+      "choice_hint_ssml": "Try saying gilhari!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>गिलहरी</lang>, gilhari! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "genda",
+      "prompt_ssml": "Recall Lock 4! Salute the giant with the nose horn—say rhinoceros in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ge...",
+      "choice_hint_ssml": "Try saying genda!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>गैंडा</lang>, genda! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

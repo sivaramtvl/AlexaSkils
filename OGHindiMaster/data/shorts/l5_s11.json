@@ -1,0 +1,126 @@
+{
+  "short_id": "l5_s11",
+  "mode": "magic_doors",
+  "level": 5,
+  "title": "The Market & Medicine Dash",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "paisa",
+      "is_review": false,
+      "prompt_ssml": "Jingle-jingle! Coins fill your adventure pouch! Your parrot whispers: Money in Hindi is <lang xml:lang='hi-IN'>पैसा</lang>. <break time='300ms'/>. Say paisa to count them!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "keemat",
+      "is_review": false,
+      "prompt_ssml": "A wooden tag hangs off the shining kite! Your parrot whispers: Price in Hindi is <lang xml:lang='hi-IN'>कीमत</lang>. <break time='300ms'/>. Say keemat to check it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "bimaari",
+      "is_review": false,
+      "prompt_ssml": "A sleepy dragon catches a tiny sniffle! Your parrot whispers: Illness in Hindi is <lang xml:lang='hi-IN'>बीमारी</lang>. <break time='300ms'/>. Say bimaari to spot it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "dawai",
+      "is_review": false,
+      "prompt_ssml": "A soothing herbal drop makes him feel bright! Your parrot whispers: Medicine in Hindi is <lang xml:lang='hi-IN'>दवाई</lang>. <break time='300ms'/>. Say dawai to cure him!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "niyam",
+      "is_review": false,
+      "prompt_ssml": "A wooden board lists the playground laws! Your parrot whispers: Rule in Hindi is <lang xml:lang='hi-IN'>नियम</lang>. <break time='300ms'/>. Say niyam to read it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "kaam",
+      "is_review": false,
+      "prompt_ssml": "Blocks need stacking before sunset! Your parrot whispers: Work in Hindi is <lang xml:lang='hi-IN'>काम</lang>. <break time='300ms'/>. Say kaam to pitch in!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "naukri",
+      "is_review": false,
+      "prompt_ssml": "A proud postman wears a bright cap for duty! Your parrot whispers: Job in Hindi is <lang xml:lang='hi-IN'>नौकरी</lang>. <break time='300ms'/>. Say naukri to wave!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "samachaar",
+      "is_review": false,
+      "prompt_ssml": "A chirping sparrow shares today's headline! Your parrot whispers: News in Hindi is <lang xml:lang='hi-IN'>समाचार</lang>. <break time='300ms'/>. Say samachaar to listen!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "sandesh",
+      "is_review": false,
+      "prompt_ssml": "A tiny glowing ping arrives on your walkie-talkie! Your parrot whispers: Message in Hindi is <lang xml:lang='hi-IN'>संदेश</lang>. <break time='300ms'/>. Say sandesh to open it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "patra",
+      "is_review": false,
+      "prompt_ssml": "A stamped envelope drops from the sky owl! Your parrot whispers: Letter in Hindi is <lang xml:lang='hi-IN'>पत्र</lang>. <break time='300ms'/>. Say patra to break the seal!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "paisa",
+      "prompt_ssml": "Recall Lock 1! Jingle the coins in your pouch—what is money in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with pa...",
+      "choice_hint_ssml": "Try saying paisa!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>पैसा</lang>, paisa! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "keemat",
+      "prompt_ssml": "Recall Lock 2! Check the wooden tag on the kite—say price in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ke...",
+      "choice_hint_ssml": "Try saying keemat!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>कीमत</lang>, keemat! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "niyam",
+      "prompt_ssml": "Recall Lock 3! Read the playground board laws—what is rule in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ni...",
+      "choice_hint_ssml": "Try saying niyam!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>नियम</lang>, niyam! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "sandesh",
+      "prompt_ssml": "Recall Lock 4! Open the ping on your walkie-talkie—say message in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with sa...",
+      "choice_hint_ssml": "Try saying sandesh!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>संदेश</lang>, sandesh! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "short_id": "l7_s12",
+  "mode": "magic_doors",
+  "level": 7,
+  "title": "The Inventor's Discovery Vault",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "thos",
+      "is_review": false,
+      "prompt_ssml": "A chunky steel cube refuses to squish! Your parrot whispers: Solid in Hindi is <lang xml:lang='hi-IN'>ठोस</lang>. <break time='300ms'/>. Say thos to test it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "dhaatu",
+      "is_review": false,
+      "prompt_ssml": "Copper, brass, and iron glint on the shelf! Your parrot whispers: Metal in Hindi is <lang xml:lang='hi-IN'>धातु</lang>. <break time='300ms'/>. Say dhaatu to clang it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "pighalna",
+      "is_review": false,
+      "prompt_ssml": "Warm sun turns the ice cube into a puddle! Your parrot whispers: To melt in Hindi is <lang xml:lang='hi-IN'>पिघलना</lang>. <break time='300ms'/>. Say pighalna to watch!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "jamna",
+      "is_review": false,
+      "prompt_ssml": "Frosty air turns water into sparkling crystals! Your parrot whispers: To freeze in Hindi is <lang xml:lang='hi-IN'>जमना</lang>. <break time='300ms'/>. Say jamna to lock it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "jalna",
+      "is_review": false,
+      "prompt_ssml": "Tiny embers glow warmly inside the stove! Your parrot whispers: To burn in Hindi is <lang xml:lang='hi-IN'>जलना</lang>. <break time='300ms'/>. Say jalna to spark!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "chamakna",
+      "is_review": false,
+      "prompt_ssml": "A polished gem flashes bright rainbow beams! Your parrot whispers: To shine in Hindi is <lang xml:lang='hi-IN'>चमकना</lang>. <break time='300ms'/>. Say chamakna to dazzle!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "ghoomna_firna",
+      "is_review": false,
+      "prompt_ssml": "Our planet circles the blazing sun smoothly! Your parrot whispers: To orbit in Hindi is <lang xml:lang='hi-IN'>चक्कर लगाना</lang>. <break time='300ms'/>. Say ghoomna-firna to spin!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "prayog",
+      "is_review": false,
+      "prompt_ssml": "Mix vinegar and fizz for a foam volcano! Your parrot whispers: Experiment in Hindi is <lang xml:lang='hi-IN'>प्रयोग</lang>. <break time='300ms'/>. Say prayog to launch!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "khoj",
+      "is_review": false,
+      "prompt_ssml": "A telescope spots a brand-new twinkling moon! Your parrot whispers: Discovery in Hindi is <lang xml:lang='hi-IN'>खोज</lang>. <break time='300ms'/>. Say khoj to cheer!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "aavishkaar",
+      "is_review": false,
+      "prompt_ssml": "Your gadget lights up the whole science fair! Your parrot whispers: Invention in Hindi is <lang xml:lang='hi-IN'>आविष्कार</lang>. <break time='300ms'/>. Say aavishkaar to finish Level 7!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "pighalna",
+      "prompt_ssml": "Recall Lock 1! Watch warm sun turn ice into water—what is to melt in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with pi...",
+      "choice_hint_ssml": "Try saying pighalna!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>पिघलना</lang>, pighalna! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "prayog",
+      "prompt_ssml": "Recall Lock 2! Launch a fizzing foam volcano—say experiment in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with pr...",
+      "choice_hint_ssml": "Try saying prayog!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>प्रयोग</lang>, prayog! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "khoj",
+      "prompt_ssml": "Recall Lock 3! Spot a brand-new twinkling moon—what is discovery in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with kh...",
+      "choice_hint_ssml": "Try saying khoj!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>खोज</lang>, khoj! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "aavishkaar",
+      "prompt_ssml": "Recall Lock 4! Unveil your brand-new science gadget—say invention in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with aa...",
+      "choice_hint_ssml": "Try saying aavishkaar!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>आविष्कार</lang>, aavishkaar! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

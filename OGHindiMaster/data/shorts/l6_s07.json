@@ -1,0 +1,126 @@
+{
+  "short_id": "l6_s07",
+  "mode": "magic_doors",
+  "level": 6,
+  "title": "The Royal Wardrobe Hall",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "kurta",
+      "is_review": false,
+      "prompt_ssml": "A festive embroidered top hangs on gold hooks! Your parrot whispers: Tunic in Hindi is <lang xml:lang='hi-IN'>कुर्ता</lang>. <break time='300ms'/>. Say kurta to try it on!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "paajama",
+      "is_review": false,
+      "prompt_ssml": "Comfy loose bottoms match the festive top! Your parrot whispers: Pajama in Hindi is <lang xml:lang='hi-IN'>पाजामा</lang>. <break time='300ms'/>. Say paajama to step in!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "salwar",
+      "is_review": false,
+      "prompt_ssml": "Flowing pleated trousers shimmer bright blue! Your parrot whispers: Salwar in Hindi is <lang xml:lang='hi-IN'>सलवार</lang>. <break time='300ms'/>. Say salwar to pair it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "dupatta",
+      "is_review": false,
+      "prompt_ssml": "A breezy silk scarf floats like a ribbon! Your parrot whispers: Scarf in Hindi is <lang xml:lang='hi-IN'>दुपट्टा</lang>. <break time='300ms'/>. Say dupatta to drape it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "chappal",
+      "is_review": false,
+      "prompt_ssml": "Easy slip-ons wait right beside the mat! Your parrot whispers: Slippers in Hindi is <lang xml:lang='hi-IN'>चप्पल</lang>. <break time='300ms'/>. Say chappal to slide in!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "sandaal",
+      "is_review": false,
+      "prompt_ssml": "Open strapped footwear sparkles for summer! Your parrot whispers: Sandals in Hindi is <lang xml:lang='hi-IN'>सैंडल</lang>. <break time='300ms'/>. Say sandaal to buckle up!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "bellt",
+      "is_review": false,
+      "prompt_ssml": "A sturdy leather strap holds up your jeans! Your parrot whispers: Belt in Hindi is <lang xml:lang='hi-IN'>बेल्ट</lang>. <break time='300ms'/>. Say bellt to snap it shut!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "dastana",
+      "is_review": false,
+      "prompt_ssml": "Cozy wool wraps warm up all ten fingers! Your parrot whispers: Glove in Hindi is <lang xml:lang='hi-IN'>दस्ताना</lang>. <break time='300ms'/>. Say dastana to pull it on!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "muffler",
+      "is_review": false,
+      "prompt_ssml": "A fuzzy knit wrap chases away winter wind! Your parrot whispers: Scarf or muffler in Hindi is <lang xml:lang='hi-IN'>मफलर</lang>. <break time='300ms'/>. Say muffler to loop it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "anguthi",
+      "is_review": false,
+      "prompt_ssml": "A glittering gem circle slides onto a finger! Your parrot whispers: Ring in Hindi is <lang xml:lang='hi-IN'>अँगूठी</lang>. <break time='300ms'/>. Say anguthi to shine!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "chappal",
+      "prompt_ssml": "Recall Lock 1! Slide into easy porch slip-ons—what is slippers in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ch...",
+      "choice_hint_ssml": "Try saying chappal!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>चप्पल</lang>, chappal! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "kurta",
+      "prompt_ssml": "Recall Lock 2! Try on the festive embroidered top—say tunic in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ku...",
+      "choice_hint_ssml": "Try saying kurta!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>कुर्ता</lang>, kurta! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "dastana",
+      "prompt_ssml": "Recall Lock 3! Warm up all ten fingers—what is glove in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with da...",
+      "choice_hint_ssml": "Try saying dastana!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>दस्ताना</lang>, dastana! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "anguthi",
+      "prompt_ssml": "Recall Lock 4! Put the glittering gem circle on—say ring in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with an...",
+      "choice_hint_ssml": "Try saying anguthi!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>अँगूठी</lang>, anguthi! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

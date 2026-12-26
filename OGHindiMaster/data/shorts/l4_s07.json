@@ -1,0 +1,126 @@
+{
+  "short_id": "l4_s07",
+  "mode": "magic_doors",
+  "level": 4,
+  "title": "The Giant Number Vault (30 to 100,000)",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "tees",
+      "is_review": false,
+      "prompt_ssml": "Thirty spinning gears lock the outer wheel! Your parrot whispers: Thirty in Hindi is <lang xml:lang='hi-IN'>तीस</lang>. <break time='300ms'/>. Say tees to turn it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "chaalis",
+      "is_review": false,
+      "prompt_ssml": "Forty glowing bulbs flash on the panel! Your parrot whispers: Forty in Hindi is <lang xml:lang='hi-IN'>चालीस</lang>. <break time='300ms'/>. Say chaalis to light them!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "pachaas",
+      "is_review": false,
+      "prompt_ssml": "Half a century of stars fills the meter! Your parrot whispers: Fifty in Hindi is <lang xml:lang='hi-IN'>पचास</lang>. <break time='300ms'/>. Say pachaas to hit halfway!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "saath",
+      "is_review": false,
+      "prompt_ssml": "Sixty silver chimes ring in a row! Your parrot whispers: Sixty in Hindi is <lang xml:lang='hi-IN'>साठ</lang>. <break time='300ms'/>. Say saath to open dial three!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "sattar",
+      "is_review": false,
+      "prompt_ssml": "Seventy bouncy springs lift the drawbridge! Your parrot whispers: Seventy in Hindi is <lang xml:lang='hi-IN'>सत्तर</lang>. <break time='300ms'/>. Say sattar to hop across!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "assi",
+      "is_review": false,
+      "prompt_ssml": "Eighty painted tiles gleam along the floor! Your parrot whispers: Eighty in Hindi is <lang xml:lang='hi-IN'>अस्सी</lang>. <break time='300ms'/>. Say assi to dash over!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "nabbe",
+      "is_review": false,
+      "prompt_ssml": "Ninety sparkling lanterns rise into the air! Your parrot whispers: Ninety in Hindi is <lang xml:lang='hi-IN'>नब्बे</lang>. <break time='300ms'/>. Say nabbe to cheer!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "sau",
+      "is_review": false,
+      "prompt_ssml": "A full century unlocks the golden chamber! Your parrot whispers: Hundred in Hindi is <lang xml:lang='hi-IN'>सौ</lang>. <break time='300ms'/>. Say sau to burst open!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "hazaar",
+      "is_review": false,
+      "prompt_ssml": "One thousand fireflies form a giant crown! Your parrot whispers: Thousand in Hindi is <lang xml:lang='hi-IN'>हज़ार</lang>. <break time='300ms'/>. Say hazaar to shine bright!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "laakh",
+      "is_review": false,
+      "prompt_ssml": "A massive shower of shiny stars rains down! Your parrot whispers: Hundred thousand in Hindi is <lang xml:lang='hi-IN'>लाख</lang>. <break time='300ms'/>. Say laakh to win the vault!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "pachaas",
+      "prompt_ssml": "Recall Lock 1! Hit the halfway meter—what is fifty in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with pa...",
+      "choice_hint_ssml": "Try saying pachaas!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>पचास</lang>, pachaas! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "sau",
+      "prompt_ssml": "Recall Lock 2! Unlock the full century chamber—say hundred in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with sa...",
+      "choice_hint_ssml": "Try saying sau!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>सौ</lang>, sau! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "hazaar",
+      "prompt_ssml": "Recall Lock 3! Light up the giant firefly crown—what is thousand in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ha...",
+      "choice_hint_ssml": "Try saying hazaar!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>हज़ार</lang>, hazaar! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "laakh",
+      "prompt_ssml": "Recall Lock 4! Celebrate the massive star shower—say hundred thousand in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with la...",
+      "choice_hint_ssml": "Try saying laakh!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>लाख</lang>, laakh! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "short_id": "l6_s05",
+  "mode": "magic_doors",
+  "level": 6,
+  "title": "The Giant Veggie Patch",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "aaloo",
+      "is_review": false,
+      "prompt_ssml": "A round brown tuber hides under the soil! Your parrot whispers: Potato in Hindi is <lang xml:lang='hi-IN'>आलू</lang>. <break time='300ms'/>. Say aaloo to dig it out!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "tamatar",
+      "is_review": false,
+      "prompt_ssml": "A juicy red globe hangs on the vine! Your parrot whispers: Tomato in Hindi is <lang xml:lang='hi-IN'>टमाटर</lang>. <break time='300ms'/>. Say tamatar to pluck it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "bhindi",
+      "is_review": false,
+      "prompt_ssml": "Long green pods snap crisply in the basket! Your parrot whispers: Okra in Hindi is <lang xml:lang='hi-IN'>भिंडी</lang>. <break time='300ms'/>. Say bhindi to collect them!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "baingan",
+      "is_review": false,
+      "prompt_ssml": "A shiny purple prize gleams in the row! Your parrot whispers: Eggplant in Hindi is <lang xml:lang='hi-IN'>बैंगन</lang>. <break time='300ms'/>. Say baingan to pick it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "gobhi",
+      "is_review": false,
+      "prompt_ssml": "A snowy flower head hides inside green leaves! Your parrot whispers: Cauliflower in Hindi is <lang xml:lang='hi-IN'>गोभी</lang>. <break time='300ms'/>. Say gobhi to lift it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "pattagobhi",
+      "is_review": false,
+      "prompt_ssml": "Tight crunchy green leaves wrap like a ball! Your parrot whispers: Cabbage in Hindi is <lang xml:lang='hi-IN'>पत्तागोभी</lang>. <break time='300ms'/>. Say pattagobhi to roll it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "gaajar",
+      "is_review": false,
+      "prompt_ssml": "A bright orange root peeks out for the rabbit! Your parrot whispers: Carrot in Hindi is <lang xml:lang='hi-IN'>गाजर</lang>. <break time='300ms'/>. Say gaajar to tug it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "mooli",
+      "is_review": false,
+      "prompt_ssml": "A crunchy white root grows straight down! Your parrot whispers: Radish in Hindi is <lang xml:lang='hi-IN'>मूली</lang>. <break time='300ms'/>. Say mooli to pull it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "matar",
+      "is_review": false,
+      "prompt_ssml": "Tiny green beads pop out of a curved pod! Your parrot whispers: Peas in Hindi is <lang xml:lang='hi-IN'>मटर</lang>. <break time='300ms'/>. Say matar to shell them!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "palak",
+      "is_review": false,
+      "prompt_ssml": "Dark leafy power makes your arms super strong! Your parrot whispers: Spinach in Hindi is <lang xml:lang='hi-IN'>पालक</lang>. <break time='300ms'/>. Say palak to fill the basket!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "aaloo",
+      "prompt_ssml": "Recall Lock 1! Dig up the round brown tuber—what is potato in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with aa...",
+      "choice_hint_ssml": "Try saying aaloo!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>आलू</lang>, aaloo! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "tamatar",
+      "prompt_ssml": "Recall Lock 2! Pluck the juicy red globe—say tomato in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ta...",
+      "choice_hint_ssml": "Try saying tamatar!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>टमाटर</lang>, tamatar! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "gaajar",
+      "prompt_ssml": "Recall Lock 3! Tug the bright orange rabbit treat—what is carrot in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ga...",
+      "choice_hint_ssml": "Try saying gaajar!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>गाजर</lang>, gaajar! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "matar",
+      "prompt_ssml": "Recall Lock 4! Pop tiny green beads from the pod—say peas in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ma...",
+      "choice_hint_ssml": "Try saying matar!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>मटर</lang>, matar! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

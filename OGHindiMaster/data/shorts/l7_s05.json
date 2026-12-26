@@ -1,0 +1,126 @@
+{
+  "short_id": "l7_s05",
+  "mode": "magic_doors",
+  "level": 7,
+  "title": "The Secret Botanical Garden",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "paudha",
+      "is_review": false,
+      "prompt_ssml": "A tiny green sprout pops out of your pot! Your parrot whispers: Plant in Hindi is <lang xml:lang='hi-IN'>पौधा</lang>. <break time='300ms'/>. Say paudha to water it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "jad",
+      "is_review": false,
+      "prompt_ssml": "Strong underground ropes drink up the rain! Your parrot whispers: Root in Hindi is <lang xml:lang='hi-IN'>जड़</lang>. <break time='300ms'/>. Say jad to anchor the tree!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "tana",
+      "is_review": false,
+      "prompt_ssml": "A sturdy brown pillar holds up the canopy! Your parrot whispers: Trunk or stem in Hindi is <lang xml:lang='hi-IN'>तना</lang>. <break time='300ms'/>. Say tana to tap it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "patti",
+      "is_review": false,
+      "prompt_ssml": "A bright green paddle catches morning sunbeams! Your parrot whispers: Leaf in Hindi is <lang xml:lang='hi-IN'>पट्टी</lang>. <break time='300ms'/>. Say patti to wave it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "daali",
+      "is_review": false,
+      "prompt_ssml": "A wooden arm stretches over the garden path! Your parrot whispers: Branch in Hindi is <lang xml:lang='hi-IN'>डाली</lang>. <break time='300ms'/>. Say daali to duck under!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "beej",
+      "is_review": false,
+      "prompt_ssml": "A tiny brown treasure waits to become a giant oak! Your parrot whispers: Seed in Hindi is <lang xml:lang='hi-IN'>बीज</lang>. <break time='300ms'/>. Say beej to plant it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "kaanta",
+      "is_review": false,
+      "prompt_ssml": "Watch out for the sharp point on the rose! Your parrot whispers: Thorn in Hindi is <lang xml:lang='hi-IN'>काँटा</lang>. <break time='300ms'/>. Say kaanta to dodge safely!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "ghaas",
+      "is_review": false,
+      "prompt_ssml": "A soft green carpet tickles your bare toes! Your parrot whispers: Grass in Hindi is <lang xml:lang='hi-IN'>घास</lang>. <break time='300ms'/>. Say ghaas to dash over!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "jhaadi",
+      "is_review": false,
+      "prompt_ssml": "A dense leafy clump hides a bunny tunnel! Your parrot whispers: Bush in Hindi is <lang xml:lang='hi-IN'>झाड़ी</lang>. <break time='300ms'/>. Say jhaadi to peek inside!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "bel",
+      "is_review": false,
+      "prompt_ssml": "Twisty green spirals climb right up the wall! Your parrot whispers: Creeper or vine in Hindi is <lang xml:lang='hi-IN'>बेल</lang>. <break time='300ms'/>. Say bel to follow them up!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "paudha",
+      "prompt_ssml": "Recall Lock 1! Water the tiny green sprout—what is plant in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with pa...",
+      "choice_hint_ssml": "Try saying paudha!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>पौधा</lang>, paudha! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "beej",
+      "prompt_ssml": "Recall Lock 2! Tuck the tiny oak treasure into soil—say seed in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with be...",
+      "choice_hint_ssml": "Try saying beej!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>बीज</lang>, beej! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "ghaas",
+      "prompt_ssml": "Recall Lock 3! Dash across the soft green carpet—what is grass in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with gh...",
+      "choice_hint_ssml": "Try saying ghaas!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>घास</lang>, ghaas! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "jhaadi",
+      "prompt_ssml": "Recall Lock 4! Peek behind the dense leafy clump—say bush in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with jh...",
+      "choice_hint_ssml": "Try saying jhaadi!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>झाड़ी</lang>, jhaadi! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

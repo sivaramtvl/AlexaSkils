@@ -1,0 +1,126 @@
+{
+  "short_id": "l5_s05",
+  "mode": "magic_doors",
+  "level": 5,
+  "title": "The Toymaker's Bench",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "kaatna",
+      "is_review": false,
+      "prompt_ssml": "A long paper strip needs trimming straight! Your parrot whispers: To cut in Hindi is <lang xml:lang='hi-IN'>काटना</lang>. <break time='300ms'/>. Say kaatna to snip it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "jodna",
+      "is_review": false,
+      "prompt_ssml": "Two wooden blocks wait for glue! Your parrot whispers: To join in Hindi is <lang xml:lang='hi-IN'>जोड़ना</lang>. <break time='300ms'/>. Say jodna to snap them together!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "todna",
+      "is_review": false,
+      "prompt_ssml": "A cracked clay pot blocks the secret token! Your parrot whispers: To break in Hindi is <lang xml:lang='hi-IN'>तोड़ना</lang>. <break time='300ms'/>. Say todna to tap it gently!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "modna",
+      "is_review": false,
+      "prompt_ssml": "A colorful sheet waits to become a boat! Your parrot whispers: To fold in Hindi is <lang xml:lang='hi-IN'>मोड़ना</lang>. <break time='300ms'/>. Say modna to crease it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "maapna",
+      "is_review": false,
+      "prompt_ssml": "A yellow ruler stretches across the plank! Your parrot whispers: To measure in Hindi is <lang xml:lang='hi-IN'>मापना</lang>. <break time='300ms'/>. Say maapna to check the size!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "ginna",
+      "is_review": false,
+      "prompt_ssml": "Sparkling glass marbles roll across the rug! Your parrot whispers: To count in Hindi is <lang xml:lang='hi-IN'>गिनना</lang>. <break time='300ms'/>. Say ginna to tally them!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "tolna",
+      "is_review": false,
+      "prompt_ssml": "A brass balance holds two shiny rocks! Your parrot whispers: To weigh in Hindi is <lang xml:lang='hi-IN'>तोलना</lang>. <break time='300ms'/>. Say tolna to level it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "pakana",
+      "is_review": false,
+      "prompt_ssml": "Warm spices bubble inside a toy pot! Your parrot whispers: To cook in Hindi is <lang xml:lang='hi-IN'>पकाना</lang>. <break time='300ms'/>. Say pakana to stir!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "bharna",
+      "is_review": false,
+      "prompt_ssml": "An empty jar waits for rainbow sand! Your parrot whispers: To fill in Hindi is <lang xml:lang='hi-IN'>भरना</lang>. <break time='300ms'/>. Say bharna to scoop it in!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "chhaanna",
+      "is_review": false,
+      "prompt_ssml": "Tea leaves swirl inside the steaming cup! Your parrot whispers: To filter in Hindi is <lang xml:lang='hi-IN'>छानना</lang>. <break time='300ms'/>. Say chhaanna to pour clean!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "kaatna",
+      "prompt_ssml": "Recall Lock 1! Trim the paper strip straight—what is to cut in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ka...",
+      "choice_hint_ssml": "Try saying kaatna!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>काटना</lang>, kaatna! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "jodna",
+      "prompt_ssml": "Recall Lock 2! Snap two wooden blocks together—say to join in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with jo...",
+      "choice_hint_ssml": "Try saying jodna!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>जोड़ना</lang>, jodna! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "maapna",
+      "prompt_ssml": "Recall Lock 3! Check the plank size with a ruler—what is to measure in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ma...",
+      "choice_hint_ssml": "Try saying maapna!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>मापना</lang>, maapna! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "bharna",
+      "prompt_ssml": "Recall Lock 4! Scoop rainbow sand into the empty jar—say to fill in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with bh...",
+      "choice_hint_ssml": "Try saying bharna!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>भरना</lang>, bharna! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

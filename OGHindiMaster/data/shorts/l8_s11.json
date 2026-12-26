@@ -1,0 +1,126 @@
+{
+  "short_id": "l8_s11",
+  "mode": "magic_doors",
+  "level": 8,
+  "title": "The City Market Walk",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "muhalla",
+      "is_review": false,
+      "prompt_ssml": "Cozy homes line your sunny block! Your parrot whispers: Neighborhood in Hindi is <lang xml:lang='hi-IN'>मोहल्ला</lang>. <break time='300ms'/>. Say muhalla to stroll!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "gali",
+      "is_review": false,
+      "prompt_ssml": "A narrow path winds behind the bakery! Your parrot whispers: Lane in Hindi is <lang xml:lang='hi-IN'>गली</lang>. <break time='300ms'/>. Say gali to shortcut!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "chauraha",
+      "is_review": false,
+      "prompt_ssml": "Four busy streets meet at a bright signal! Your parrot whispers: Crossroads in Hindi is <lang xml:lang='hi-IN'>चौराहा</lang>. <break time='300ms'/>. Say chauraha to pause!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "building",
+      "is_review": false,
+      "prompt_ssml": "A tall glass tower gleams overhead! Your parrot whispers: Building in Hindi is <lang xml:lang='hi-IN'>इमारत</lang>. <break time='300ms'/>. Say building to look up!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "maala",
+      "is_review": false,
+      "prompt_ssml": "Ding! The lift climbs to the third level! Your parrot whispers: Floor or story in Hindi is <lang xml:lang='hi-IN'>मंज़िल</lang>. <break time='300ms'/>. Say maala to step out!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "bank",
+      "is_review": false,
+      "prompt_ssml": "A sturdy vault keeps savings safe! Your parrot whispers: Bank in Hindi is <lang xml:lang='hi-IN'>बैंक</lang>. <break time='300ms'/>. Say bank to deposit!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "khaata",
+      "is_review": false,
+      "prompt_ssml": "A neat folder tracks every coin saved! Your parrot whispers: Account in Hindi is <lang xml:lang='hi-IN'>खाता</lang>. <break time='300ms'/>. Say khaata to check!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "raseed",
+      "is_review": false,
+      "prompt_ssml": "A crisp paper slip proves you paid! Your parrot whispers: Receipt in Hindi is <lang xml:lang='hi-IN'>रसीद</lang>. <break time='300ms'/>. Say raseed to tuck away!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "chhoot",
+      "is_review": false,
+      "prompt_ssml": "A friendly sign offers ten percent off! Your parrot whispers: Discount in Hindi is <lang xml:lang='hi-IN'>छूट</lang>. <break time='300ms'/>. Say chhoot to smile!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "udhaar",
+      "is_review": false,
+      "prompt_ssml": "A borrowed scooter needs returning Friday! Your parrot whispers: Loan or credit in Hindi is <lang xml:lang='hi-IN'>उधार</lang>. <break time='300ms'/>. Say udhaar to remember!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "muhalla",
+      "prompt_ssml": "Recall Lock 1! Stroll down your cozy sunny block—what is neighborhood in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with mu...",
+      "choice_hint_ssml": "Try saying muhalla!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>मोहल्ला</lang>, muhalla! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "chauraha",
+      "prompt_ssml": "Recall Lock 2! Pause where four streets meet—say crossroads in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ch...",
+      "choice_hint_ssml": "Try saying chauraha!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>चौराहा</lang>, chauraha! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "raseed",
+      "prompt_ssml": "Recall Lock 3! Grab the paper slip proving you paid—what is receipt in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ra...",
+      "choice_hint_ssml": "Try saying raseed!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>रसीद</lang>, raseed! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "chhoot",
+      "prompt_ssml": "Recall Lock 4! Spot the ten-percent-off sign—say discount in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ch...",
+      "choice_hint_ssml": "Try saying chhoot!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>छूट</lang>, chhoot! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

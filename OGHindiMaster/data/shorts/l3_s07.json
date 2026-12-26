@@ -1,0 +1,126 @@
+{
+  "short_id": "l3_s07",
+  "mode": "magic_doors",
+  "level": 3,
+  "title": "The Clockwork Time Train",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "aaj",
+      "is_review": false,
+      "prompt_ssml": "A glowing ticket stamps the present moment! Your parrot whispers: Today in Hindi is <lang xml:lang='hi-IN'>आज</lang>. <break time='300ms'/>. Say aaj to board the train!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "kal",
+      "is_review": false,
+      "prompt_ssml": "A swirling portal shows the day ahead or behind! Your parrot whispers: Tomorrow or yesterday in Hindi is <lang xml:lang='hi-IN'>कल</lang>. <break time='300ms'/>. Say kal to peek inside!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "parson",
+      "is_review": false,
+      "prompt_ssml": "A distant bell rings two days away! Your parrot whispers: Day after tomorrow in Hindi is <lang xml:lang='hi-IN'>परसों</lang>. <break time='300ms'/>. Say parson to save the date!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "subah",
+      "is_review": false,
+      "prompt_ssml": "Roosters crow as pink light fills the cabin! Your parrot whispers: Morning in Hindi is <lang xml:lang='hi-IN'>सुबह</lang>. <break time='300ms'/>. Say subah to stretch awake!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "dopahar",
+      "is_review": false,
+      "prompt_ssml": "The sun shines straight above the roof! Your parrot whispers: Afternoon in Hindi is <lang xml:lang='hi-IN'>दोपहर</lang>. <break time='300ms'/>. Say dopahar to grab lunch!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "shaam",
+      "is_review": false,
+      "prompt_ssml": "Orange clouds glow as birds head home! Your parrot whispers: Evening in Hindi is <lang xml:lang='hi-IN'>शाम</lang>. <break time='300ms'/>. Say shaam to light the lanterns!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "raat",
+      "is_review": false,
+      "prompt_ssml": "Crickets sing beneath a blanket of stars! Your parrot whispers: Night in Hindi is <lang xml:lang='hi-IN'>रात</lang>. <break time='300ms'/>. Say raat to lower the blinds!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "din",
+      "is_review": false,
+      "prompt_ssml": "The sun pops up bright and cheerful! Your parrot whispers: Day in Hindi is <lang xml:lang='hi-IN'>दिन</lang>. <break time='300ms'/>. Say din to start exploring!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "mahina",
+      "is_review": false,
+      "prompt_ssml": "Thirty squares flip on the wall calendar! Your parrot whispers: Month in Hindi is <lang xml:lang='hi-IN'>महीना</lang>. <break time='300ms'/>. Say mahina to turn the page!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "saal",
+      "is_review": false,
+      "prompt_ssml": "Twelve months sparkle in a full golden ring! Your parrot whispers: Year in Hindi is <lang xml:lang='hi-IN'>साल</lang>. <break time='300ms'/>. Say saal to complete the loop!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "aaj",
+      "prompt_ssml": "Recall Lock 1! Stamp the ticket for right now—what is today in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with aa...",
+      "choice_hint_ssml": "Try saying aaj!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>आज</lang>, aaj! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "subah",
+      "prompt_ssml": "Recall Lock 2! Stretch awake at sunrise—say morning in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with su...",
+      "choice_hint_ssml": "Try saying subah!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>सुबह</lang>, subah! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "raat",
+      "prompt_ssml": "Recall Lock 3! Lower the blinds under the stars—what is night in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ra...",
+      "choice_hint_ssml": "Try saying raat!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>रात</lang>, raat! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "saal",
+      "prompt_ssml": "Recall Lock 4! Complete twelve sparkling months—say year in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with sa...",
+      "choice_hint_ssml": "Try saying saal!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>साल</lang>, saal! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

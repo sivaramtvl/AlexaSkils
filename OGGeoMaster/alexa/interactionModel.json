@@ -1,0 +1,87 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "world explorer",
+      "intents": [
+        {
+          "name": "QuickFlightIntent",
+          "slots": [],
+          "samples": ["quick flight", "play quick flight", "start flight", "play"]
+        },
+        {
+          "name": "FlipModeIntent",
+          "slots": [],
+          "samples": ["flip mode", "play flip mode", "reverse mode"]
+        },
+        {
+          "name": "BluffBusterIntent",
+          "slots": [],
+          "samples": ["bluff buster", "play bluff buster", "true or false"]
+        },
+        {
+          "name": "ContinentChallengeIntent",
+          "slots": [{ "name": "continent", "type": "ContinentSlot" }],
+          "samples": ["quiz me on {continent}", "{continent} tour", "play {continent}", "{continent}"]
+        },
+        {
+          "name": "ReviseMissedIntent",
+          "slots": [],
+          "samples": ["revise missed", "review missed", "revision", "practice missed", "review traps"]
+        },
+        {
+          "name": "RapidFireIntent",
+          "slots": [],
+          "samples": ["rapid fire", "play rapid fire", "speed round", "rapid mode"]
+        },
+        {
+          "name": "TrueFalseIntent",
+          "slots": [{ "name": "tfAnswer", "type": "TrueFalseSlot" }],
+          "samples": ["{tfAnswer}", "it is {tfAnswer}"]
+        },
+        {
+          "name": "AnswerIntent",
+          "slots": [
+            { "name": "city", "type": "AMAZON.City" },
+            { "name": "country", "type": "AMAZON.Country" },
+            { "name": "answer", "type": "AMAZON.SearchQuery" }
+          ],
+          "samples": [
+            "{city}",
+            "{country}",
+            "it is {city}",
+            "it is {country}",
+            "the capital is {city}",
+            "answer {answer}"
+          ]
+        },
+        { "name": "AMAZON.YesIntent", "samples": [] },
+        { "name": "AMAZON.NoIntent", "samples": [] },
+        { "name": "AMAZON.RepeatIntent", "samples": [] },
+        { "name": "AMAZON.CancelIntent", "samples": [] },
+        { "name": "AMAZON.HelpIntent", "samples": [] },
+        { "name": "AMAZON.StopIntent", "samples": [] },
+        { "name": "AMAZON.NavigateHomeIntent", "samples": [] }
+      ],
+      "types": [
+        {
+          "name": "ContinentSlot",
+          "values": [
+            { "name": { "value": "Asia" } },
+            { "name": { "value": "Europe" } },
+            { "name": { "value": "Africa" } },
+            { "name": { "value": "North America" } },
+            { "name": { "value": "South America" } },
+            { "name": { "value": "Oceania", "synonyms": ["Australia"] } }
+          ]
+        },
+        {
+          "name": "TrueFalseSlot",
+          "values": [
+            { "name": { "value": "true", "synonyms": ["correct", "right"] } },
+            { "name": { "value": "false", "synonyms": ["wrong", "bluff"] } }
+          ]
+        }
+      ]
+    }
+  }
+}

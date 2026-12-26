@@ -1,0 +1,126 @@
+{
+  "short_id": "l9_s11",
+  "mode": "magic_doors",
+  "level": 9,
+  "title": "The Connector Canyon",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "ke_bina",
+      "is_review": false,
+      "prompt_ssml": "No flashlight means dark shadows inside! Your parrot whispers: Without in Hindi is <lang xml:lang='hi-IN'>के बिना</lang>. <break time='300ms'/>. Say ke bina to grab one!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "ke_liye",
+      "is_review": false,
+      "prompt_ssml": "This ribbon wraps a gift meant for Mom! Your parrot whispers: For in Hindi is <lang xml:lang='hi-IN'>के लिए</lang>. <break time='300ms'/>. Say ke liye to tie it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "ke_baare_mein",
+      "is_review": false,
+      "prompt_ssml": "Read a cool chapter talking of rockets! Your parrot whispers: About in Hindi is <lang xml:lang='hi-IN'>के बारे में</lang>. <break time='300ms'/>. Say ke baare mein to flip!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "ke_bajay",
+      "is_review": false,
+      "prompt_ssml": "Pick sweet mangoes in place of sour limes! Your parrot whispers: Instead of in Hindi is <lang xml:lang='hi-IN'>के बजाय</lang>. <break time='300ms'/>. Say ke bajay to swap!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "ke_baavjood",
+      "is_review": false,
+      "prompt_ssml": "Keep marching right through chilly winds! Your parrot whispers: Despite in Hindi is <lang xml:lang='hi-IN'>के बावजूद</lang>. <break time='300ms'/>. Say ke baavjood to advance!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "ke_kaaran",
+      "is_review": false,
+      "prompt_ssml": "Puddles formed due to last night's shower! Your parrot whispers: Because of in Hindi is <lang xml:lang='hi-IN'>के कारण</lang>. <break time='300ms'/>. Say ke kaaran to splash!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "ke_anusaar",
+      "is_review": false,
+      "prompt_ssml": "Follow each step matching the map rules! Your parrot whispers: According to in Hindi is <lang xml:lang='hi-IN'>के अनुसार</lang>. <break time='300ms'/>. Say ke anusaar to solve!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "ke_alawa",
+      "is_review": false,
+      "prompt_ssml": "Pack apples along with crunchy walnuts! Your parrot whispers: Apart from in Hindi is <lang xml:lang='hi-IN'>के अलावा</lang>. <break time='300ms'/>. Say ke alawa to zip!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "ke_pehle",
+      "is_review": false,
+      "prompt_ssml": "Wash your hands prior to eating dinner! Your parrot whispers: Before in Hindi is <lang xml:lang='hi-IN'>के पहले</lang>. <break time='300ms'/>. Say ke pehle to scrub!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "ke_baad",
+      "is_review": false,
+      "prompt_ssml": "Grab dessert once you finish the veggies! Your parrot whispers: After in Hindi is <lang xml:lang='hi-IN'>के बाद</lang>. <break time='300ms'/>. Say ke baad to scoop!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "ke_liye",
+      "prompt_ssml": "Recall Lock 1! Wrap a shiny ribbon meant for Mom—what is for in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ke...",
+      "choice_hint_ssml": "Try saying ke liye!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>के लिए</lang>, ke liye! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "ke_baare_mein",
+      "prompt_ssml": "Recall Lock 2! Read a chapter talking of rockets—say about in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ke...",
+      "choice_hint_ssml": "Try saying ke baare mein!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>के बारे में</lang>, ke baare mein! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "ke_pehle",
+      "prompt_ssml": "Recall Lock 3! Wash hands prior to dinner—what is before in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ke...",
+      "choice_hint_ssml": "Try saying ke pehle!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>के पहले</lang>, ke pehle! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "ke_baad",
+      "prompt_ssml": "Recall Lock 4! Eat dessert once veggies are done—say after in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ke...",
+      "choice_hint_ssml": "Try saying ke baad!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>के बाद</lang>, ke baad! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

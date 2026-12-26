@@ -1,0 +1,126 @@
+{
+  "short_id": "l6_s12",
+  "mode": "magic_doors",
+  "level": 6,
+  "title": "The Tidy-Up Finale",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "sikhna",
+      "is_review": false,
+      "prompt_ssml": "Warm flatbread toasts golden on the iron! Your parrot whispers: To bake or toast in Hindi is <lang xml:lang='hi-IN'>सेंकना</lang>. <break time='300ms'/>. Say sikhna to flip!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "parosna",
+      "is_review": false,
+      "prompt_ssml": "Yummy dishes line up for hungry guests! Your parrot whispers: To serve food in Hindi is <lang xml:lang='hi-IN'>परोसना</lang>. <break time='300ms'/>. Say parosna to plate!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "sametna",
+      "is_review": false,
+      "prompt_ssml": "Scattered blocks need boxing before dark! Your parrot whispers: To tidy up in Hindi is <lang xml:lang='hi-IN'>समेटना</lang>. <break time='300ms'/>. Say sametna to pack them!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "chipkaana",
+      "is_review": false,
+      "prompt_ssml": "A shiny star sticker waits for the poster! Your parrot whispers: To paste in Hindi is <lang xml:lang='hi-IN'>चिपकाना</lang>. <break time='300ms'/>. Say chipkaana to stick it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "baandhna",
+      "is_review": false,
+      "prompt_ssml": "Floppy shoelaces need a neat bunny bow! Your parrot whispers: To tie in Hindi is <lang xml:lang='hi-IN'>बाँधना</lang>. <break time='300ms'/>. Say baandhna to knot them!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "silna",
+      "is_review": false,
+      "prompt_ssml": "A loose cape button needs thread! Your parrot whispers: To sew in Hindi is <lang xml:lang='hi-IN'>सिलना</lang>. <break time='300ms'/>. Say silna to stitch it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "bunna",
+      "is_review": false,
+      "prompt_ssml": "Cozy wool loops into a striped scarf! Your parrot whispers: To knit in Hindi is <lang xml:lang='hi-IN'>बुनना</lang>. <break time='300ms'/>. Say bunna to weave!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "taangna",
+      "is_review": false,
+      "prompt_ssml": "A wet raincoat waits on the wall hook! Your parrot whispers: To hang in Hindi is <lang xml:lang='hi-IN'>टाँगना</lang>. <break time='300ms'/>. Say taangna to lift it up!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "bichaana",
+      "is_review": false,
+      "prompt_ssml": "A clean blue mat unrolls for a picnic! Your parrot whispers: To spread in Hindi is <lang xml:lang='hi-IN'>बिछाना</lang>. <break time='300ms'/>. Say bichaana to smooth it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "bujhana",
+      "is_review": false,
+      "prompt_ssml": "The lantern flame blinks ready for sleep! Your parrot whispers: To turn off in Hindi is <lang xml:lang='hi-IN'>बुझाना</lang>. <break time='300ms'/>. Say bujhana to blow it out!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "parosna",
+      "prompt_ssml": "Recall Lock 1! Plate the yummy dishes for guests—what is to serve in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with pa...",
+      "choice_hint_ssml": "Try saying parosna!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>परोसना</lang>, parosna! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "chipkaana",
+      "prompt_ssml": "Recall Lock 2! Stick the gold star on the poster—say to paste in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ch...",
+      "choice_hint_ssml": "Try saying chipkaana!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>चिपकाना</lang>, chipkaana! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "baandhna",
+      "prompt_ssml": "Recall Lock 3! Knot your loose shoelaces—what is to tie in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ba...",
+      "choice_hint_ssml": "Try saying baandhna!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>बाँधना</lang>, baandhna! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "bujhana",
+      "prompt_ssml": "Recall Lock 4! Switch off the glowing lantern—say to turn off in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with bu...",
+      "choice_hint_ssml": "Try saying bujhana!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>बुझाना</lang>, bujhana! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

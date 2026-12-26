@@ -1,0 +1,126 @@
+{
+  "short_id": "l10_s03",
+  "mode": "magic_doors",
+  "level": 10,
+  "title": "The Grand Capital Tour",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "desh",
+      "is_review": false,
+      "prompt_ssml": "A giant painted globe zooms into your homeland! Your parrot whispers: Country in Hindi is <lang xml:lang='hi-IN'>देश</lang>. <break time='300ms'/>. Say desh to plant the flag!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "raajya",
+      "is_review": false,
+      "prompt_ssml": "Colorful puzzle pieces snap across the map! Your parrot whispers: State in Hindi is <lang xml:lang='hi-IN'>राज्य</lang>. <break time='300ms'/>. Say raajya to light one up!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "raajdhani",
+      "is_review": false,
+      "prompt_ssml": "A gleaming domed hall sits at the center star! Your parrot whispers: Capital in Hindi is <lang xml:lang='hi-IN'>राजधानी</lang>. <break time='300ms'/>. Say raajdhani to visit!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "sarkaar",
+      "is_review": false,
+      "prompt_ssml": "A council hall builds parks, roads, and schools! Your parrot whispers: Government in Hindi is <lang xml:lang='hi-IN'>सरकार</lang>. <break time='300ms'/>. Say sarkaar to ring the bell!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "naagrik",
+      "is_review": false,
+      "prompt_ssml": "Every smiling person helps the city shine! Your parrot whispers: Citizen in Hindi is <lang xml:lang='hi-IN'>नागरिक</lang>. <break time='300ms'/>. Say naagrik to wave!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "kanoon",
+      "is_review": false,
+      "prompt_ssml": "A crisp rulebook keeps every crossing safe! Your parrot whispers: Law in Hindi is <lang xml:lang='hi-IN'>क़ानून</lang>. <break time='300ms'/>. Say kanoon to salute!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "chunaav",
+      "is_review": false,
+      "prompt_ssml": "A colorful ballot box waits for every vote! Your parrot whispers: Election in Hindi is <lang xml:lang='hi-IN'>चुनाव</lang>. <break time='300ms'/>. Say chunaav to drop a token!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "neta",
+      "is_review": false,
+      "prompt_ssml": "A helpful captain guides the neighborhood crew! Your parrot whispers: Leader in Hindi is <lang xml:lang='hi-IN'>नेता</lang>. <break time='300ms'/>. Say neta to cheer!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "samaaj",
+      "is_review": false,
+      "prompt_ssml": "Neighbors, shops, and parks connect together! Your parrot whispers: Society in Hindi is <lang xml:lang='hi-IN'>समाज</lang>. <break time='300ms'/>. Say samaaj to join in!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "sanskriti",
+      "is_review": false,
+      "prompt_ssml": "Dances, songs, and stories light up the plaza! Your parrot whispers: Culture in Hindi is <lang xml:lang='hi-IN'>संस्कृति</lang>. <break time='300ms'/>. Say sanskriti to celebrate!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "desh",
+      "prompt_ssml": "Recall Lock 1! Plant the flag on your homeland—what is country in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with de...",
+      "choice_hint_ssml": "Try saying desh!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>देश</lang>, desh! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "raajdhani",
+      "prompt_ssml": "Recall Lock 2! Visit the gleaming city at the map star—say capital in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ra...",
+      "choice_hint_ssml": "Try saying raajdhani!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>राजधानी</lang>, raajdhani! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "kanoon",
+      "prompt_ssml": "Recall Lock 3! Keep every crossing safe with this book—what is law in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ka...",
+      "choice_hint_ssml": "Try saying kanoon!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>क़ानून</lang>, kanoon! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "sanskriti",
+      "prompt_ssml": "Recall Lock 4! Celebrate dances, songs, and stories—say culture in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with sa...",
+      "choice_hint_ssml": "Try saying sanskriti!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>संस्कृति</lang>, sanskriti! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

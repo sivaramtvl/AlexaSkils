@@ -1,0 +1,126 @@
+{
+  "short_id": "l10_s11",
+  "mode": "magic_doors",
+  "level": 10,
+  "title": "The Everyday Chat Café",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "suniye",
+      "is_review": false,
+      "prompt_ssml": "Politely tap the shopkeeper's attention! Your parrot whispers: Excuse me in Hindi is <lang xml:lang='hi-IN'>सुनिए</lang>. <break time='300ms'/>. Say suniye to ask!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "dekhiye",
+      "is_review": false,
+      "prompt_ssml": "Point kindly at the bright kite display! Your parrot whispers: Look / see here in Hindi is <lang xml:lang='hi-IN'>देखिए</lang>. <break time='300ms'/>. Say dekhiye to show!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "samjhe",
+      "is_review": false,
+      "prompt_ssml": "Check if your buddy followed the trick! Your parrot whispers: Got it? in Hindi is <lang xml:lang='hi-IN'>समझे</lang>. <break time='300ms'/>. Say samjhe with a grin!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "sach_mein",
+      "is_review": false,
+      "prompt_ssml": "Your jaw drops at a magic coin vanish! Your parrot whispers: Really? in Hindi is <lang xml:lang='hi-IN'>सच में</lang>. <break time='300ms'/>. Say sach mein to gasp!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "sahi_baat_hai",
+      "is_review": false,
+      "prompt_ssml": "Nod happily when your friend nails the riddle! Your parrot whispers: That's true in Hindi is <lang xml:lang='hi-IN'>सही बात है</lang>. <break time='300ms'/>. Say sahi baat hai to cheer!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "kya_hua",
+      "is_review": false,
+      "prompt_ssml": "A tiny kitten meows up in a bush! Your parrot whispers: What happened? in Hindi is <lang xml:lang='hi-IN'>क्या हुआ</lang>. <break time='300ms'/>. Say kya hua to check!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "chalta_hai",
+      "is_review": false,
+      "prompt_ssml": "A slightly wobbly paper boat still floats! Your parrot whispers: It works / that's okay in Hindi is <lang xml:lang='hi-IN'>चलता है</lang>. <break time='300ms'/>. Say chalta hai to launch!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "rehne_do",
+      "is_review": false,
+      "prompt_ssml": "Wave off a tiny harmless bug flying by! Your parrot whispers: Never mind in Hindi is <lang xml:lang='hi-IN'>रहने दो</lang>. <break time='300ms'/>. Say rehne do to laugh!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "chinta_mat_karo",
+      "is_review": false,
+      "prompt_ssml": "Pat your puppy gently during thunder! Your parrot whispers: Don't worry in Hindi is <lang xml:lang='hi-IN'>चिंता मत करो</lang>. <break time='300ms'/>. Say chinta mat karo to hug!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "koi_shak_nahi",
+      "is_review": false,
+      "prompt_ssml": "Your team definitely earned this golden star! Your parrot whispers: No doubt in Hindi is <lang xml:lang='hi-IN'>कोई शक नहीं</lang>. <break time='300ms'/>. Say koi shak nahi to cheer!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "suniye",
+      "prompt_ssml": "Recall Lock 1! Get a shopkeeper's attention politely—what is excuse me in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with su...",
+      "choice_hint_ssml": "Try saying suniye!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>सुनिए</lang>, suniye! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "kya_hua",
+      "prompt_ssml": "Recall Lock 2! Check gently when someone looks puzzled—say what happened? in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ky...",
+      "choice_hint_ssml": "Try saying kya hua!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>क्या हुआ</lang>, kya hua! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "chinta_mat_karo",
+      "prompt_ssml": "Recall Lock 3! Comfort your puppy during thunder—what is don't worry in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ch...",
+      "choice_hint_ssml": "Try saying chinta mat karo!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>चिंता मत करो</lang>, chinta mat karo! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "sach_mein",
+      "prompt_ssml": "Recall Lock 4! Gasp at an awesome magic trick—say really? in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with sa...",
+      "choice_hint_ssml": "Try saying sach mein!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>सच में</lang>, sach mein! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

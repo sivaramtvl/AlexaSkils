@@ -1,0 +1,92 @@
+{
+  "episode_id": "magic_doors_ep01",
+  "title": "The Whispering Cave",
+  "teach_scenes": [
+    {
+      "word_id": "patthar",
+      "intro": "A giant rock blocks the cave! Your parrot whispers: rock in Hindi is",
+      "prompt": "Say patthar to shrink it!",
+      "success": "Whoosh! The rock shrank away!"
+    },
+    {
+      "word_id": "nadi",
+      "intro": "Next, a rushing river blocks the path! Your parrot whispers: river in Hindi is",
+      "prompt": "Say nadi to calm the water!",
+      "success": "Splash! The river is calm!"
+    },
+    {
+      "word_id": "koodo",
+      "intro": "There's a wide puddle ahead! Your parrot whispers: jump in Hindi is",
+      "prompt": "Say koodo to leap across!",
+      "success": "Boing! Great jump!"
+    },
+    {
+      "word_id": "darwaza",
+      "intro": "You reach a tall wooden door! Your parrot whispers: door in Hindi is",
+      "prompt": "Say darwaza to open it!",
+      "success": "Creak! The door swings open!"
+    },
+    {
+      "word_id": "roshni",
+      "intro": "It's super dark inside! Your parrot whispers: light in Hindi is",
+      "prompt": "Say roshni to glow!",
+      "success": "Sparkle! The cave lights up!"
+    },
+    {
+      "word_id": "pul",
+      "intro": "A deep canyon appears! Your parrot whispers: bridge in Hindi is",
+      "prompt": "Say pul to build a bridge!",
+      "success": "Clack! A magic bridge appears!"
+    },
+    {
+      "word_id": "ped",
+      "intro": "A sleepy giant tree blocks the trail! Your parrot whispers: tree in Hindi is",
+      "prompt": "Say ped to wake it up!",
+      "success": "Rustle! The tree steps aside!"
+    },
+    {
+      "word_id": "ruko",
+      "intro": "A cheeky monkey is running off with your map! Your parrot whispers: stop in Hindi is",
+      "prompt": "Say ruko to freeze him!",
+      "success": "Freeze! The monkey drops the map!"
+    },
+    {
+      "word_id": "chaabi",
+      "intro": "You see a locked golden chest! Your parrot whispers: key in Hindi is",
+      "prompt": "Say chaabi to unlock it!",
+      "success": "Click! The chest pops open!"
+    },
+    {
+      "word_id": "khazana",
+      "intro": "Inside is sparkling treasure! Your parrot whispers: treasure in Hindi is",
+      "prompt": "Say khazana to claim it!",
+      "success": "Hooray! You found the treasure!"
+    }
+  ],
+  "recall_scenes": [
+    {
+      "word_id": "patthar",
+      "intro": "Recall Lock 1! A rock blocks the exit!",
+      "prompt": "What is rock in Hindi?",
+      "success": "Spot on! Patthar!"
+    },
+    {
+      "word_id": "roshni",
+      "intro": "Recall Lock 2! The tunnel goes dark!",
+      "prompt": "What is light in Hindi?",
+      "success": "Brilliant! Roshni!"
+    },
+    {
+      "word_id": "ruko",
+      "intro": "Recall Lock 3! The cheeky monkey is back!",
+      "prompt": "What is stop in Hindi?",
+      "success": "Nice! Ruko!"
+    },
+    {
+      "word_id": "chaabi",
+      "intro": "Final Recall Lock! One last golden gate!",
+      "prompt": "What is key in Hindi?",
+      "success": "You got it! Chaabi!"
+    }
+  ]
+}

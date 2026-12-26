@@ -1,0 +1,126 @@
+{
+  "short_id": "l9_s13",
+  "mode": "magic_doors",
+  "level": 9,
+  "title": "The Traits & Quality Relay (Review)",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "nidar",
+      "is_review": true,
+      "prompt_ssml": "March boldly past the dragon! Your parrot whispers: Fearless in Hindi is <lang xml:lang='hi-IN'>निडर</lang>. <break time='300ms'/> . Say nidar to begin!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "samajhdaar",
+      "is_review": true,
+      "prompt_ssml": "Salute the wise owl! Your parrot whispers: Wise in Hindi is <lang xml:lang='hi-IN'>समझदार</lang>. <break time='300ms'/> . Say samajhdaar to pass!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "shaandaar",
+      "is_review": true,
+      "prompt_ssml": "Admire the glittering crystal palace! Your parrot whispers: Magnificent in Hindi is <lang xml:lang='hi-IN'>शानदार</lang>. <break time='300ms'/> . Say shaandaar to cheer!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "vafaadaar",
+      "is_review": true,
+      "prompt_ssml": "Pet the faithful dog at your heels! Your parrot whispers: Loyal in Hindi is <lang xml:lang='hi-IN'>वफ़ादार</lang>. <break time='300ms'/> . Say vafaadaar to smile!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "keemti",
+      "is_review": true,
+      "prompt_ssml": "Guard the sparkling diamond crown! Your parrot whispers: Valuable in Hindi is <lang xml:lang='hi-IN'>कीमती</lang>. <break time='300ms'/> . Say keemti to lock!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "surakshit",
+      "is_review": true,
+      "prompt_ssml": "Rest safely inside sturdy walls! Your parrot whispers: Safe in Hindi is <lang xml:lang='hi-IN'>सुरक्षित</lang>. <break time='300ms'/> . Say surakshit to pause!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "adbhut",
+      "is_review": true,
+      "prompt_ssml": "Gasp at shooting stars overhead! Your parrot whispers: Amazing in Hindi is <lang xml:lang='hi-IN'>अद्भुत</lang>. <break time='300ms'/> . Say adbhut to clap!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "majboot",
+      "is_review": true,
+      "prompt_ssml": "Test the thick sturdy iron gate! Your parrot whispers: Strong in Hindi is <lang xml:lang='hi-IN'>मज़बूत</lang>. <break time='300ms'/> . Say majboot to push!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "taaza",
+      "is_review": true,
+      "prompt_ssml": "Warm fresh bread straight from the oven! Your parrot whispers: Fresh in Hindi is <lang xml:lang='hi-IN'>ताज़ा</lang>. <break time='300ms'/> . Say taaza to sniff!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "uttejit",
+      "is_review": true,
+      "prompt_ssml": "Hop up bright and ready to play! Your parrot whispers: Excited in Hindi is <lang xml:lang='hi-IN'>उत्तेजित</lang>. <break time='300ms'/> . Say uttejit to win!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "nidar",
+      "prompt_ssml": "Recall Lock 1! Walk boldly past the dragon—what is fearless in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ni...",
+      "choice_hint_ssml": "Try saying nidar!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>निडर</lang>, nidar! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "keemti",
+      "prompt_ssml": "Recall Lock 2! Lock away the sparkling crown—say valuable in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ke...",
+      "choice_hint_ssml": "Try saying keemti!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>कीमती</lang>, keemti! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "adbhut",
+      "prompt_ssml": "Recall Lock 3! Gasp at shooting stars—what is amazing in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ad...",
+      "choice_hint_ssml": "Try saying adbhut!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>अद्भुत</lang>, adbhut! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "majboot",
+      "prompt_ssml": "Recall Lock 4! Push the sturdy iron gate—say strong in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ma...",
+      "choice_hint_ssml": "Try saying majboot!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>मज़बूत</lang>, majboot! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

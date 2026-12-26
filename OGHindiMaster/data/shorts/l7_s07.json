@@ -1,0 +1,126 @@
+{
+  "short_id": "l7_s07",
+  "mode": "magic_doors",
+  "level": 7,
+  "title": "The Swirling Weather Castle",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "mausam",
+      "is_review": false,
+      "prompt_ssml": "The sky spins from sunny to breezy! Your parrot whispers: Weather in Hindi is <lang xml:lang='hi-IN'>मौसम</lang>. <break time='300ms'/>. Say mausam to check the dial!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "ritu",
+      "is_review": false,
+      "prompt_ssml": "Four colorful doors mark parts of the year! Your parrot whispers: Season in Hindi is <lang xml:lang='hi-IN'>ऋतु</lang>. <break time='300ms'/>. Say ritu to open one!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "vasant",
+      "is_review": false,
+      "prompt_ssml": "Fresh pink blossoms pop across every branch! Your parrot whispers: Spring in Hindi is <lang xml:lang='hi-IN'>वसंत</lang>. <break time='300ms'/>. Say vasant to dance!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "varsha",
+      "is_review": false,
+      "prompt_ssml": "Big silver clouds drum down a steady shower! Your parrot whispers: Monsoon in Hindi is <lang xml:lang='hi-IN'>वर्षा</lang>. <break time='300ms'/>. Say varsha to grab boots!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "sharad",
+      "is_review": false,
+      "prompt_ssml": "Crisp golden leaves swirl across the courtyard! Your parrot whispers: Autumn in Hindi is <lang xml:lang='hi-IN'>शरद</lang>. <break time='300ms'/>. Say sharad to scoop them!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "kohra",
+      "is_review": false,
+      "prompt_ssml": "Thick white mist hides the road ahead! Your parrot whispers: Fog in Hindi is <lang xml:lang='hi-IN'>कोहरा</lang>. <break time='300ms'/>. Say kohra to flip on bright lights!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "oola",
+      "is_review": false,
+      "prompt_ssml": "Plink-plonk! Tiny ice balls bounce off the roof! Your parrot whispers: Hailstone in Hindi is <lang xml:lang='hi-IN'>ओला</lang>. <break time='300ms'/>. Say oola to duck inside!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "toofaan",
+      "is_review": false,
+      "prompt_ssml": "Wild swirling gusts rattle the shutters! Your parrot whispers: Storm in Hindi is <lang xml:lang='hi-IN'>तूफ़ान</lang>. <break time='300ms'/>. Say toofaan to latch the window!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "aandhi",
+      "is_review": false,
+      "prompt_ssml": "Golden clouds of dust sweep across the plains! Your parrot whispers: Dust storm in Hindi is <lang xml:lang='hi-IN'>आँधी</lang>. <break time='300ms'/>. Say aandhi to cover your eyes!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "bhookamp",
+      "is_review": false,
+      "prompt_ssml": "Whoa! The floor shakes gently under your boots! Your parrot whispers: Earthquake in Hindi is <lang xml:lang='hi-IN'>भूकंप</lang>. <break time='300ms'/>. Say bhookamp to step safe!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "mausam",
+      "prompt_ssml": "Recall Lock 1! Check whether it is sunny or breezy—what is weather in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ma...",
+      "choice_hint_ssml": "Try saying mausam!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>मौसम</lang>, mausam! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "vasant",
+      "prompt_ssml": "Recall Lock 2! Welcome pink blossoms across every branch—say spring in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with va...",
+      "choice_hint_ssml": "Try saying vasant!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>वसंत</lang>, vasant! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "toofaan",
+      "prompt_ssml": "Recall Lock 3! Latch the shutters against wild gusts—what is storm in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with to...",
+      "choice_hint_ssml": "Try saying toofaan!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>तूफ़ान</lang>, toofaan! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "kohra",
+      "prompt_ssml": "Recall Lock 4! Turn on bright lights in the thick white mist—say fog in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ko...",
+      "choice_hint_ssml": "Try saying kohra!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>कोहरा</lang>, kohra! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "short_id": "l6_s08",
+  "mode": "magic_doors",
+  "level": 6,
+  "title": "The Sparkling Vanity & Kitchen Shelf",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "haar",
+      "is_review": false,
+      "prompt_ssml": "Golden beads twinkle across a velvet stand! Your parrot whispers: Necklace in Hindi is <lang xml:lang='hi-IN'>हार</lang>. <break time='300ms'/>. Say haar to lift it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "choodi",
+      "is_review": false,
+      "prompt_ssml": "Glass circles jingle softly on the wrist! Your parrot whispers: Bangle in Hindi is <lang xml:lang='hi-IN'>चूड़ी</lang>. <break time='300ms'/>. Say choodi to chime them!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "jhumka",
+      "is_review": false,
+      "prompt_ssml": "Tiny dangling bells swing near the ears! Your parrot whispers: Earring in Hindi is <lang xml:lang='hi-IN'>झुमका</lang>. <break time='300ms'/>. Say jhumka to sparkle!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "kangha",
+      "is_review": false,
+      "prompt_ssml": "Neat teeth untangle messy morning locks! Your parrot whispers: Comb in Hindi is <lang xml:lang='hi-IN'>कंघा</lang>. <break time='300ms'/>. Say kangha to brush smooth!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "kaajal",
+      "is_review": false,
+      "prompt_ssml": "A tiny dark pencil lines the festive eyes! Your parrot whispers: Kohl in Hindi is <lang xml:lang='hi-IN'>काजल</lang>. <break time='300ms'/>. Say kaajal to spot it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "bindi",
+      "is_review": false,
+      "prompt_ssml": "A tiny red dot glows on the forehead! Your parrot whispers: Forehead dot in Hindi is <lang xml:lang='hi-IN'>बिंदी</lang>. <break time='300ms'/>. Say bindi to place it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "katora",
+      "is_review": false,
+      "prompt_ssml": "A round steel dish holds warm creamy soup! Your parrot whispers: Bowl in Hindi is <lang xml:lang='hi-IN'>कटोरा</lang>. <break time='300ms'/>. Say katora to fill it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "gilaas",
+      "is_review": false,
+      "prompt_ssml": "A tall shiny cup holds chilled mango shake! Your parrot whispers: Drinking glass in Hindi is <lang xml:lang='hi-IN'>गिलास</lang>. <break time='300ms'/>. Say gilaas to sip!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "tawa",
+      "is_review": false,
+      "prompt_ssml": "A flat iron disc puffs up crispy rotis! Your parrot whispers: Griddle in Hindi is <lang xml:lang='hi-IN'>तवा</lang>. <break time='300ms'/>. Say tawa to heat it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "kadhai",
+      "is_review": false,
+      "prompt_ssml": "A deep round pan fries crunchy snacks fast! Your parrot whispers: Wok in Hindi is <lang xml:lang='hi-IN'>कड़ाही</lang>. <break time='300ms'/>. Say kadhai to finish the shelf!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "kangha",
+      "prompt_ssml": "Recall Lock 1! Untangle messy morning hair—what is comb in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ka...",
+      "choice_hint_ssml": "Try saying kangha!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>कंघा</lang>, kangha! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "katora",
+      "prompt_ssml": "Recall Lock 2! Pour warm soup in this round dish—say bowl in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ka...",
+      "choice_hint_ssml": "Try saying katora!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>कटोरा</lang>, katora! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "gilaas",
+      "prompt_ssml": "Recall Lock 3! Grab a tall cup for mango shake—what is drinking glass in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with gi...",
+      "choice_hint_ssml": "Try saying gilaas!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>गिलास</lang>, gilaas! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "tawa",
+      "prompt_ssml": "Recall Lock 4! Puff up rotis on the flat iron disc—say griddle in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ta...",
+      "choice_hint_ssml": "Try saying tawa!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>तवा</lang>, tawa! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

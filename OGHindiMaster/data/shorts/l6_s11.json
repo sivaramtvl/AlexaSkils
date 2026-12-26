@@ -1,0 +1,126 @@
+{
+  "short_id": "l6_s11",
+  "mode": "magic_doors",
+  "level": 6,
+  "title": "The Master Chef's Action Race",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "jhaadu_lagana",
+      "is_review": false,
+      "prompt_ssml": "Dry leaves gather near the doorway! Your parrot whispers: To sweep in Hindi is <lang xml:lang='hi-IN'>झाड़ू लगाना</lang>. <break time='300ms'/>. Say jhaadu lagana to clear them!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "pocha_lagana",
+      "is_review": false,
+      "prompt_ssml": "Sparkling tiles need a quick shine! Your parrot whispers: To mop in Hindi is <lang xml:lang='hi-IN'>पोछा लगाना</lang>. <break time='300ms'/>. Say pocha lagana to glide!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "sukhaana",
+      "is_review": false,
+      "prompt_ssml": "Wet laundry swings gently in the sun! Your parrot whispers: To dry in Hindi is <lang xml:lang='hi-IN'>सुखाना</lang>. <break time='300ms'/>. Say sukhaana to wave the breeze!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "bhigona",
+      "is_review": false,
+      "prompt_ssml": "Dry lentils rest in a cool water bowl! Your parrot whispers: To soak in Hindi is <lang xml:lang='hi-IN'>भिगोना</lang>. <break time='300ms'/>. Say bhigona to soften them!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "ubaalna",
+      "is_review": false,
+      "prompt_ssml": "Bubbles rise inside the tall steel pot! Your parrot whispers: To boil in Hindi is <lang xml:lang='hi-IN'>उबालना</lang>. <break time='300ms'/>. Say ubaalna to simmer!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "talna",
+      "is_review": false,
+      "prompt_ssml": "Crispy snacks sizzle golden brown! Your parrot whispers: To fry in Hindi is <lang xml:lang='hi-IN'>तलना</lang>. <break time='300ms'/>. Say talna to lift them out!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "bhunna",
+      "is_review": false,
+      "prompt_ssml": "Peanuts pop warmly in a dry skillet! Your parrot whispers: To roast in Hindi is <lang xml:lang='hi-IN'>भूनना</lang>. <break time='300ms'/>. Say bhunna to toss!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "peesna",
+      "is_review": false,
+      "prompt_ssml": "Spices swirl smoothly into a fragrant paste! Your parrot whispers: To grind in Hindi is <lang xml:lang='hi-IN'>पीसना</lang>. <break time='300ms'/>. Say peesna to blend!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "chheelna",
+      "is_review": false,
+      "prompt_ssml": "Orange skin slips neatly off the fruit! Your parrot whispers: To peel in Hindi is <lang xml:lang='hi-IN'>छीलना</lang>. <break time='300ms'/>. Say chheelna to reveal it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "belna",
+      "is_review": false,
+      "prompt_ssml": "Soft dough flattens into a round circle! Your parrot whispers: To roll dough in Hindi is <lang xml:lang='hi-IN'>बेलना</lang>. <break time='300ms'/>. Say belna to puff the roti!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "ubaalna",
+      "prompt_ssml": "Recall Lock 1! Watch water bubble in the pot—what is to boil in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ub...",
+      "choice_hint_ssml": "Try saying ubaalna!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>उबालना</lang>, ubaalna! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "talna",
+      "prompt_ssml": "Recall Lock 2! Sizzle crispy snacks golden brown—say to fry in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ta...",
+      "choice_hint_ssml": "Try saying talna!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>तलना</lang>, talna! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "chheelna",
+      "prompt_ssml": "Recall Lock 3! Slip the skin neatly off fruit—what is to peel in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ch...",
+      "choice_hint_ssml": "Try saying chheelna!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>छीलना</lang>, chheelna! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "belna",
+      "prompt_ssml": "Recall Lock 4! Flatten soft dough into a circle—say to roll dough in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with be...",
+      "choice_hint_ssml": "Try saying belna!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>बेलना</lang>, belna! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

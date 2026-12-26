@@ -1,0 +1,126 @@
+{
+  "short_id": "l10_s12",
+  "mode": "magic_doors",
+  "level": 10,
+  "title": "The Fluency Farewell Party",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "kaash",
+      "is_review": false,
+      "prompt_ssml": "Gaze at a shooting star above the terrace! Your parrot whispers: I wish in Hindi is <lang xml:lang='hi-IN'>काश</lang>. <break time='300ms'/>. Say kaash to dream!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "aakhirkaar",
+      "is_review": false,
+      "prompt_ssml": "You solved all 1,200 words at last! Your parrot whispers: Eventually / after all in Hindi is <lang xml:lang='hi-IN'>आख़िरकार</lang>. <break time='300ms'/>. Say aakhirkaar to celebrate!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "maano",
+      "is_review": false,
+      "prompt_ssml": "Play pretend that your couch is a spaceship! Your parrot whispers: Suppose in Hindi is <lang xml:lang='hi-IN'>मानो</lang>. <break time='300ms'/>. Say maano to blast off!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "filhaal",
+      "is_review": false,
+      "prompt_ssml": "Pause the side quest until after dinner! Your parrot whispers: For now in Hindi is <lang xml:lang='hi-IN'>फ़िलहाल</lang>. <break time='300ms'/>. Say filhaal to bookmark!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "khaaskar_ke",
+      "is_review": false,
+      "prompt_ssml": "Save the biggest mango slice especially for Dad! Your parrot whispers: Particularly in Hindi is <lang xml:lang='hi-IN'>ख़ास तौर पर</lang>. <break time='300ms'/>. Say khaaskar ke to share!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "seedhe_seedhe",
+      "is_review": false,
+      "prompt_ssml": "Give clear instructions with zero twists! Your parrot whispers: Directly in Hindi is <lang xml:lang='hi-IN'>सीधे-सीधे</lang>. <break time='300ms'/>. Say seedhe-seedhe to point!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "haal_chaal",
+      "is_review": false,
+      "prompt_ssml": "Smile and ask how your cousin is doing! Your parrot whispers: How things are in Hindi is <lang xml:lang='hi-IN'>हाल-चाल</lang>. <break time='300ms'/>. Say haal-chaal to chat!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "phir_milenge",
+      "is_review": false,
+      "prompt_ssml": "High-five your parrot before the next quest! Your parrot whispers: See you again in Hindi is <lang xml:lang='hi-IN'>फिर मिलेंगे</lang>. <break time='300ms'/>. Say phir milenge to wave!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "apna_khayal_rakhna",
+      "is_review": false,
+      "prompt_ssml": "Wrap up warmly with a cozy final hug! Your parrot whispers: Take care of yourself in Hindi is <lang xml:lang='hi-IN'>अपना ख़्याल रखना</lang>. <break time='300ms'/>. Say apna khayal rakhna!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "bahut_badhiya",
+      "is_review": false,
+      "prompt_ssml": "Fireworks burst across the entire sky! Your parrot whispers: Awesome in Hindi is <lang xml:lang='hi-IN'>बहुत बढ़िया</lang>. <break time='300ms'/>. Say bahut badhiya to finish ALL 1,200 words!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "aakhirkaar",
+      "prompt_ssml": "Recall Lock 1! Celebrate finishing after a long quest—what is eventually / after all in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with aa...",
+      "choice_hint_ssml": "Try saying aakhirkaar!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>आख़िरकार</lang>, aakhirkaar! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "haal_chaal",
+      "prompt_ssml": "Recall Lock 2! Ask your cousin how everything is going—say how things are in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ha...",
+      "choice_hint_ssml": "Try saying haal-chaal!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>हाल-चाल</lang>, haal-chaal! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "phir_milenge",
+      "prompt_ssml": "Recall Lock 3! Wave cheerfully until next time—what is see you again in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ph...",
+      "choice_hint_ssml": "Try saying phir milenge!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>फिर मिलेंगे</lang>, phir milenge! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "bahut_badhiya",
+      "prompt_ssml": "Recall Lock 4! Shout out your victory cheer—say awesome in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ba...",
+      "choice_hint_ssml": "Try saying bahut badhiya!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>बहुत बढ़िया</lang>, bahut badhiya! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

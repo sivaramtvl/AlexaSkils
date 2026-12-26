@@ -1,0 +1,126 @@
+{
+  "short_id": "l9_s02",
+  "mode": "magic_doors",
+  "level": 9,
+  "title": "The Mood Mirror Gallery",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "chintit",
+      "is_review": false,
+      "prompt_ssml": "A squirrel paces back and forth over lost acorns! Your parrot whispers: Worried in Hindi is <lang xml:lang='hi-IN'>चिंतित</lang>. <break time='300ms'/>. Say chintit to help search!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "santusht",
+      "is_review": false,
+      "prompt_ssml": "A bear pats his full tummy with a big smile! Your parrot whispers: Satisfied in Hindi is <lang xml:lang='hi-IN'>संतुष्ट</lang>. <break time='300ms'/>. Say santusht to high-five!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "niraash",
+      "is_review": false,
+      "prompt_ssml": "A frog sighs because the rain stopped early! Your parrot whispers: Disappointed in Hindi is <lang xml:lang='hi-IN'>निराश</lang>. <break time='300ms'/>. Say niraash to cheer him!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "ghabraaya",
+      "is_review": false,
+      "prompt_ssml": "A kitten jumps when a balloon pops loudly! Your parrot whispers: Nervous in Hindi is <lang xml:lang='hi-IN'>घबराया</lang>. <break time='300ms'/>. Say ghabraaya to calm her!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "uttejit",
+      "is_review": false,
+      "prompt_ssml": "Kids hop up and down before the magic show! Your parrot whispers: Excited in Hindi is <lang xml:lang='hi-IN'>उत्तेजित</lang>. <break time='300ms'/>. Say uttejit to clap!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "prabhavit",
+      "is_review": false,
+      "prompt_ssml": "The judges stare wide-eyed at your robot! Your parrot whispers: Impressed in Hindi is <lang xml:lang='hi-IN'>प्रभावित</lang>. <break time='300ms'/>. Say prabhavit to bow!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "kripalu",
+      "is_review": false,
+      "prompt_ssml": "A gentle queen forgives a tiny mistake! Your parrot whispers: Gracious in Hindi is <lang xml:lang='hi-IN'>कृपालु</lang>. <break time='300ms'/>. Say kripalu to smile!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "vafaadaar",
+      "is_review": false,
+      "prompt_ssml": "A faithful dog waits right beside your boots! Your parrot whispers: Loyal in Hindi is <lang xml:lang='hi-IN'>वफ़ादार</lang>. <break time='300ms'/>. Say vafaadaar to pet him!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "matlabi",
+      "is_review": false,
+      "prompt_ssml": "A greedy crow keeps every shiny marble! Your parrot whispers: Selfish in Hindi is <lang xml:lang='hi-IN'>मतलबी</lang>. <break time='300ms'/>. Say matlabi to teach him sharing!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "paropkari",
+      "is_review": false,
+      "prompt_ssml": "A kind fox gives away her warm scarf! Your parrot whispers: Generous in Hindi is <lang xml:lang='hi-IN'>परोपकारी</lang>. <break time='300ms'/>. Say paropkari to applaud!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "chintit",
+      "prompt_ssml": "Recall Lock 1! Calm the pacing squirrel—what is worried in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ch...",
+      "choice_hint_ssml": "Try saying chintit!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>चिंतित</lang>, chintit! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "uttejit",
+      "prompt_ssml": "Recall Lock 2! Hop up and down before the magic show—say excited in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ut...",
+      "choice_hint_ssml": "Try saying uttejit!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>उत्तेजित</lang>, uttejit! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "vafaadaar",
+      "prompt_ssml": "Recall Lock 3! Pet the faithful dog beside your boots—what is loyal in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with va...",
+      "choice_hint_ssml": "Try saying vafaadaar!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>वफ़ादार</lang>, vafaadaar! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "paropkari",
+      "prompt_ssml": "Recall Lock 4! Applaud the kind fox sharing her scarf—say generous in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with pa...",
+      "choice_hint_ssml": "Try saying paropkari!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>परोपकारी</lang>, paropkari! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "short_id": "l10_s07",
+  "mode": "magic_doors",
+  "level": 10,
+  "title": "The Midnight Express Terminal",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "bhaada",
+      "is_review": false,
+      "prompt_ssml": "Count out coins for the train ride! Your parrot whispers: Fare in Hindi is <lang xml:lang='hi-IN'>भाड़ा</lang>. <break time='300ms'/>. Say bhaada to pay!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "ticket",
+      "is_review": false,
+      "prompt_ssml": "A punched paper slip opens the platform gate! Your parrot whispers: Ticket in Hindi is <lang xml:lang='hi-IN'>टिकट</lang>. <break time='300ms'/>. Say ticket to scan!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "saamaan",
+      "is_review": false,
+      "prompt_ssml": "Bags and packs roll smoothly on a trolley! Your parrot whispers: Luggage in Hindi is <lang xml:lang='hi-IN'>सामान</lang>. <break time='300ms'/>. Say saamaan to load!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "baksa",
+      "is_review": false,
+      "prompt_ssml": "A sturdy blue suitcase snaps shut! Your parrot whispers: Box or suitcase in Hindi is <lang xml:lang='hi-IN'>बक्सा</lang>. <break time='300ms'/>. Say baksa to lift!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "praveesh",
+      "is_review": false,
+      "prompt_ssml": "A green arrow glows above the archway! Your parrot whispers: Entrance in Hindi is <lang xml:lang='hi-IN'>प्रवेश</lang>. <break time='300ms'/>. Say praveesh to step in!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "nikaas",
+      "is_review": false,
+      "prompt_ssml": "A red arrow points out to the sunny plaza! Your parrot whispers: Exit in Hindi is <lang xml:lang='hi-IN'>निकास</lang>. <break time='300ms'/>. Say nikaas to head out!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "mod",
+      "is_review": false,
+      "prompt_ssml": "The road curves sharply past tall pines! Your parrot whispers: Turn or bend in Hindi is <lang xml:lang='hi-IN'>मोड़</lang>. <break time='300ms'/>. Say mod to steer!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "chadhaai",
+      "is_review": false,
+      "prompt_ssml": "Steep stone steps climb toward the summit! Your parrot whispers: Uphill climb in Hindi is <lang xml:lang='hi-IN'>चढ़ाई</lang>. <break time='300ms'/>. Say chadhaai to hike!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "dhalan",
+      "is_review": false,
+      "prompt_ssml": "A smooth grassy hill lets your scooter coast! Your parrot whispers: Slope in Hindi is <lang xml:lang='hi-IN'>ढलान</lang>. <break time='300ms'/>. Say dhalan to glide!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "surang",
+      "is_review": false,
+      "prompt_ssml": "Your train whistles through a mountain arch! Your parrot whispers: Tunnel in Hindi is <lang xml:lang='hi-IN'>सुरंग</lang>. <break time='300ms'/>. Say surang to zoom out!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "ticket",
+      "prompt_ssml": "Recall Lock 1! Scan your punched paper slip—what is ticket in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ti...",
+      "choice_hint_ssml": "Try saying ticket!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>टिकट</lang>, ticket! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "saamaan",
+      "prompt_ssml": "Recall Lock 2! Load bags and packs onto the trolley—say luggage in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with sa...",
+      "choice_hint_ssml": "Try saying saamaan!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>सामान</lang>, saamaan! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "praveesh",
+      "prompt_ssml": "Recall Lock 3! Spot the green archway arrow—what is entrance in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with pr...",
+      "choice_hint_ssml": "Try saying praveesh!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>प्रवेश</lang>, praveesh! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "surang",
+      "prompt_ssml": "Recall Lock 4! Whistle through the dark mountain arch—say tunnel in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with su...",
+      "choice_hint_ssml": "Try saying surang!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>सुरंग</lang>, surang! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

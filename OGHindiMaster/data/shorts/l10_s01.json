@@ -1,0 +1,126 @@
+{
+  "short_id": "l10_s01",
+  "mode": "magic_doors",
+  "level": 10,
+  "title": "The Hall of Core Values",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "azaadi",
+      "is_review": false,
+      "prompt_ssml": "A glowing bird flies free out of a golden cage! Your parrot whispers: Freedom in Hindi is <lang xml:lang='hi-IN'>आज़ादी</lang>. <break time='300ms'/>. Say azaadi to open the sky gate!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "shaanti",
+      "is_review": false,
+      "prompt_ssml": "A quiet dove lands softly on an olive branch! Your parrot whispers: Peace in Hindi is <lang xml:lang='hi-IN'>शांति</lang>. <break time='300ms'/>. Say shaanti to calm the courtyard!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "ekta",
+      "is_review": false,
+      "prompt_ssml": "Ten colorful ribbons braid into one strong rope! Your parrot whispers: Unity in Hindi is <lang xml:lang='hi-IN'>एकता</lang>. <break time='300ms'/>. Say ekta to pull the lever!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "sammaan",
+      "is_review": false,
+      "prompt_ssml": "Two knights bow politely to each other! Your parrot whispers: Respect in Hindi is <lang xml:lang='hi-IN'>सम्मान</lang>. <break time='300ms'/>. Say sammaan to earn their salute!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "nyay",
+      "is_review": false,
+      "prompt_ssml": "A shiny golden scale balances both sides! Your parrot whispers: Justice in Hindi is <lang xml:lang='hi-IN'>न्याय</lang>. <break time='300ms'/>. Say nyay to unlock the court!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "kartavya",
+      "is_review": false,
+      "prompt_ssml": "A crisp badge reminds you to finish your chores! Your parrot whispers: Duty in Hindi is <lang xml:lang='hi-IN'>कर्तव्य</lang>. <break time='300ms'/>. Say kartavya to salute!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "adhikaar",
+      "is_review": false,
+      "prompt_ssml": "A glowing pass grants every kid playground time! Your parrot whispers: Right or entitlement in Hindi is <lang xml:lang='hi-IN'>अधिकार</lang>. <break time='300ms'/>. Say adhikaar to claim it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "zimmedari",
+      "is_review": false,
+      "prompt_ssml": "A captain's cap sits ready for the team leader! Your parrot whispers: Responsibility in Hindi is <lang xml:lang='hi-IN'>ज़िम्मेदारी</lang>. <break time='300ms'/>. Say zimmedari to wear it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "sanyam",
+      "is_review": false,
+      "prompt_ssml": "You wait calmly without grabbing the last cookie! Your parrot whispers: Self-control in Hindi is <lang xml:lang='hi-IN'>संयम</lang>. <break time='300ms'/>. Say sanyam to smile!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "dhairy",
+      "is_review": false,
+      "prompt_ssml": "A giant hourglass ticks slowly through the puzzle! Your parrot whispers: Patience in Hindi is <lang xml:lang='hi-IN'>धैर्य</lang>. <break time='300ms'/>. Say dhairy to win the room!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "azaadi",
+      "prompt_ssml": "Recall Lock 1! Set the glowing bird free into the sky—what is freedom in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with az...",
+      "choice_hint_ssml": "Try saying azaadi!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>आज़ादी</lang>, azaadi! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "shaanti",
+      "prompt_ssml": "Recall Lock 2! Welcome the quiet dove on the branch—say peace in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with sh...",
+      "choice_hint_ssml": "Try saying shaanti!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>शांति</lang>, shaanti! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "ekta",
+      "prompt_ssml": "Recall Lock 3! Braid ten ribbons into one strong rope—what is unity in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ek...",
+      "choice_hint_ssml": "Try saying ekta!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>एकता</lang>, ekta! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "nyay",
+      "prompt_ssml": "Recall Lock 4! Balance the shiny golden scale—say justice in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ny...",
+      "choice_hint_ssml": "Try saying nyay!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>न्याय</lang>, nyay! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

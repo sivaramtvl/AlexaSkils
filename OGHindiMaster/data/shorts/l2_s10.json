@@ -1,0 +1,126 @@
+{
+  "short_id": "l2_s10",
+  "mode": "magic_doors",
+  "level": 2,
+  "title": "The Superhero Costume Shop",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "kapda",
+      "is_review": false,
+      "prompt_ssml": "A sparkling trunk holds your hero gear! Your parrot whispers: Clothes in Hindi is <lang xml:lang='hi-IN'>कपड़ा</lang>. <break time='300ms'/>. Say kapda to open it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "kameez",
+      "is_review": false,
+      "prompt_ssml": "A cape connects to a bright blue top! Your parrot whispers: Shirt in Hindi is <lang xml:lang='hi-IN'>कमीज़</lang>. <break time='300ms'/>. Say kameez to snap it on!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "pant",
+      "is_review": false,
+      "prompt_ssml": "A stretchy belt holds your hero bottoms! Your parrot whispers: Pants in Hindi is <lang xml:lang='hi-IN'>पैंट</lang>. <break time='300ms'/>. Say pant to pull them up!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "sadi",
+      "is_review": false,
+      "prompt_ssml": "A shimmering silk banner drapes the stage! Your parrot whispers: Saree in Hindi is <lang xml:lang='hi-IN'>साड़ी</lang>. <break time='300ms'/>. Say sadi to admire the weave!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "joota",
+      "is_review": false,
+      "prompt_ssml": "Turbo boosters click under your heels! Your parrot whispers: Shoe in Hindi is <lang xml:lang='hi-IN'>जूता</lang>. <break time='300ms'/>. Say joota to lace them tight!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "moja",
+      "is_review": false,
+      "prompt_ssml": "A striped pair peeks out of the laundry basket! Your parrot whispers: Sock in Hindi is <lang xml:lang='hi-IN'>मोज़ा</lang>. <break time='300ms'/>. Say moja to match them!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "topi",
+      "is_review": false,
+      "prompt_ssml": "A flying propeller spins on your head! Your parrot whispers: Cap in Hindi is <lang xml:lang='hi-IN'>टोपी</lang>. <break time='300ms'/>. Say topi to lift off!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "jeb",
+      "is_review": false,
+      "prompt_ssml": "A secret map folds inside your jacket! Your parrot whispers: Pocket in Hindi is <lang xml:lang='hi-IN'>जेब</lang>. <break time='300ms'/>. Say jeb to tuck it safe!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "chashma",
+      "is_review": false,
+      "prompt_ssml": "X-ray lenses help you spot hidden clues! Your parrot whispers: Glasses in Hindi is <lang xml:lang='hi-IN'>चश्मा</lang>. <break time='300ms'/>. Say chashma to zoom in!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "rumaal",
+      "is_review": false,
+      "prompt_ssml": "A tiny square cloth waves like a flag! Your parrot whispers: Handkerchief in Hindi is <lang xml:lang='hi-IN'>रुमाल</lang>. <break time='300ms'/>. Say rumaal to finish the mission!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "kameez",
+      "prompt_ssml": "Recall Lock 1! Snap on your bright hero top—what is shirt in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ka...",
+      "choice_hint_ssml": "Try saying kameez!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>कमीज़</lang>, kameez! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "joota",
+      "prompt_ssml": "Recall Lock 2! Turbo-boost your heels—say shoe in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with jo...",
+      "choice_hint_ssml": "Try saying joota!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>जूता</lang>, joota! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "topi",
+      "prompt_ssml": "Recall Lock 3! Spin your propeller hat—what is cap in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with to...",
+      "choice_hint_ssml": "Try saying topi!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>टोपी</lang>, topi! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "chashma",
+      "prompt_ssml": "Recall Lock 4! Zoom in with X-ray lenses—say glasses in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ch...",
+      "choice_hint_ssml": "Try saying chashma!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>चश्मा</lang>, chashma! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

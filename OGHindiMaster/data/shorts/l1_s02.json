@@ -1,0 +1,126 @@
+{
+  "short_id": "l1_s02",
+  "mode": "magic_doors",
+  "level": 1,
+  "title": "The Forest Parade",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "chalo",
+      "is_review": false,
+      "prompt_ssml": "Your adventure boots are tied and ready! Your parrot whispers: Let's go in Hindi is <lang xml:lang='hi-IN'>चलो</lang>. <break time='300ms'/>. Say chalo to start marching!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "ruko",
+      "is_review": false,
+      "prompt_ssml": "A rolling boulder bounces onto the track! Your parrot whispers: Stop in Hindi is <lang xml:lang='hi-IN'>रुको</lang>. <break time='300ms'/>. Shout ruko to freeze it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "aao",
+      "is_review": false,
+      "prompt_ssml": "A baby deer waves from a glowing bush! Your parrot whispers: Come in Hindi is <lang xml:lang='hi-IN'>आओ</lang>. <break time='300ms'/>. Say aao to call her over!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "jaao",
+      "is_review": false,
+      "prompt_ssml": "A butterfly points down the secret tunnel! Your parrot whispers: Go in Hindi is <lang xml:lang='hi-IN'>जाओ</lang>. <break time='300ms'/>. Say jaao to send your paper plane through!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "dekho",
+      "is_review": false,
+      "prompt_ssml": "A glittering nest hides high in the branches! Your parrot whispers: Look in Hindi is <lang xml:lang='hi-IN'>देखो</lang>. <break time='300ms'/>. Say dekho to zoom in with your spyglass!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "suno",
+      "is_review": false,
+      "prompt_ssml": "Drums are beating behind the waterfall! Your parrot whispers: Listen in Hindi is <lang xml:lang='hi-IN'>सुनो</lang>. <break time='300ms'/>. Say suno to hear the secret code!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "bolo",
+      "is_review": false,
+      "prompt_ssml": "A stone lion waits for your voice! Your parrot whispers: Speak in Hindi is <lang xml:lang='hi-IN'>बोलो</lang>. <break time='300ms'/>. Say bolo to wake him up!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "baitho",
+      "is_review": false,
+      "prompt_ssml": "A magic carpet floats beside your feet! Your parrot whispers: Sit in Hindi is <lang xml:lang='hi-IN'>बैठो</lang>. <break time='300ms'/>. Say baitho to hop on board!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "utho",
+      "is_review": false,
+      "prompt_ssml": "You landed on a mossy pillow at the castle! Your parrot whispers: Get up in Hindi is <lang xml:lang='hi-IN'>उठो</lang>. <break time='300ms'/>. Say utho to open the door!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "achha",
+      "is_review": false,
+      "prompt_ssml": "A glowing star gives your quest a thumbs-up! Your parrot whispers: Good in Hindi is <lang xml:lang='hi-IN'>अच्छा</lang>. <break time='300ms'/>. Say achha to collect it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "ruko",
+      "prompt_ssml": "Recall Lock 1! A speeding cart rolls toward you—shout stop in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ru...",
+      "choice_hint_ssml": "Try saying ruko!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>रुको</lang>, ruko! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "dekho",
+      "prompt_ssml": "Recall Lock 2! A rainbow bird appears—what is the Hindi word for look?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with de...",
+      "choice_hint_ssml": "Try saying dekho!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>देखो</lang>, dekho! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "baitho",
+      "prompt_ssml": "Recall Lock 3! Your magic carpet is ready—say sit in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ba...",
+      "choice_hint_ssml": "Try saying baitho!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>बैठो</lang>, baitho! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "chalo",
+      "prompt_ssml": "Recall Lock 4! Time to start the next race—say let's go in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ch...",
+      "choice_hint_ssml": "Try saying chalo!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>चलो</lang>, chalo! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

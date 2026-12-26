@@ -1,0 +1,16 @@
+{
+  "name": "myalexa-backend",
+  "version": "1.0.0",
+  "description": "MyAlexa shared AWS Lambda backend (API Gateway HTTP API + DynamoDB).",
+  "main": "src/apiHandler.js",
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.700.0",
+    "@aws-sdk/lib-dynamodb": "^3.700.0"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

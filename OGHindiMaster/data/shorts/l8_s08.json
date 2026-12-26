@@ -1,0 +1,126 @@
+{
+  "short_id": "l8_s08",
+  "mode": "magic_doors",
+  "level": 8,
+  "title": "The Campus Trophy Quest",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "gyaan",
+      "is_review": false,
+      "prompt_ssml": "A glowing lantern lights up curious minds! Your parrot whispers: Knowledge in Hindi is <lang xml:lang='hi-IN'>ज्ञान</lang>. <break time='300ms'/>. Say gyaan to step forward!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "shiksha",
+      "is_review": false,
+      "prompt_ssml": "Bright classrooms open doors to big dreams! Your parrot whispers: Education in Hindi is <lang xml:lang='hi-IN'>शिक्षा</lang>. <break time='300ms'/>. Say shiksha to cheer!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "vidyaarthi",
+      "is_review": false,
+      "prompt_ssml": "A young learner raises a hand with a grin! Your parrot whispers: Student in Hindi is <lang xml:lang='hi-IN'>विद्यार्थी</lang>. <break time='300ms'/>. Say vidyaarthi to answer!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "pustakaalay",
+      "is_review": false,
+      "prompt_ssml": "Quiet rows of tall bookshelves stretch up! Your parrot whispers: Library in Hindi is <lang xml:lang='hi-IN'>पुस्तकालय</lang>. <break time='300ms'/>. Say pustakaalay to tiptoe in!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "prayogshaala",
+      "is_review": false,
+      "prompt_ssml": "Bubbling flasks gleam on a tiled bench! Your parrot whispers: Laboratory in Hindi is <lang xml:lang='hi-IN'>प्रयोगशाला</lang>. <break time='300ms'/>. Say prayogshaala to peek!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "grahkaarya",
+      "is_review": false,
+      "prompt_ssml": "Finish three neat puzzles before playtime! Your parrot whispers: Homework in Hindi is <lang xml:lang='hi-IN'>गृहकार्य</lang>. <break time='300ms'/>. Say grahkaarya to zip through!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "parinaam",
+      "is_review": false,
+      "prompt_ssml": "A shiny report card flashes bright gold! Your parrot whispers: Result in Hindi is <lang xml:lang='hi-IN'>परिणाम</lang>. <break time='300ms'/>. Say parinaam to celebrate!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "pramanpatra",
+      "is_review": false,
+      "prompt_ssml": "A stamped scroll proves you passed the test! Your parrot whispers: Certificate in Hindi is <lang xml:lang='hi-IN'>प्रमाणपत्र</lang>. <break time='300ms'/>. Say pramanpatra to frame it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "padak_bhashan",
+      "is_review": false,
+      "prompt_ssml": "A microphone waits on the bright podium! Your parrot whispers: Speech in Hindi is <lang xml:lang='hi-IN'>भाषण</lang>. <break time='300ms'/>. Say padak-bhashan to speak!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "charcha",
+      "is_review": false,
+      "prompt_ssml": "Friends sit in a circle trading smart ideas! Your parrot whispers: Discussion in Hindi is <lang xml:lang='hi-IN'>चर्चा</lang>. <break time='300ms'/>. Say charcha to join!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "pustakaalay",
+      "prompt_ssml": "Recall Lock 1! Tiptoe between tall quiet bookshelves—what is library in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with pu...",
+      "choice_hint_ssml": "Try saying pustakaalay!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>पुस्तकालय</lang>, pustakaalay! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "grahkaarya",
+      "prompt_ssml": "Recall Lock 2! Finish puzzles before evening play—say homework in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with gr...",
+      "choice_hint_ssml": "Try saying grahkaarya!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>गृहकार्य</lang>, grahkaarya! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "pramanpatra",
+      "prompt_ssml": "Recall Lock 3! Frame your shiny stamped scroll—what is certificate in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with pr...",
+      "choice_hint_ssml": "Try saying pramanpatra!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>प्रमाणपत्र</lang>, pramanpatra! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "charcha",
+      "prompt_ssml": "Recall Lock 4! Trade smart ideas in a circle—say discussion in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ch...",
+      "choice_hint_ssml": "Try saying charcha!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>चर्चा</lang>, charcha! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

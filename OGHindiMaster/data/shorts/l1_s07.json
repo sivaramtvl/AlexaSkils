@@ -1,0 +1,126 @@
+{
+  "short_id": "l1_s07",
+  "mode": "magic_doors",
+  "level": 1,
+  "title": "The Robot Workshop",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "khud",
+      "is_review": false,
+      "prompt_ssml": "A sleepy robot needs a button pushed! Your parrot whispers: Self / Oneself in Hindi is <lang xml:lang='hi-IN'>खुद</lang>. <break time='300ms'/>. Say khud to power it on yourself!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "karna",
+      "is_review": false,
+      "prompt_ssml": "The workshop buzzer wants action! Your parrot whispers: To do in Hindi is <lang xml:lang='hi-IN'>करना</lang>. <break time='300ms'/>. Say karna to start the gears!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "hona",
+      "is_review": false,
+      "prompt_ssml": "A glowing spark asks to turn into a star! Your parrot whispers: To be / happen in Hindi is <lang xml:lang='hi-IN'>होना</lang>. <break time='300ms'/>. Say hona to watch the magic!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "jaana",
+      "is_review": false,
+      "prompt_ssml": "A tiny train tracks toward the mountain! Your parrot whispers: To go in Hindi is <lang xml:lang='hi-IN'>जाना</lang>. <break time='300ms'/>. Say jaana to whistle it off!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "aana",
+      "is_review": false,
+      "prompt_ssml": "A flying scooter zips back to the porch! Your parrot whispers: To come in Hindi is <lang xml:lang='hi-IN'>आना</lang>. <break time='300ms'/>. Say aana to summon it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "khaana",
+      "is_review": false,
+      "prompt_ssml": "A hungry puppy peeks at a biscuit! Your parrot whispers: To eat in Hindi is <lang xml:lang='hi-IN'>खाना</lang>. <break time='300ms'/>. Say khaana to give him a crunch!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "peena",
+      "is_review": false,
+      "prompt_ssml": "A thirsty camel stands by the oasis! Your parrot whispers: To drink in Hindi is <lang xml:lang='hi-IN'>पीना</lang>. <break time='300ms'/>. Say peena to fill his cup!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "sona",
+      "is_review": false,
+      "prompt_ssml": "A yawning dragon curls up on clouds! Your parrot whispers: To sleep in Hindi is <lang xml:lang='hi-IN'>सोना</lang>. <break time='300ms'/>. Say sona to tuck him in!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "jaagna",
+      "is_review": false,
+      "prompt_ssml": "An alarm rooster crows on the roof! Your parrot whispers: To wake up in Hindi is <lang xml:lang='hi-IN'>जागना</lang>. <break time='300ms'/>. Say jaagna to rise and shine!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "dekhna",
+      "is_review": false,
+      "prompt_ssml": "A giant telescope aims at the moon! Your parrot whispers: To see in Hindi is <lang xml:lang='hi-IN'>देखना</lang>. <break time='300ms'/>. Say dekhna to spot the craters!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "khaana",
+      "prompt_ssml": "Recall Lock 1! A hungry bear spots honey—what is to eat in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with kh...",
+      "choice_hint_ssml": "Try saying khaana!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>खाना</lang>, khaana! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "peena",
+      "prompt_ssml": "Recall Lock 2! The puppy needs cool water—say to drink in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with pe...",
+      "choice_hint_ssml": "Try saying peena!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>पीना</lang>, peena! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "sona",
+      "prompt_ssml": "Recall Lock 3! The moon dragon is tired—what is to sleep in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with so...",
+      "choice_hint_ssml": "Try saying sona!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>सोना</lang>, sona! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "aana",
+      "prompt_ssml": "Recall Lock 4! Time to summon your scooter—say to come in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with aa...",
+      "choice_hint_ssml": "Try saying aana!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>आना</lang>, aana! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

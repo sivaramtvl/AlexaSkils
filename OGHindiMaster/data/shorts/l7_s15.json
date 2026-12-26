@@ -1,0 +1,126 @@
+{
+  "short_id": "l7_s15",
+  "mode": "magic_doors",
+  "level": 7,
+  "title": "The Level 7 Grand Champion Gate (Review)",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "namaste",
+      "is_review": false,
+      "prompt_ssml": "Morning rays kiss the jungle peaks! Your parrot whispers: Hello in Hindi is <lang xml:lang='hi-IN'>नमस्ते</lang>. <break time='300ms'/> (Level 1 review). Say namaste to enter!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "paani",
+      "is_review": false,
+      "prompt_ssml": "A sparkling drop of water shines bright! Your parrot whispers: Water in Hindi is <lang xml:lang='hi-IN'>पानी</lang>. <break time='300ms'/> (Level 2 review). Say paani to pass!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "sooraj",
+      "is_review": false,
+      "prompt_ssml": "The warm golden orb rises above clouds! Your parrot whispers: Sun in Hindi is <lang xml:lang='hi-IN'>सूरज</lang>. <break time='300ms'/> (Level 3 review). Say sooraj to unlock gate one!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "antariksh",
+      "is_review": true,
+      "prompt_ssml": "A brave twinkle flashes across your space suit! Your parrot whispers: Outer space in Hindi is <lang xml:lang='hi-IN'>अंतरिक्ष</lang>. <break time='300ms'/> . Say antariksh to float!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "jugnu",
+      "is_review": true,
+      "prompt_ssml": "A tiny golden glow lights your shoulder! Your parrot whispers: Firefly in Hindi is <lang xml:lang='hi-IN'>जुगनू</lang>. <break time='300ms'/> . Say jugnu to shine!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "koyal",
+      "is_review": true,
+      "prompt_ssml": "Sweet notes float from the mango grove! Your parrot whispers: Cuckoo in Hindi is <lang xml:lang='hi-IN'>कोयल</lang>. <break time='300ms'/> . Say koyal to unlock gate two!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "paryaavaran",
+      "is_review": true,
+      "prompt_ssml": "A clean breeze sweeps across the leafy dome! Your parrot whispers: Environment in Hindi is <lang xml:lang='hi-IN'>पर्यावरण</lang>. <break time='300ms'/> . Say paryaavaran to cheer!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "jaadoo",
+      "is_review": false,
+      "prompt_ssml": "Your giant science fair trophy gleams! Your parrot whispers: Magic in Hindi is <lang xml:lang='hi-IN'>जादू</lang>. <break time='300ms'/> (Level 5 review). Say jaadoo to raise it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "dhanyavaad",
+      "is_review": false,
+      "prompt_ssml": "You turn around to hug your parrot! Your parrot whispers: Thank you in Hindi is <lang xml:lang='hi-IN'>धन्यवाद</lang>. <break time='300ms'/> (Level 1 review). Say dhanyavaad for Level 7!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "alvida",
+      "is_review": false,
+      "prompt_ssml": "The portal to Level 8 glows bright blue! Your parrot whispers: Goodbye in Hindi is <lang xml:lang='hi-IN'>अलविदा</lang>. <break time='300ms'/> (Level 1 review). Say alvida to Level 7!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "antariksh",
+      "prompt_ssml": "Recall Lock 1! Float among the stars in zero gravity—what is outer space in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with an...",
+      "choice_hint_ssml": "Try saying antariksh!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>अंतरिक्ष</lang>, antariksh! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "jugnu",
+      "prompt_ssml": "Recall Lock 2! Catch the tiny golden night glow—say firefly in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ju...",
+      "choice_hint_ssml": "Try saying jugnu!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>जुगनू</lang>, jugnu! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "paryaavaran",
+      "prompt_ssml": "Recall Lock 3! Protect our clean green leafy dome—what is environment in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with pa...",
+      "choice_hint_ssml": "Try saying paryaavaran!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>पर्यावरण</lang>, paryaavaran! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "jaadoo",
+      "prompt_ssml": "Recall Lock 4! Raise your sparkling trophy—say magic in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ja...",
+      "choice_hint_ssml": "Try saying jaadoo!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>जादू</lang>, jaadoo! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

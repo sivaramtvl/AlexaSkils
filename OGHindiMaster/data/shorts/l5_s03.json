@@ -1,0 +1,126 @@
+{
+  "short_id": "l5_s03",
+  "mode": "magic_doors",
+  "level": 5,
+  "title": "The Crazy Chef's Taste Test",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "teekha",
+      "is_review": false,
+      "prompt_ssml": "A tiny red pepper makes your ears steam! Your parrot whispers: Spicy in Hindi is <lang xml:lang='hi-IN'>तीखा</lang>. <break time='300ms'/>. Say teekha to fan your tongue!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "namkeen",
+      "is_review": false,
+      "prompt_ssml": "A bowl of crunchy chips crunches loud! Your parrot whispers: Salty in Hindi is <lang xml:lang='hi-IN'>नमकीन</lang>. <break time='300ms'/>. Say namkeen to pass the bowl!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "kasaila",
+      "is_review": false,
+      "prompt_ssml": "A tangy wild berry twists your face funny! Your parrot whispers: Tangy in Hindi is <lang xml:lang='hi-IN'>कसैला</lang>. <break time='300ms'/>. Say kasaila to giggle!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "kadwa",
+      "is_review": false,
+      "prompt_ssml": "A green melon slice makes the parrot squawk! Your parrot whispers: Bitter in Hindi is <lang xml:lang='hi-IN'>कड़वा</lang>. <break time='300ms'/>. Say kadwa to dodge it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "swaadisht",
+      "is_review": false,
+      "prompt_ssml": "Warm creamy pasta smells super yummy! Your parrot whispers: Delicious in Hindi is <lang xml:lang='hi-IN'>स्वादिष्ट</lang>. <break time='300ms'/>. Say swaadisht to take a bite!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "chikna",
+      "is_review": false,
+      "prompt_ssml": "Soap bubbles make the kitchen tile slick! Your parrot whispers: Slippery in Hindi is <lang xml:lang='hi-IN'>चिकना</lang>. <break time='300ms'/>. Say chikna to skate carefully!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "khurdura",
+      "is_review": false,
+      "prompt_ssml": "A bumpy stone countertop feels scratchy! Your parrot whispers: Rough in Hindi is <lang xml:lang='hi-IN'>खुरदरा</lang>. <break time='300ms'/>. Say khurdura to brush it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "chamkeela",
+      "is_review": false,
+      "prompt_ssml": "A polished silver tray gleams like a mirror! Your parrot whispers: Shiny in Hindi is <lang xml:lang='hi-IN'>चमकीला</lang>. <break time='300ms'/>. Say chamkeela to lift the lid!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "dhundhla",
+      "is_review": false,
+      "prompt_ssml": "Steam coats the round oven window! Your parrot whispers: Blurry in Hindi is <lang xml:lang='hi-IN'>धुँधला</lang>. <break time='300ms'/>. Say dhundhla to wipe it clear!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "andhera",
+      "is_review": false,
+      "prompt_ssml": "The kitchen lights flicker completely out! Your parrot whispers: Darkness in Hindi is <lang xml:lang='hi-IN'>अँधेरा</lang>. <break time='300ms'/>. Say andhera to grab a candle!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "teekha",
+      "prompt_ssml": "Recall Lock 1! Whoa, that red pepper burns—what is spicy in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with te...",
+      "choice_hint_ssml": "Try saying teekha!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>तीखा</lang>, teekha! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "namkeen",
+      "prompt_ssml": "Recall Lock 2! Pass the crunchy bowl of chips—say salty in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with na...",
+      "choice_hint_ssml": "Try saying namkeen!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>नमकीन</lang>, namkeen! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "swaadisht",
+      "prompt_ssml": "Recall Lock 3! That warm pasta tastes amazing—what is delicious in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with sw...",
+      "choice_hint_ssml": "Try saying swaadisht!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>स्वादिष्ट</lang>, swaadisht! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "chamkeela",
+      "prompt_ssml": "Recall Lock 4! Polish the tray until it gleams—say shiny in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ch...",
+      "choice_hint_ssml": "Try saying chamkeela!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>चमकीला</lang>, chamkeela! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

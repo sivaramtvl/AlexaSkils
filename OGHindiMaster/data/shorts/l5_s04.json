@@ -1,0 +1,126 @@
+{
+  "short_id": "l5_s04",
+  "mode": "magic_doors",
+  "level": 5,
+  "title": "The Campfire Mystery",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "roshni",
+      "is_review": false,
+      "prompt_ssml": "A glowing beam cuts across the dark path! Your parrot whispers: Light in Hindi is <lang xml:lang='hi-IN'>रोशनी</lang>. <break time='300ms'/>. Say roshni to shine ahead!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "awaaz",
+      "is_review": false,
+      "prompt_ssml": "A booming echo rolls off the cliff! Your parrot whispers: Sound or voice in Hindi is <lang xml:lang='hi-IN'>आवाज़</lang>. <break time='300ms'/>. Say awaaz to listen closely!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "khamoshi",
+      "is_review": false,
+      "prompt_ssml": "Not a single cricket chirps in the clearing! Your parrot whispers: Silence in Hindi is <lang xml:lang='hi-IN'>खामोशी</lang>. <break time='300ms'/>. Say khamoshi to tiptoe past!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "sugandh",
+      "is_review": false,
+      "prompt_ssml": "Jasmine petals drift sweetly in the breeze! Your parrot whispers: Fragrance in Hindi is <lang xml:lang='hi-IN'>सुगंध</lang>. <break time='300ms'/>. Say sugandh to breathe deep!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "badboo",
+      "is_review": false,
+      "prompt_ssml": "A sneaky skunk wanders past the stump! Your parrot whispers: Bad smell in Hindi is <lang xml:lang='hi-IN'>बदबू</lang>. <break time='300ms'/>. Say badboo to plug your nose!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "bhaap",
+      "is_review": false,
+      "prompt_ssml": "Hot mist puffs out of the whistling kettle! Your parrot whispers: Steam in Hindi is <lang xml:lang='hi-IN'>भाप</lang>. <break time='300ms'/>. Say bhaap to pour tea!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "aag",
+      "is_review": false,
+      "prompt_ssml": "Crackling orange flames warm the night! Your parrot whispers: Fire in Hindi is <lang xml:lang='hi-IN'>आग</lang>. <break time='300ms'/>. Say aag to toast marshmallows!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "dhuan",
+      "is_review": false,
+      "prompt_ssml": "Gray puffs curl up toward the treetops! Your parrot whispers: Smoke in Hindi is <lang xml:lang='hi-IN'>धुआँ</lang>. <break time='300ms'/>. Say dhuan to wave it away!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "kachha",
+      "is_review": false,
+      "prompt_ssml": "A green mango is way too firm to bite! Your parrot whispers: Raw or unripe in Hindi is <lang xml:lang='hi-IN'>कच्चा</lang>. <break time='300ms'/>. Say kachha to put it back!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "pakka",
+      "is_review": false,
+      "prompt_ssml": "A soft golden mango smells ready to eat! Your parrot whispers: Ripe or solid in Hindi is <lang xml:lang='hi-IN'>पक्का</lang>. <break time='300ms'/>. Say pakka to slice it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "roshni",
+      "prompt_ssml": "Recall Lock 1! Cut across the dark trail with a beam—what is light in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ro...",
+      "choice_hint_ssml": "Try saying roshni!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>रोशनी</lang>, roshni! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "awaaz",
+      "prompt_ssml": "Recall Lock 2! Hear the booming echo—say sound / voice in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with aw...",
+      "choice_hint_ssml": "Try saying awaaz!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>आवाज़</lang>, awaaz! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "aag",
+      "prompt_ssml": "Recall Lock 3! Toast marshmallows over crackling flames—what is fire in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with aa...",
+      "choice_hint_ssml": "Try saying aag!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>आग</lang>, aag! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "pakka",
+      "prompt_ssml": "Recall Lock 4! Wait until the fruit turns golden—say ripe in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with pa...",
+      "choice_hint_ssml": "Try saying pakka!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>पक्का</lang>, pakka! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

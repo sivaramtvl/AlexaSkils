@@ -1,0 +1,126 @@
+{
+  "short_id": "l5_s12",
+  "mode": "magic_doors",
+  "level": 5,
+  "title": "The Festival of Science",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "tasveer",
+      "is_review": false,
+      "prompt_ssml": "Snap! A bright flash captures your grin! Your parrot whispers: Photo in Hindi is <lang xml:lang='hi-IN'>तस्वीर</lang>. <break time='300ms'/>. Say tasveer to frame it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "sangeet",
+      "is_review": false,
+      "prompt_ssml": "Sweet flute notes float across the plaza! Your parrot whispers: Music in Hindi is <lang xml:lang='hi-IN'>संगीत</lang>. <break time='300ms'/>. Say sangeet to tap your toes!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "nritya",
+      "is_review": false,
+      "prompt_ssml": "Spinning ribbons twirl around the stage! Your parrot whispers: Dance in Hindi is <lang xml:lang='hi-IN'>नृत्य</lang>. <break time='300ms'/>. Say nritya to join the groove!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "tyohaar",
+      "is_review": false,
+      "prompt_ssml": "Sparkling lamps decorate every balcony! Your parrot whispers: Festival in Hindi is <lang xml:lang='hi-IN'>त्योहार</lang>. <break time='300ms'/>. Say tyohaar to celebrate!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "chhutti",
+      "is_review": false,
+      "prompt_ssml": "No alarm clock rings this sunny morning! Your parrot whispers: Holiday in Hindi is <lang xml:lang='hi-IN'>छुट्टी</lang>. <break time='300ms'/>. Say chhutti to cheer!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "bheed",
+      "is_review": false,
+      "prompt_ssml": "Hundreds of smiling fans pack the street! Your parrot whispers: Crowd in Hindi is <lang xml:lang='hi-IN'>भीड़</lang>. <break time='300ms'/>. Say bheed to wave through!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "kachra",
+      "is_review": false,
+      "prompt_ssml": "Wrappers need tossing into the green bin! Your parrot whispers: Trash in Hindi is <lang xml:lang='hi-IN'>कचरा</lang>. <break time='300ms'/>. Say kachra to keep it clean!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "upkaran",
+      "is_review": false,
+      "prompt_ssml": "A shiny wrench clicks inside your toolkit! Your parrot whispers: Device or tool in Hindi is <lang xml:lang='hi-IN'>उपकरण</lang>. <break time='300ms'/>. Say upkaran to fix the gear!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "yantra",
+      "is_review": false,
+      "prompt_ssml": "Spinning pistons power a giant robot arm! Your parrot whispers: Machine in Hindi is <lang xml:lang='hi-IN'>यंत्र</lang>. <break time='300ms'/>. Say yantra to switch it on!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "vigyan",
+      "is_review": false,
+      "prompt_ssml": "Glowing potions bubble in the discovery lab! Your parrot whispers: Science in Hindi is <lang xml:lang='hi-IN'>विज्ञान</lang>. <break time='300ms'/>. Say vigyan to finish Level 5!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "tasveer",
+      "prompt_ssml": "Recall Lock 1! Frame your smiling snapshot—what is photo in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ta...",
+      "choice_hint_ssml": "Try saying tasveer!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>तस्वीर</lang>, tasveer! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "sangeet",
+      "prompt_ssml": "Recall Lock 2! Tap your toes to the sweet flute—say music in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with sa...",
+      "choice_hint_ssml": "Try saying sangeet!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>संगीत</lang>, sangeet! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "tyohaar",
+      "prompt_ssml": "Recall Lock 3! Light up balconies for the celebration—what is festival in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ty...",
+      "choice_hint_ssml": "Try saying tyohaar!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>त्योहार</lang>, tyohaar! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "vigyan",
+      "prompt_ssml": "Recall Lock 4! Explore glowing lab potions—say science in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with vi...",
+      "choice_hint_ssml": "Try saying vigyan!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>विज्ञान</lang>, vigyan! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

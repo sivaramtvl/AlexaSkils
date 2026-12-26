@@ -1,0 +1,126 @@
+{
+  "short_id": "l6_s14",
+  "mode": "magic_doors",
+  "level": 6,
+  "title": "The Fruit, Outfit & Number Sprint (Review)",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "tarbooz",
+      "is_review": true,
+      "prompt_ssml": "Slice open the striped green melon! Your parrot whispers: Watermelon in Hindi is <lang xml:lang='hi-IN'>तरबूज़</lang>. <break time='300ms'/> . Say tarbooz to taste!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "naariyal",
+      "is_review": true,
+      "prompt_ssml": "Crack the hairy palm fruit open! Your parrot whispers: Coconut in Hindi is <lang xml:lang='hi-IN'>नारियल</lang>. <break time='300ms'/> . Say naariyal to sip!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "kurta",
+      "is_review": true,
+      "prompt_ssml": "Slip into your festive embroidered top! Your parrot whispers: Tunic in Hindi is <lang xml:lang='hi-IN'>कुर्ता</lang>. <break time='300ms'/> . Say kurta to dress up!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "chappal",
+      "is_review": true,
+      "prompt_ssml": "Slide into easy porch footwear! Your parrot whispers: Slippers in Hindi is <lang xml:lang='hi-IN'>चप्पल</lang>. <break time='300ms'/> . Say chappal to dash!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "kangha",
+      "is_review": true,
+      "prompt_ssml": "Smooth messy hair with neat teeth! Your parrot whispers: Comb in Hindi is <lang xml:lang='hi-IN'>कंघा</lang>. <break time='300ms'/> . Say kangha to grin!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "pachchees",
+      "is_review": true,
+      "prompt_ssml": "Step twenty-five sparkles bright gold! Your parrot whispers: Twenty-five in Hindi is <lang xml:lang='hi-IN'>पच्चीस</lang>. <break time='300ms'/> . Say pachchees to leap!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "ubaalna",
+      "is_review": true,
+      "prompt_ssml": "Watch the soup bubble fast! Your parrot whispers: To boil in Hindi is <lang xml:lang='hi-IN'>उबालना</lang>. <break time='300ms'/> . Say ubaalna to simmer!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "chheelna",
+      "is_review": true,
+      "prompt_ssml": "Peel the orange skin cleanly! Your parrot whispers: To peel in Hindi is <lang xml:lang='hi-IN'>छीलना</lang>. <break time='300ms'/> . Say chheelna to snack!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "baandhna",
+      "is_review": true,
+      "prompt_ssml": "Tie up your bouncing shoelaces! Your parrot whispers: To tie in Hindi is <lang xml:lang='hi-IN'>बाँधना</lang>. <break time='300ms'/> . Say baandhna to sprint!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "bujhana",
+      "is_review": true,
+      "prompt_ssml": "Turn off the porch lamp before bed! Your parrot whispers: To turn off in Hindi is <lang xml:lang='hi-IN'>बुझाना</lang>. <break time='300ms'/> . Say bujhana to rest!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "tarbooz",
+      "prompt_ssml": "Recall Lock 1! Taste the striped green melon—what is watermelon in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ta...",
+      "choice_hint_ssml": "Try saying tarbooz!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>तरबूज़</lang>, tarbooz! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "chappal",
+      "prompt_ssml": "Recall Lock 2! Slide into porch footwear—say slippers in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ch...",
+      "choice_hint_ssml": "Try saying chappal!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>चप्पल</lang>, chappal! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "pachchees",
+      "prompt_ssml": "Recall Lock 3! Hit step twenty-five—what is twenty-five in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with pa...",
+      "choice_hint_ssml": "Try saying pachchees!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>पच्चीस</lang>, pachchees! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "baandhna",
+      "prompt_ssml": "Recall Lock 4! Tie a neat bow on your shoes—say to tie in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ba...",
+      "choice_hint_ssml": "Try saying baandhna!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>बाँधना</lang>, baandhna! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

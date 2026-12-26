@@ -1,0 +1,126 @@
+{
+  "short_id": "l3_s13",
+  "mode": "magic_doors",
+  "level": 3,
+  "title": "The Wild Safari Express (Review)",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "sadak",
+      "is_review": true,
+      "prompt_ssml": "Your jeep rolls onto the grassy road! Your parrot whispers: Road in Hindi is <lang xml:lang='hi-IN'>सड़क</lang>. <break time='300ms'/> . Say sadak to kick off the safari!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "sooraj",
+      "is_review": true,
+      "prompt_ssml": "A golden sun climbs into the blue sky! Your parrot whispers: Sun in Hindi is <lang xml:lang='hi-IN'>सूरज</lang>. <break time='300ms'/> . Say sooraj to spot the tracks!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "sher",
+      "is_review": true,
+      "prompt_ssml": "A mighty lion yawns beside a rock! Your parrot whispers: Lion in Hindi is <lang xml:lang='hi-IN'>शेर</lang>. <break time='300ms'/> . Say sher to snap a photo!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "haathi",
+      "is_review": true,
+      "prompt_ssml": "An elephant splashes near the water! Your parrot whispers: Elephant in Hindi is <lang xml:lang='hi-IN'>हाथी</lang>. <break time='300ms'/> . Say haathi to wave hello!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "bandar",
+      "is_review": true,
+      "prompt_ssml": "A cheeky monkey hangs from a tall tree! Your parrot whispers: Monkey in Hindi is <lang xml:lang='hi-IN'>बंदर</lang>. <break time='300ms'/> . Say bandar to protect your hat!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "mor",
+      "is_review": true,
+      "prompt_ssml": "A bright peacock dances in the shower! Your parrot whispers: Peacock in Hindi is <lang xml:lang='hi-IN'>मोर</lang>. <break time='300ms'/> . Say mor to clap along!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "baarish",
+      "is_review": true,
+      "prompt_ssml": "Cool drops begin to fall from gray clouds! Your parrot whispers: Rain in Hindi is <lang xml:lang='hi-IN'>बारिश</lang>. <break time='300ms'/> . Say baarish to lift the roof!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "pul",
+      "is_review": true,
+      "prompt_ssml": "A wide bridge helps you cross the stream! Your parrot whispers: Bridge in Hindi is <lang xml:lang='hi-IN'>पुल</lang>. <break time='300ms'/> . Say pul to zoom over!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "khargosh",
+      "is_review": true,
+      "prompt_ssml": "You race a speedy white rabbit! Your parrot whispers: Rabbit in Hindi is <lang xml:lang='hi-IN'>खरगोश</lang>. <break time='300ms'/> . Say khargosh to cheer!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "nadi",
+      "is_review": true,
+      "prompt_ssml": "A glowing river marks the safari exit! Your parrot whispers: River in Hindi is <lang xml:lang='hi-IN'>नदी</lang>. <break time='300ms'/> . Say nadi to finish the drive!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "sher",
+      "prompt_ssml": "Recall Lock 1! Snap a photo of the yawning king—what is lion in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with sh...",
+      "choice_hint_ssml": "Try saying sher!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>शेर</lang>, sher! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "bandar",
+      "prompt_ssml": "Recall Lock 2! Keep your hat safe from the climber—say monkey in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ba...",
+      "choice_hint_ssml": "Try saying bandar!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>बंदर</lang>, bandar! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "baarish",
+      "prompt_ssml": "Recall Lock 3! Open your umbrella for the drops—what is rain in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ba...",
+      "choice_hint_ssml": "Try saying baarish!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>बारिश</lang>, baarish! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "pul",
+      "prompt_ssml": "Recall Lock 4! Cross safely over the stream—say bridge in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with pu...",
+      "choice_hint_ssml": "Try saying pul!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>पुल</lang>, pul! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

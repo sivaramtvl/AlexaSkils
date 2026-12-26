@@ -1,0 +1,126 @@
+{
+  "short_id": "l5_s07",
+  "mode": "magic_doors",
+  "level": 5,
+  "title": "The Blacksmith's Treasure Room",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "swarna",
+      "is_review": false,
+      "prompt_ssml": "A dazzling crown glows bright yellow! Your parrot whispers: Gold in Hindi is <lang xml:lang='hi-IN'>स्वर्ण</lang>. <break time='300ms'/>. Say swarna to polish it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "chaandi",
+      "is_review": false,
+      "prompt_ssml": "A sparkling spoon shines cool gray! Your parrot whispers: Silver in Hindi is <lang xml:lang='hi-IN'>चाँदी</lang>. <break time='300ms'/>. Say chaandi to inspect it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "loha",
+      "is_review": false,
+      "prompt_ssml": "A super tough horseshoe sits on the anvil! Your parrot whispers: Iron in Hindi is <lang xml:lang='hi-IN'>लोहा</lang>. <break time='300ms'/>. Say loha to ring it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "lakdi",
+      "is_review": false,
+      "prompt_ssml": "A sturdy oak log builds a raft! Your parrot whispers: Wood in Hindi is <lang xml:lang='hi-IN'>लकड़ी</lang>. <break time='300ms'/>. Say lakdi to carve it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "kaanch",
+      "is_review": false,
+      "prompt_ssml": "A clear pane lets morning sun pour through! Your parrot whispers: Glass in Hindi is <lang xml:lang='hi-IN'>काँच</lang>. <break time='300ms'/>. Say kaanch to peek out!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "kaagaz",
+      "is_review": false,
+      "prompt_ssml": "A crisp white sheet awaits your origami crane! Your parrot whispers: Paper in Hindi is <lang xml:lang='hi-IN'>कागज़</lang>. <break time='300ms'/>. Say kaagaz to fold it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "rassi",
+      "is_review": false,
+      "prompt_ssml": "A braided coil hangs over the canyon edge! Your parrot whispers: Rope in Hindi is <lang xml:lang='hi-IN'>रस्सी</lang>. <break time='300ms'/>. Say rassi to toss it down!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "chaakoo",
+      "is_review": false,
+      "prompt_ssml": "A shiny kitchen blade rests safely on the board! Your parrot whispers: Knife in Hindi is <lang xml:lang='hi-IN'>चाकू</lang>. <break time='300ms'/>. Say chaakoo to slice the mango!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "kainchi",
+      "is_review": false,
+      "prompt_ssml": "Snip-snip! Twin metal blades cut the ribbon! Your parrot whispers: Scissors in Hindi is <lang xml:lang='hi-IN'>कैंची</lang>. <break time='300ms'/>. Say kainchi to open the arch!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "bartan",
+      "is_review": false,
+      "prompt_ssml": "Gleaming pots clink together on a rack! Your parrot whispers: Utensil in Hindi is <lang xml:lang='hi-IN'>बर्तन</lang>. <break time='300ms'/>. Say bartan to stack them!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "swarna",
+      "prompt_ssml": "Recall Lock 1! Polish the dazzling yellow crown—what is gold in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with sw...",
+      "choice_hint_ssml": "Try saying swarna!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>स्वर्ण</lang>, swarna! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "lakdi",
+      "prompt_ssml": "Recall Lock 2! Carve a raft from the sturdy oak log—say wood in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with la...",
+      "choice_hint_ssml": "Try saying lakdi!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>लकड़ी</lang>, lakdi! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "rassi",
+      "prompt_ssml": "Recall Lock 3! Toss down the braided coil—what is rope in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ra...",
+      "choice_hint_ssml": "Try saying rassi!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>रस्सी</lang>, rassi! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "kainchi",
+      "prompt_ssml": "Recall Lock 4! Snip the ribbon open—say scissors in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ka...",
+      "choice_hint_ssml": "Try saying kainchi!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>कैंची</lang>, kainchi! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

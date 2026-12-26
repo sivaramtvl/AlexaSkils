@@ -1,0 +1,126 @@
+{
+  "short_id": "l8_s05",
+  "mode": "magic_doors",
+  "level": 8,
+  "title": "The Stadium Championship",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "gend",
+      "is_review": false,
+      "prompt_ssml": "A bouncy leather sphere rolls onto the pitch! Your parrot whispers: Ball in Hindi is <lang xml:lang='hi-IN'>गेंद</lang>. <break time='300ms'/>. Say gend to bowl it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "balla",
+      "is_review": false,
+      "prompt_ssml": "A sturdy willow blade waits at the crease! Your parrot whispers: Bat in Hindi is <lang xml:lang='hi-IN'>बल्ला</lang>. <break time='300ms'/>. Say balla to swing!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "daud",
+      "is_review": false,
+      "prompt_ssml": "Runners crouch low on the starting chalk! Your parrot whispers: Race in Hindi is <lang xml:lang='hi-IN'>दौड़</lang>. <break time='300ms'/>. Say daud to sprint!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "match",
+      "is_review": false,
+      "prompt_ssml": "Two cheers erupt as the big game starts! Your parrot whispers: Match in Hindi is <lang xml:lang='hi-IN'>मैच</lang>. <break time='300ms'/>. Say match to play!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "team",
+      "is_review": false,
+      "prompt_ssml": "Eleven friends huddle in matching jerseys! Your parrot whispers: Team in Hindi is <lang xml:lang='hi-IN'>टीम</lang>. <break time='300ms'/>. Say team to cheer!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "jeet",
+      "is_review": false,
+      "prompt_ssml": "A flashing board celebrates your big score! Your parrot whispers: Win in Hindi is <lang xml:lang='hi-IN'>जीत</lang>. <break time='300ms'/>. Say jeet to leap!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "haar",
+      "is_review": false,
+      "prompt_ssml": "Your rival claps politely after coming close! Your parrot whispers: Loss in Hindi is <lang xml:lang='hi-IN'>हार</lang>. <break time='300ms'/>. Say haar to shake hands!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "inaam",
+      "is_review": false,
+      "prompt_ssml": "A shiny golden cup gleams on the table! Your parrot whispers: Prize in Hindi is <lang xml:lang='hi-IN'>इनाम</lang>. <break time='300ms'/>. Say inaam to lift it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "padak",
+      "is_review": false,
+      "prompt_ssml": "A round shiny disc hangs from a blue ribbon! Your parrot whispers: Medal in Hindi is <lang xml:lang='hi-IN'>पदक</lang>. <break time='300ms'/>. Say padak to wear it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "geet",
+      "is_review": false,
+      "prompt_ssml": "A happy melody echoes across the arena! Your parrot whispers: Song in Hindi is <lang xml:lang='hi-IN'>गीत</lang>. <break time='300ms'/>. Say geet to sing along!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "gend",
+      "prompt_ssml": "Recall Lock 1! Bowl the bouncy sphere down the pitch—what is ball in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ge...",
+      "choice_hint_ssml": "Try saying gend!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>गेंद</lang>, gend! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "balla",
+      "prompt_ssml": "Recall Lock 2! Swing the sturdy willow blade—say bat in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ba...",
+      "choice_hint_ssml": "Try saying balla!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>बल्ला</lang>, balla! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "inaam",
+      "prompt_ssml": "Recall Lock 3! Lift the shiny golden cup—what is prize in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with in...",
+      "choice_hint_ssml": "Try saying inaam!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>इनाम</lang>, inaam! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "padak",
+      "prompt_ssml": "Recall Lock 4! Wear the round disc on a ribbon—say medal in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with pa...",
+      "choice_hint_ssml": "Try saying padak!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>पदक</lang>, padak! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

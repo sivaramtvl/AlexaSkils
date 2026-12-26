@@ -1,0 +1,126 @@
+{
+  "short_id": "l1_s05",
+  "mode": "magic_doors",
+  "level": 1,
+  "title": "The Number Bridge (1 to 10)",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "ek",
+      "is_review": false,
+      "prompt_ssml": "A single golden plank floats in the air! Your parrot whispers: One in Hindi is <lang xml:lang='hi-IN'>एक</lang>. <break time='300ms'/>. Say ek to step on it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "do",
+      "is_review": false,
+      "prompt_ssml": "Twin doors shimmer side by side! Your parrot whispers: Two in Hindi is <lang xml:lang='hi-IN'>दो</lang>. <break time='300ms'/>. Say do to open both!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "teen",
+      "is_review": false,
+      "prompt_ssml": "Three hopping frogs guard the lily pad! Your parrot whispers: Three in Hindi is <lang xml:lang='hi-IN'>तीन</lang>. <break time='300ms'/>. Say teen to hop across!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "chaar",
+      "is_review": false,
+      "prompt_ssml": "A four-leaf clover unlocks the moss wall! Your parrot whispers: Four in Hindi is <lang xml:lang='hi-IN'>चार</lang>. <break time='300ms'/>. Say chaar to sprout it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "paanch",
+      "is_review": false,
+      "prompt_ssml": "Five glowing lanterns float above you! Your parrot whispers: Five in Hindi is <lang xml:lang='hi-IN'>पाँच</lang>. <break time='300ms'/>. Say paanch to light them!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "chhah",
+      "is_review": false,
+      "prompt_ssml": "Six stepping stones pop out of the pond! Your parrot whispers: Six in Hindi is <lang xml:lang='hi-IN'>छह</lang>. <break time='300ms'/>. Say chhah to cross dry!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "saat",
+      "is_review": false,
+      "prompt_ssml": "Seven rainbow stripes draw a sky slide! Your parrot whispers: Seven in Hindi is <lang xml:lang='hi-IN'>सात</lang>. <break time='300ms'/>. Say saat to zoom down!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "aath",
+      "is_review": false,
+      "prompt_ssml": "Eight spider webs weave a bouncy trampoline! Your parrot whispers: Eight in Hindi is <lang xml:lang='hi-IN'>आठ</lang>. <break time='300ms'/>. Say aath to bounce high!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "nau",
+      "is_review": false,
+      "prompt_ssml": "Nine stars line up on the lock dial! Your parrot whispers: Nine in Hindi is <lang xml:lang='hi-IN'>नौ</lang>. <break time='300ms'/>. Say nau to spin it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "das",
+      "is_review": false,
+      "prompt_ssml": "Ten fireflies form a glowing ladder! Your parrot whispers: Ten in Hindi is <lang xml:lang='hi-IN'>दस</lang>. <break time='300ms'/>. Say das to climb out!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "teen",
+      "prompt_ssml": "Recall Lock 1! Three trolls? No, say the Hindi word for three to clear the gate!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with te...",
+      "choice_hint_ssml": "Try saying teen!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>तीन</lang>, teen! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "paanch",
+      "prompt_ssml": "Recall Lock 2! Hold up your whole hand—what is five in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with pa...",
+      "choice_hint_ssml": "Try saying paanch!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>पाँच</lang>, paanch! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "saat",
+      "prompt_ssml": "Recall Lock 3! Count the rainbow stripes—what is seven in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with sa...",
+      "choice_hint_ssml": "Try saying saat!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>सात</lang>, saat! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "das",
+      "prompt_ssml": "Recall Lock 4! The final bell rings—say ten in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with da...",
+      "choice_hint_ssml": "Try saying das!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>दस</lang>, das! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

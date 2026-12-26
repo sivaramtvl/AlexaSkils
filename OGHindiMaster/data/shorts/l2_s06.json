@@ -1,0 +1,126 @@
+{
+  "short_id": "l2_s06",
+  "mode": "magic_doors",
+  "level": 2,
+  "title": "The Royal Feast Table",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "santra",
+      "is_review": false,
+      "prompt_ssml": "A juicy round snack rolls across the rug! Your parrot whispers: Orange in Hindi is <lang xml:lang='hi-IN'>संतरा</lang>. <break time='300ms'/>. Say santra to peel it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "cheeni",
+      "is_review": false,
+      "prompt_ssml": "A sparkling jar fills your cookie recipe! Your parrot whispers: Sugar in Hindi is <lang xml:lang='hi-IN'>चीनी</lang>. <break time='300ms'/>. Say cheeni to sprinkle it in!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "namak",
+      "is_review": false,
+      "prompt_ssml": "A tiny white shaker wakes up the soup! Your parrot whispers: Salt in Hindi is <lang xml:lang='hi-IN'>नमक</lang>. <break time='300ms'/>. Say namak to add a pinch!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "tel",
+      "is_review": false,
+      "prompt_ssml": "A golden bottle sizzles in the pan! Your parrot whispers: Oil in Hindi is <lang xml:lang='hi-IN'>तेल</lang>. <break time='300ms'/>. Say tel to heat the wok!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "ghee",
+      "is_review": false,
+      "prompt_ssml": "A fragrant jar melts right over warm rice! Your parrot whispers: Clarified butter in Hindi is <lang xml:lang='hi-IN'>घी</lang>. <break time='300ms'/>. Say ghee to pour a spoonful!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "chai",
+      "is_review": false,
+      "prompt_ssml": "A steaming clay cup warms your hands! Your parrot whispers: Tea in Hindi is <lang xml:lang='hi-IN'>चाय</lang>. <break time='300ms'/>. Say chai to serve the king!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "bhojan",
+      "is_review": false,
+      "prompt_ssml": "The royal gong rings for the grand banquet! Your parrot whispers: Meal in Hindi is <lang xml:lang='hi-IN'>भोजन</lang>. <break time='300ms'/>. Say bhojan to sit down!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "naashta",
+      "is_review": false,
+      "prompt_ssml": "Sunny eggs and toast pop up at dawn! Your parrot whispers: Breakfast in Hindi is <lang xml:lang='hi-IN'>नाश्ता</lang>. <break time='300ms'/>. Say naashta to dig in!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "chammach",
+      "is_review": false,
+      "prompt_ssml": "A shiny silver scoop hides under a napkin! Your parrot whispers: Spoon in Hindi is <lang xml:lang='hi-IN'>चम्मच</lang>. <break time='300ms'/>. Say chammach to pick it up!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "thali",
+      "is_review": false,
+      "prompt_ssml": "A gleaming steel platter shines on the table! Your parrot whispers: Plate in Hindi is <lang xml:lang='hi-IN'>थाली</lang>. <break time='300ms'/>. Say thali to finish the feast!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "cheeni",
+      "prompt_ssml": "Recall Lock 1! Sprinkle sweetness on the cookies—what is sugar in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ch...",
+      "choice_hint_ssml": "Try saying cheeni!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>चीनी</lang>, cheeni! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "namak",
+      "prompt_ssml": "Recall Lock 2! Add a pinch to the soup—say salt in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with na...",
+      "choice_hint_ssml": "Try saying namak!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>नमक</lang>, namak! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "naashta",
+      "prompt_ssml": "Recall Lock 3! The morning gong rings—what is breakfast in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with na...",
+      "choice_hint_ssml": "Try saying naashta!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>नाश्ता</lang>, naashta! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "thali",
+      "prompt_ssml": "Recall Lock 4! Grab your shiny steel platter—say plate in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with th...",
+      "choice_hint_ssml": "Try saying thali!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>थाली</lang>, thali! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

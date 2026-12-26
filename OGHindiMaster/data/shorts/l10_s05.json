@@ -1,0 +1,126 @@
+{
+  "short_id": "l10_s05",
+  "mode": "magic_doors",
+  "level": 10,
+  "title": "The Festival of Lights & Joy",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "utsav",
+      "is_review": false,
+      "prompt_ssml": "Sparkling banners sway across the whole street! Your parrot whispers: Celebration in Hindi is <lang xml:lang='hi-IN'>उत्सव</lang>. <break time='300ms'/>. Say utsav to join!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "janmdin",
+      "is_review": false,
+      "prompt_ssml": "A frosting cake glows with eight bright candles! Your parrot whispers: Birthday in Hindi is <lang xml:lang='hi-IN'>जन्मदिन</lang>. <break time='300ms'/>. Say janmdin to blow them!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "shaadi",
+      "is_review": false,
+      "prompt_ssml": "Marigold garlands drape a joyful wedding arch! Your parrot whispers: Wedding in Hindi is <lang xml:lang='hi-IN'>शादी</lang>. <break time='300ms'/>. Say shaadi to clap!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "badhai",
+      "is_review": false,
+      "prompt_ssml": "A glittering card cheers your big race win! Your parrot whispers: Congratulations in Hindi is <lang xml:lang='hi-IN'>बढ़ई</lang>. <break time='300ms'/>. Say badhai to cheer!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "upahaar",
+      "is_review": false,
+      "prompt_ssml": "A shiny wrapped box sits tied with a bow! Your parrot whispers: Gift in Hindi is <lang xml:lang='hi-IN'>उपहार</lang>. <break time='300ms'/>. Say upahaar to open it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "prasaad",
+      "is_review": false,
+      "prompt_ssml": "Sweet golden treats are shared after prayer! Your parrot whispers: Sacred offering in Hindi is <lang xml:lang='hi-IN'>प्रसाद</lang>. <break time='300ms'/>. Say prasaad to receive!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "pooja",
+      "is_review": false,
+      "prompt_ssml": "Brass bells chime gently at the morning shrine! Your parrot whispers: Worship in Hindi is <lang xml:lang='hi-IN'>पूजा</lang>. <break time='300ms'/>. Say pooja to pause!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "prarthana",
+      "is_review": false,
+      "prompt_ssml": "Soft hands fold together in quiet hope! Your parrot whispers: Prayer in Hindi is <lang xml:lang='hi-IN'>प्रार्थना</lang>. <break time='300ms'/>. Say prarthana to smile!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "diya",
+      "is_review": false,
+      "prompt_ssml": "A tiny clay flame twinkles on the doorstep! Your parrot whispers: Oil lamp in Hindi is <lang xml:lang='hi-IN'>दिया</lang>. <break time='300ms'/>. Say diya to light it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "mombatti",
+      "is_review": false,
+      "prompt_ssml": "A tall wax stick glows softly on the table! Your parrot whispers: Candle in Hindi is <lang xml:lang='hi-IN'>मोमबत्ती</lang>. <break time='300ms'/>. Say mombatti to shine!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "janmdin",
+      "prompt_ssml": "Recall Lock 1! Blow out candles on the frosting cake—what is birthday in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ja...",
+      "choice_hint_ssml": "Try saying janmdin!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>जन्मदिन</lang>, janmdin! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "upahaar",
+      "prompt_ssml": "Recall Lock 2! Unwrap the shiny box with a bow—say gift in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with up...",
+      "choice_hint_ssml": "Try saying upahaar!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>उपहार</lang>, upahaar! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "diya",
+      "prompt_ssml": "Recall Lock 3! Light the tiny clay flame at the doorstep—what is oil lamp in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with di...",
+      "choice_hint_ssml": "Try saying diya!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>दिया</lang>, diya! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "badhai",
+      "prompt_ssml": "Recall Lock 4! Cheer for a friend's big race win—say congratulations in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ba...",
+      "choice_hint_ssml": "Try saying badhai!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>बढ़ई</lang>, badhai! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

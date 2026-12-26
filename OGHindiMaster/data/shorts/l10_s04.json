@@ -1,0 +1,126 @@
+{
+  "short_id": "l10_s04",
+  "mode": "magic_doors",
+  "level": 10,
+  "title": "The City Builders' Blueprint",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "parampara",
+      "is_review": false,
+      "prompt_ssml": "Grandparents share an old festive lantern trick! Your parrot whispers: Tradition in Hindi is <lang xml:lang='hi-IN'>परंपरा</lang>. <break time='300ms'/>. Say parampara to glow!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "samasya",
+      "is_review": false,
+      "prompt_ssml": "A crooked bridge stops the toy train track! Your parrot whispers: Problem in Hindi is <lang xml:lang='hi-IN'>समस्या</lang>. <break time='300ms'/>. Say samasya to spot it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "samaadhaan",
+      "is_review": false,
+      "prompt_ssml": "A clever wooden plank snaps it straight again! Your parrot whispers: Solution in Hindi is <lang xml:lang='hi-IN'>समाधान</lang>. <break time='300ms'/>. Say samaadhaan to cheer!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "yojana",
+      "is_review": false,
+      "prompt_ssml": "Colored sticky notes outline the weekend trip! Your parrot whispers: Plan in Hindi is <lang xml:lang='hi-IN'>योजना</lang>. <break time='300ms'/>. Say yojana to roll it out!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "pragati",
+      "is_review": false,
+      "prompt_ssml": "A rising green arrow tracks your daily reading! Your parrot whispers: Progress in Hindi is <lang xml:lang='hi-IN'>प्रगति</lang>. <break time='300ms'/>. Say pragati to boost it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "vikaas",
+      "is_review": false,
+      "prompt_ssml": "Shiny new bike lanes wind through the town! Your parrot whispers: Development in Hindi is <lang xml:lang='hi-IN'>विकास</lang>. <break time='300ms'/>. Say vikaas to pedal!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "jansankhya",
+      "is_review": false,
+      "prompt_ssml": "A giant ticker counts everyone in the city! Your parrot whispers: Population in Hindi is <lang xml:lang='hi-IN'>जनसंख्या</lang>. <break time='300ms'/>. Say jansankhya to read it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "seema",
+      "is_review": false,
+      "prompt_ssml": "A dotted line marks the edge of the park! Your parrot whispers: Border or limit in Hindi is <lang xml:lang='hi-IN'>सीमा</lang>. <break time='300ms'/>. Say seema to check it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "vyavastha",
+      "is_review": false,
+      "prompt_ssml": "Every desk, tray, and shelf lines up neatly! Your parrot whispers: Arrangement in Hindi is <lang xml:lang='hi-IN'>व्यवस्था</lang>. <break time='300ms'/>. Say vyavastha to admire!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "sahyog",
+      "is_review": false,
+      "prompt_ssml": "Four hands team up to lift the picnic basket! Your parrot whispers: Cooperation in Hindi is <lang xml:lang='hi-IN'>सहयोग</lang>. <break time='300ms'/>. Say sahyog to carry!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "samasya",
+      "prompt_ssml": "Recall Lock 1! Spot the crooked track blocking the train—what is problem in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with sa...",
+      "choice_hint_ssml": "Try saying samasya!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>समस्या</lang>, samasya! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "samaadhaan",
+      "prompt_ssml": "Recall Lock 2! Snap in the clever fix—say solution in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with sa...",
+      "choice_hint_ssml": "Try saying samaadhaan!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>समाधान</lang>, samaadhaan! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "yojana",
+      "prompt_ssml": "Recall Lock 3! Map out your weekend with sticky notes—what is plan in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with yo...",
+      "choice_hint_ssml": "Try saying yojana!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>योजना</lang>, yojana! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "sahyog",
+      "prompt_ssml": "Recall Lock 4! Team up with four hands to lift the basket—say cooperation in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with sa...",
+      "choice_hint_ssml": "Try saying sahyog!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>सहयोग</lang>, sahyog! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

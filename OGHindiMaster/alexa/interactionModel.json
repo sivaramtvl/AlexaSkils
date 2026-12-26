@@ -1,0 +1,7646 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "o g hindi master",
+      "intents": [
+        {
+          "name": "SwitchProfileIntent",
+          "slots": [
+            {
+              "name": "profile",
+              "type": "ProfileSlot"
+            }
+          ],
+          "samples": [
+            "open magic doors as {profile} profile",
+            "open as {profile} profile",
+            "switch to {profile} profile",
+            "{profile} profile"
+          ]
+        },
+        {
+          "name": "PlayMagicDoorsIntent",
+          "slots": [],
+          "samples": [
+            "play magic doors",
+            "magic doors",
+            "start magic doors",
+            "open magic doors"
+          ]
+        },
+        {
+          "name": "PlayTestModeIntent",
+          "slots": [],
+          "samples": [
+            "test mode",
+            "play test mode",
+            "start test",
+            "quiz me",
+            "test me"
+          ]
+        },
+        {
+          "name": "PlayRevisionModeIntent",
+          "slots": [
+            {
+              "name": "level",
+              "type": "AMAZON.NUMBER"
+            },
+            {
+              "name": "scope",
+              "type": "RevisionScopeSlot"
+            }
+          ],
+          "samples": [
+            "revision mode",
+            "start revision",
+            "play revision",
+            "play revision mode",
+            "revise",
+            "revise words",
+            "revise level {level}",
+            "revision level {level}",
+            "level {level}",
+            "start revision for level {level}",
+            "revise {scope}",
+            "revise {scope} words",
+            "words I know"
+          ]
+        },
+        {
+          "name": "AMAZON.NextIntent",
+          "samples": []
+        },
+        {
+          "name": "ResetProgressIntent",
+          "slots": [
+            {
+              "name": "level",
+              "type": "AMAZON.NUMBER"
+            },
+            {
+              "name": "short",
+              "type": "AMAZON.NUMBER"
+            },
+            {
+              "name": "scene",
+              "type": "AMAZON.NUMBER"
+            }
+          ],
+          "samples": [
+            "reset progress to level {level} short {short}",
+            "reset progress to level {level} gate {short}",
+            "reset to level {level} short {short}",
+            "reset to level {level} gate {short}",
+            "set progress to level {level} short {short}",
+            "set progress to level {level} gate {short}",
+            "jump to level {level} short {short}",
+            "jump to level {level} short {short} scene {scene}",
+            "jump to level {level} short {short} word {scene}",
+            "go to level {level} short {short}",
+            "go to level {level} short {short} scene {scene}"
+          ]
+        },
+        {
+          "name": "AnswerIntent",
+          "slots": [
+            {
+              "name": "hindiWord",
+              "type": "HindiWordSlot"
+            },
+            {
+              "name": "word",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "{hindiWord}",
+            "it is {hindiWord}",
+            "the word is {hindiWord}",
+            "say {hindiWord}",
+            "answer {word}"
+          ]
+        },
+        {
+          "name": "ExplainAppreciationIntent",
+          "slots": [],
+          "samples": [
+            "what does that mean",
+            "what did you say",
+            "meaning",
+            "what is that in english"
+          ]
+        },
+        {
+          "name": "AMAZON.YesIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.NoIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.RepeatIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.CancelIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.HelpIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.StopIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.NavigateHomeIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.FallbackIntent",
+          "samples": []
+        }
+      ],
+      "types": [
+        {
+          "name": "ProfileSlot",
+          "values": [
+            { "name": { "value": "admin" } },
+            { "name": { "value": "default", "synonyms": ["kid", "normal"] } }
+          ]
+        },
+        {
+          "name": "RevisionScopeSlot",
+          "values": [
+            {
+              "name": {
+                "value": "all",
+                "synonyms": ["everything", "learned", "known", "my"]
+              }
+            }
+          ]
+        },
+        {
+          "name": "HindiWordSlot",
+          "values": [
+            {
+              "name": {
+                "value": "namaste"
+              }
+            },
+            {
+              "name": {
+                "value": "alvida"
+              }
+            },
+            {
+              "name": {
+                "value": "dhanyavaad",
+                "synonyms": [
+                  "dhanyavad"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "kripya"
+              }
+            },
+            {
+              "name": {
+                "value": "maaf kijiye",
+                "synonyms": [
+                  "maf kijiye"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "haan",
+                "synonyms": [
+                  "han"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "nahi"
+              }
+            },
+            {
+              "name": {
+                "value": "theek hai",
+                "synonyms": [
+                  "thik hai"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "achha"
+              }
+            },
+            {
+              "name": {
+                "value": "chalo"
+              }
+            },
+            {
+              "name": {
+                "value": "ruko"
+              }
+            },
+            {
+              "name": {
+                "value": "aao",
+                "synonyms": [
+                  "ao"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "jaao",
+                "synonyms": [
+                  "jao"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "dekho"
+              }
+            },
+            {
+              "name": {
+                "value": "suno"
+              }
+            },
+            {
+              "name": {
+                "value": "bolo"
+              }
+            },
+            {
+              "name": {
+                "value": "baitho"
+              }
+            },
+            {
+              "name": {
+                "value": "utho"
+              }
+            },
+            {
+              "name": {
+                "value": "swagat"
+              }
+            },
+            {
+              "name": {
+                "value": "shubh prabhat"
+              }
+            },
+            {
+              "name": {
+                "value": "main"
+              }
+            },
+            {
+              "name": {
+                "value": "tum"
+              }
+            },
+            {
+              "name": {
+                "value": "aap",
+                "synonyms": [
+                  "ap"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "tu"
+              }
+            },
+            {
+              "name": {
+                "value": "hum"
+              }
+            },
+            {
+              "name": {
+                "value": "woh"
+              }
+            },
+            {
+              "name": {
+                "value": "yeh"
+              }
+            },
+            {
+              "name": {
+                "value": "mera"
+              }
+            },
+            {
+              "name": {
+                "value": "tera"
+              }
+            },
+            {
+              "name": {
+                "value": "tumhara"
+              }
+            },
+            {
+              "name": {
+                "value": "aapka",
+                "synonyms": [
+                  "apka"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "hamara"
+              }
+            },
+            {
+              "name": {
+                "value": "uska"
+              }
+            },
+            {
+              "name": {
+                "value": "iska"
+              }
+            },
+            {
+              "name": {
+                "value": "unka"
+              }
+            },
+            {
+              "name": {
+                "value": "inka"
+              }
+            },
+            {
+              "name": {
+                "value": "koi"
+              }
+            },
+            {
+              "name": {
+                "value": "kuch"
+              }
+            },
+            {
+              "name": {
+                "value": "sab"
+              }
+            },
+            {
+              "name": {
+                "value": "khud"
+              }
+            },
+            {
+              "name": {
+                "value": "ek"
+              }
+            },
+            {
+              "name": {
+                "value": "do"
+              }
+            },
+            {
+              "name": {
+                "value": "teen",
+                "synonyms": [
+                  "tin"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "chaar",
+                "synonyms": [
+                  "char"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "paanch",
+                "synonyms": [
+                  "panch"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "chhah"
+              }
+            },
+            {
+              "name": {
+                "value": "saat",
+                "synonyms": [
+                  "sat"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "aath",
+                "synonyms": [
+                  "ath"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "nau"
+              }
+            },
+            {
+              "name": {
+                "value": "das"
+              }
+            },
+            {
+              "name": {
+                "value": "gyarah"
+              }
+            },
+            {
+              "name": {
+                "value": "baarah",
+                "synonyms": [
+                  "barah"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "terah"
+              }
+            },
+            {
+              "name": {
+                "value": "chaudah"
+              }
+            },
+            {
+              "name": {
+                "value": "pandrah"
+              }
+            },
+            {
+              "name": {
+                "value": "solah"
+              }
+            },
+            {
+              "name": {
+                "value": "satrah"
+              }
+            },
+            {
+              "name": {
+                "value": "atharah"
+              }
+            },
+            {
+              "name": {
+                "value": "unnees",
+                "synonyms": [
+                  "unnis"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "bees",
+                "synonyms": [
+                  "bis"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "karna"
+              }
+            },
+            {
+              "name": {
+                "value": "hona"
+              }
+            },
+            {
+              "name": {
+                "value": "jaana",
+                "synonyms": [
+                  "jana"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "aana",
+                "synonyms": [
+                  "ana"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "khaana",
+                "synonyms": [
+                  "khana"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "peena",
+                "synonyms": [
+                  "pina"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "sona"
+              }
+            },
+            {
+              "name": {
+                "value": "jaagna",
+                "synonyms": [
+                  "jagna"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "dekhna"
+              }
+            },
+            {
+              "name": {
+                "value": "sunna"
+              }
+            },
+            {
+              "name": {
+                "value": "bolna"
+              }
+            },
+            {
+              "name": {
+                "value": "padhna"
+              }
+            },
+            {
+              "name": {
+                "value": "likhna"
+              }
+            },
+            {
+              "name": {
+                "value": "khelna"
+              }
+            },
+            {
+              "name": {
+                "value": "daudna"
+              }
+            },
+            {
+              "name": {
+                "value": "chalna"
+              }
+            },
+            {
+              "name": {
+                "value": "lena"
+              }
+            },
+            {
+              "name": {
+                "value": "dena"
+              }
+            },
+            {
+              "name": {
+                "value": "rakhna"
+              }
+            },
+            {
+              "name": {
+                "value": "milna"
+              }
+            },
+            {
+              "name": {
+                "value": "kya"
+              }
+            },
+            {
+              "name": {
+                "value": "kaun"
+              }
+            },
+            {
+              "name": {
+                "value": "kahan"
+              }
+            },
+            {
+              "name": {
+                "value": "kab"
+              }
+            },
+            {
+              "name": {
+                "value": "kyun"
+              }
+            },
+            {
+              "name": {
+                "value": "kaise"
+              }
+            },
+            {
+              "name": {
+                "value": "kitna"
+              }
+            },
+            {
+              "name": {
+                "value": "kaunsa"
+              }
+            },
+            {
+              "name": {
+                "value": "aur"
+              }
+            },
+            {
+              "name": {
+                "value": "ya"
+              }
+            },
+            {
+              "name": {
+                "value": "lekin"
+              }
+            },
+            {
+              "name": {
+                "value": "par"
+              }
+            },
+            {
+              "name": {
+                "value": "mein"
+              }
+            },
+            {
+              "name": {
+                "value": "se"
+              }
+            },
+            {
+              "name": {
+                "value": "ko"
+              }
+            },
+            {
+              "name": {
+                "value": "ka"
+              }
+            },
+            {
+              "name": {
+                "value": "ki"
+              }
+            },
+            {
+              "name": {
+                "value": "ke"
+              }
+            },
+            {
+              "name": {
+                "value": "ke paas",
+                "synonyms": [
+                  "ke pas"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "ke saath",
+                "synonyms": [
+                  "ke sath"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "bada"
+              }
+            },
+            {
+              "name": {
+                "value": "chhota"
+              }
+            },
+            {
+              "name": {
+                "value": "naya"
+              }
+            },
+            {
+              "name": {
+                "value": "purana"
+              }
+            },
+            {
+              "name": {
+                "value": "garam"
+              }
+            },
+            {
+              "name": {
+                "value": "thanda"
+              }
+            },
+            {
+              "name": {
+                "value": "meetha",
+                "synonyms": [
+                  "mitha"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "khatta"
+              }
+            },
+            {
+              "name": {
+                "value": "saaf",
+                "synonyms": [
+                  "saf"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "ganda"
+              }
+            },
+            {
+              "name": {
+                "value": "khush"
+              }
+            },
+            {
+              "name": {
+                "value": "udaas",
+                "synonyms": [
+                  "udas"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "aasaan",
+                "synonyms": [
+                  "asan"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "mushkil"
+              }
+            },
+            {
+              "name": {
+                "value": "tez"
+              }
+            },
+            {
+              "name": {
+                "value": "dheere",
+                "synonyms": [
+                  "dhire"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "lamba"
+              }
+            },
+            {
+              "name": {
+                "value": "naata",
+                "synonyms": [
+                  "nata"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "sahi"
+              }
+            },
+            {
+              "name": {
+                "value": "galat"
+              }
+            },
+            {
+              "name": {
+                "value": "maa",
+                "synonyms": [
+                  "ma"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "pita"
+              }
+            },
+            {
+              "name": {
+                "value": "bhai"
+              }
+            },
+            {
+              "name": {
+                "value": "behen"
+              }
+            },
+            {
+              "name": {
+                "value": "dada"
+              }
+            },
+            {
+              "name": {
+                "value": "dadi"
+              }
+            },
+            {
+              "name": {
+                "value": "nana"
+              }
+            },
+            {
+              "name": {
+                "value": "nani"
+              }
+            },
+            {
+              "name": {
+                "value": "chacha"
+              }
+            },
+            {
+              "name": {
+                "value": "chachi"
+              }
+            },
+            {
+              "name": {
+                "value": "mama"
+              }
+            },
+            {
+              "name": {
+                "value": "mami"
+              }
+            },
+            {
+              "name": {
+                "value": "dost"
+              }
+            },
+            {
+              "name": {
+                "value": "shikshak"
+              }
+            },
+            {
+              "name": {
+                "value": "baccha"
+              }
+            },
+            {
+              "name": {
+                "value": "ladka"
+              }
+            },
+            {
+              "name": {
+                "value": "ladki"
+              }
+            },
+            {
+              "name": {
+                "value": "aadmi",
+                "synonyms": [
+                  "admi"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "aurat"
+              }
+            },
+            {
+              "name": {
+                "value": "parivaar",
+                "synonyms": [
+                  "parivar"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "ghar"
+              }
+            },
+            {
+              "name": {
+                "value": "kamra"
+              }
+            },
+            {
+              "name": {
+                "value": "darwaza"
+              }
+            },
+            {
+              "name": {
+                "value": "khidki"
+              }
+            },
+            {
+              "name": {
+                "value": "chhat"
+              }
+            },
+            {
+              "name": {
+                "value": "deewar",
+                "synonyms": [
+                  "diwar"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "farsh"
+              }
+            },
+            {
+              "name": {
+                "value": "seedhi",
+                "synonyms": [
+                  "sidhi"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "rasoi"
+              }
+            },
+            {
+              "name": {
+                "value": "snanghar"
+              }
+            },
+            {
+              "name": {
+                "value": "bageecha",
+                "synonyms": [
+                  "bagicha"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "bistar"
+              }
+            },
+            {
+              "name": {
+                "value": "kursi"
+              }
+            },
+            {
+              "name": {
+                "value": "mez"
+              }
+            },
+            {
+              "name": {
+                "value": "pankha"
+              }
+            },
+            {
+              "name": {
+                "value": "batti"
+              }
+            },
+            {
+              "name": {
+                "value": "darpan"
+              }
+            },
+            {
+              "name": {
+                "value": "taala",
+                "synonyms": [
+                  "tala"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "chaabi",
+                "synonyms": [
+                  "chabi"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "ghadi"
+              }
+            },
+            {
+              "name": {
+                "value": "paani",
+                "synonyms": [
+                  "pani"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "doodh",
+                "synonyms": [
+                  "dudh"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "chaawal",
+                "synonyms": [
+                  "chawal"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "roti"
+              }
+            },
+            {
+              "name": {
+                "value": "daal",
+                "synonyms": [
+                  "dal"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "sabzi"
+              }
+            },
+            {
+              "name": {
+                "value": "phal"
+              }
+            },
+            {
+              "name": {
+                "value": "seb"
+              }
+            },
+            {
+              "name": {
+                "value": "kela"
+              }
+            },
+            {
+              "name": {
+                "value": "aam",
+                "synonyms": [
+                  "am"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "santra"
+              }
+            },
+            {
+              "name": {
+                "value": "cheeni",
+                "synonyms": [
+                  "chini"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "namak"
+              }
+            },
+            {
+              "name": {
+                "value": "tel"
+              }
+            },
+            {
+              "name": {
+                "value": "ghee",
+                "synonyms": [
+                  "ghi"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "chai"
+              }
+            },
+            {
+              "name": {
+                "value": "bhojan"
+              }
+            },
+            {
+              "name": {
+                "value": "naashta",
+                "synonyms": [
+                  "nashta"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "chammach"
+              }
+            },
+            {
+              "name": {
+                "value": "thali"
+              }
+            },
+            {
+              "name": {
+                "value": "sir"
+              }
+            },
+            {
+              "name": {
+                "value": "baal",
+                "synonyms": [
+                  "bal"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "aankh",
+                "synonyms": [
+                  "ankh"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "kaan",
+                "synonyms": [
+                  "kan"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "naak",
+                "synonyms": [
+                  "nak"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "munh"
+              }
+            },
+            {
+              "name": {
+                "value": "daant",
+                "synonyms": [
+                  "dant"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "jeebh",
+                "synonyms": [
+                  "jibh"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "gardan"
+              }
+            },
+            {
+              "name": {
+                "value": "kandha"
+              }
+            },
+            {
+              "name": {
+                "value": "haath",
+                "synonyms": [
+                  "hath"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "ungli"
+              }
+            },
+            {
+              "name": {
+                "value": "pet"
+              }
+            },
+            {
+              "name": {
+                "value": "peeth",
+                "synonyms": [
+                  "pith"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "pair"
+              }
+            },
+            {
+              "name": {
+                "value": "ghutna"
+              }
+            },
+            {
+              "name": {
+                "value": "chehra"
+              }
+            },
+            {
+              "name": {
+                "value": "dil"
+              }
+            },
+            {
+              "name": {
+                "value": "twacha"
+              }
+            },
+            {
+              "name": {
+                "value": "haddi"
+              }
+            },
+            {
+              "name": {
+                "value": "laal",
+                "synonyms": [
+                  "lal"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "neela",
+                "synonyms": [
+                  "nila"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "peela",
+                "synonyms": [
+                  "pila"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "hara"
+              }
+            },
+            {
+              "name": {
+                "value": "kaala",
+                "synonyms": [
+                  "kala"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "safed"
+              }
+            },
+            {
+              "name": {
+                "value": "bhura"
+              }
+            },
+            {
+              "name": {
+                "value": "gulabi"
+              }
+            },
+            {
+              "name": {
+                "value": "narangi"
+              }
+            },
+            {
+              "name": {
+                "value": "baingani"
+              }
+            },
+            {
+              "name": {
+                "value": "kapda"
+              }
+            },
+            {
+              "name": {
+                "value": "kameez",
+                "synonyms": [
+                  "kamiz"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "pant"
+              }
+            },
+            {
+              "name": {
+                "value": "sadi"
+              }
+            },
+            {
+              "name": {
+                "value": "joota",
+                "synonyms": [
+                  "juta"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "moja"
+              }
+            },
+            {
+              "name": {
+                "value": "topi"
+              }
+            },
+            {
+              "name": {
+                "value": "jeb"
+              }
+            },
+            {
+              "name": {
+                "value": "chashma"
+              }
+            },
+            {
+              "name": {
+                "value": "rumaal",
+                "synonyms": [
+                  "rumal"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "dhona"
+              }
+            },
+            {
+              "name": {
+                "value": "nahaana",
+                "synonyms": [
+                  "nahana"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "pehenna"
+              }
+            },
+            {
+              "name": {
+                "value": "utaarna",
+                "synonyms": [
+                  "utarna"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "kholna"
+              }
+            },
+            {
+              "name": {
+                "value": "band karna"
+              }
+            },
+            {
+              "name": {
+                "value": "pakadna"
+              }
+            },
+            {
+              "name": {
+                "value": "chhodna"
+              }
+            },
+            {
+              "name": {
+                "value": "baantna",
+                "synonyms": [
+                  "bantna"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "khareedna",
+                "synonyms": [
+                  "kharidna"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "bechna"
+              }
+            },
+            {
+              "name": {
+                "value": "banana"
+              }
+            },
+            {
+              "name": {
+                "value": "saaf karna",
+                "synonyms": [
+                  "saf karna"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "rona"
+              }
+            },
+            {
+              "name": {
+                "value": "hansna"
+              }
+            },
+            {
+              "name": {
+                "value": "seekhna",
+                "synonyms": [
+                  "sikhna"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "sikhaana",
+                "synonyms": [
+                  "sikhana"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "samajhna"
+              }
+            },
+            {
+              "name": {
+                "value": "bhoolna",
+                "synonyms": [
+                  "bhulna"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "bulana"
+              }
+            },
+            {
+              "name": {
+                "value": "school",
+                "synonyms": [
+                  "schul"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "kaksha"
+              }
+            },
+            {
+              "name": {
+                "value": "kitaab",
+                "synonyms": [
+                  "kitab"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "copy"
+              }
+            },
+            {
+              "name": {
+                "value": "kalam"
+              }
+            },
+            {
+              "name": {
+                "value": "pencil"
+              }
+            },
+            {
+              "name": {
+                "value": "rabar"
+              }
+            },
+            {
+              "name": {
+                "value": "basta"
+              }
+            },
+            {
+              "name": {
+                "value": "shyaampatt",
+                "synonyms": [
+                  "shyampatt"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "paath",
+                "synonyms": [
+                  "path"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "prashna"
+              }
+            },
+            {
+              "name": {
+                "value": "uttar"
+              }
+            },
+            {
+              "name": {
+                "value": "pariksha"
+              }
+            },
+            {
+              "name": {
+                "value": "ank"
+              }
+            },
+            {
+              "name": {
+                "value": "kahani"
+              }
+            },
+            {
+              "name": {
+                "value": "kavita"
+              }
+            },
+            {
+              "name": {
+                "value": "shabd"
+              }
+            },
+            {
+              "name": {
+                "value": "akshar"
+              }
+            },
+            {
+              "name": {
+                "value": "chitra"
+              }
+            },
+            {
+              "name": {
+                "value": "khel"
+              }
+            },
+            {
+              "name": {
+                "value": "sooraj",
+                "synonyms": [
+                  "suraj"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "chaand",
+                "synonyms": [
+                  "chand"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "taara",
+                "synonyms": [
+                  "tara"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "aasman",
+                "synonyms": [
+                  "asman"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "baadal",
+                "synonyms": [
+                  "badal"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "baarish",
+                "synonyms": [
+                  "barish"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "hawa"
+              }
+            },
+            {
+              "name": {
+                "value": "bijli"
+              }
+            },
+            {
+              "name": {
+                "value": "dhoop",
+                "synonyms": [
+                  "dhup"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "sardi"
+              }
+            },
+            {
+              "name": {
+                "value": "garmi"
+              }
+            },
+            {
+              "name": {
+                "value": "barf"
+              }
+            },
+            {
+              "name": {
+                "value": "patthar"
+              }
+            },
+            {
+              "name": {
+                "value": "mitti"
+              }
+            },
+            {
+              "name": {
+                "value": "ret"
+              }
+            },
+            {
+              "name": {
+                "value": "nadi"
+              }
+            },
+            {
+              "name": {
+                "value": "samudra"
+              }
+            },
+            {
+              "name": {
+                "value": "pahaad",
+                "synonyms": [
+                  "pahad"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "ped"
+              }
+            },
+            {
+              "name": {
+                "value": "phool",
+                "synonyms": [
+                  "phul"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "kutta"
+              }
+            },
+            {
+              "name": {
+                "value": "billi"
+              }
+            },
+            {
+              "name": {
+                "value": "gaay",
+                "synonyms": [
+                  "gay"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "bhains"
+              }
+            },
+            {
+              "name": {
+                "value": "ghoda"
+              }
+            },
+            {
+              "name": {
+                "value": "haathi",
+                "synonyms": [
+                  "hathi"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "sher"
+              }
+            },
+            {
+              "name": {
+                "value": "baagh",
+                "synonyms": [
+                  "bagh"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "bandar"
+              }
+            },
+            {
+              "name": {
+                "value": "bhalu"
+              }
+            },
+            {
+              "name": {
+                "value": "hiran"
+              }
+            },
+            {
+              "name": {
+                "value": "khargosh"
+              }
+            },
+            {
+              "name": {
+                "value": "chuha"
+              }
+            },
+            {
+              "name": {
+                "value": "bakri"
+              }
+            },
+            {
+              "name": {
+                "value": "bhed"
+              }
+            },
+            {
+              "name": {
+                "value": "machhli"
+              }
+            },
+            {
+              "name": {
+                "value": "saanp",
+                "synonyms": [
+                  "sanp"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "pakshi"
+              }
+            },
+            {
+              "name": {
+                "value": "tota"
+              }
+            },
+            {
+              "name": {
+                "value": "mor"
+              }
+            },
+            {
+              "name": {
+                "value": "aaj",
+                "synonyms": [
+                  "aj"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "kal"
+              }
+            },
+            {
+              "name": {
+                "value": "parson"
+              }
+            },
+            {
+              "name": {
+                "value": "subah"
+              }
+            },
+            {
+              "name": {
+                "value": "dopahar"
+              }
+            },
+            {
+              "name": {
+                "value": "shaam",
+                "synonyms": [
+                  "sham"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "raat",
+                "synonyms": [
+                  "rat"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "din"
+              }
+            },
+            {
+              "name": {
+                "value": "mahina"
+              }
+            },
+            {
+              "name": {
+                "value": "saal",
+                "synonyms": [
+                  "sal"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "samay"
+              }
+            },
+            {
+              "name": {
+                "value": "ghanta"
+              }
+            },
+            {
+              "name": {
+                "value": "minute"
+              }
+            },
+            {
+              "name": {
+                "value": "somwaar",
+                "synonyms": [
+                  "somwar"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "mangalwaar",
+                "synonyms": [
+                  "mangalwar"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "budhwaar",
+                "synonyms": [
+                  "budhwar"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "guruwaar",
+                "synonyms": [
+                  "guruwar"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "shukrwaar",
+                "synonyms": [
+                  "shukrwar"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "shaniwaar",
+                "synonyms": [
+                  "shaniwar"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "raviwaar",
+                "synonyms": [
+                  "raviwar"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "shahar"
+              }
+            },
+            {
+              "name": {
+                "value": "gaanv",
+                "synonyms": [
+                  "ganv"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "sadak"
+              }
+            },
+            {
+              "name": {
+                "value": "bazaar",
+                "synonyms": [
+                  "bazar"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "dukaan",
+                "synonyms": [
+                  "dukan"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "aspatal"
+              }
+            },
+            {
+              "name": {
+                "value": "daakghar",
+                "synonyms": [
+                  "dakghar"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "mandir"
+              }
+            },
+            {
+              "name": {
+                "value": "park"
+              }
+            },
+            {
+              "name": {
+                "value": "station"
+              }
+            },
+            {
+              "name": {
+                "value": "pul"
+              }
+            },
+            {
+              "name": {
+                "value": "gaadi",
+                "synonyms": [
+                  "gadi"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "bus"
+              }
+            },
+            {
+              "name": {
+                "value": "railgaadi",
+                "synonyms": [
+                  "railgadi"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "hawaijahaaz",
+                "synonyms": [
+                  "hawaijahaz"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "naav",
+                "synonyms": [
+                  "nav"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "cycle"
+              }
+            },
+            {
+              "name": {
+                "value": "yatra"
+              }
+            },
+            {
+              "name": {
+                "value": "rasta"
+              }
+            },
+            {
+              "name": {
+                "value": "manzil"
+              }
+            },
+            {
+              "name": {
+                "value": "koodna",
+                "synonyms": [
+                  "kudna"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "uchhalna"
+              }
+            },
+            {
+              "name": {
+                "value": "tairna"
+              }
+            },
+            {
+              "name": {
+                "value": "udna"
+              }
+            },
+            {
+              "name": {
+                "value": "chadhna"
+              }
+            },
+            {
+              "name": {
+                "value": "utarna"
+              }
+            },
+            {
+              "name": {
+                "value": "girna"
+              }
+            },
+            {
+              "name": {
+                "value": "bhaagna",
+                "synonyms": [
+                  "bhagna"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "rukna"
+              }
+            },
+            {
+              "name": {
+                "value": "ghoomna",
+                "synonyms": [
+                  "ghumna"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "mudna"
+              }
+            },
+            {
+              "name": {
+                "value": "khinchna"
+              }
+            },
+            {
+              "name": {
+                "value": "dhakelna"
+              }
+            },
+            {
+              "name": {
+                "value": "phenkna"
+              }
+            },
+            {
+              "name": {
+                "value": "chhupna"
+              }
+            },
+            {
+              "name": {
+                "value": "dhoondhna",
+                "synonyms": [
+                  "dhundhna"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "pahunchna"
+              }
+            },
+            {
+              "name": {
+                "value": "lautna"
+              }
+            },
+            {
+              "name": {
+                "value": "paar karna",
+                "synonyms": [
+                  "par karna"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "uthana"
+              }
+            },
+            {
+              "name": {
+                "value": "mota"
+              }
+            },
+            {
+              "name": {
+                "value": "patla"
+              }
+            },
+            {
+              "name": {
+                "value": "bhaari",
+                "synonyms": [
+                  "bhari"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "halka"
+              }
+            },
+            {
+              "name": {
+                "value": "ooncha",
+                "synonyms": [
+                  "uncha"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "neecha",
+                "synonyms": [
+                  "nicha"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "gehra"
+              }
+            },
+            {
+              "name": {
+                "value": "khali"
+              }
+            },
+            {
+              "name": {
+                "value": "bhara"
+              }
+            },
+            {
+              "name": {
+                "value": "geela",
+                "synonyms": [
+                  "gila"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "sookha",
+                "synonyms": [
+                  "sukha"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "sakht"
+              }
+            },
+            {
+              "name": {
+                "value": "naram"
+              }
+            },
+            {
+              "name": {
+                "value": "chauda"
+              }
+            },
+            {
+              "name": {
+                "value": "sakra"
+              }
+            },
+            {
+              "name": {
+                "value": "seedha",
+                "synonyms": [
+                  "sidha"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "tedha"
+              }
+            },
+            {
+              "name": {
+                "value": "kam"
+              }
+            },
+            {
+              "name": {
+                "value": "zyada"
+              }
+            },
+            {
+              "name": {
+                "value": "poora",
+                "synonyms": [
+                  "pura"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "pyaar",
+                "synonyms": [
+                  "pyar"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "gussa"
+              }
+            },
+            {
+              "name": {
+                "value": "darr"
+              }
+            },
+            {
+              "name": {
+                "value": "hairaani",
+                "synonyms": [
+                  "hairani"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "sharm"
+              }
+            },
+            {
+              "name": {
+                "value": "thakaan",
+                "synonyms": [
+                  "thakan"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "bhookh",
+                "synonyms": [
+                  "bhukh"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "pyaas",
+                "synonyms": [
+                  "pyas"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "dard"
+              }
+            },
+            {
+              "name": {
+                "value": "himmat"
+              }
+            },
+            {
+              "name": {
+                "value": "imaandaar",
+                "synonyms": [
+                  "imandar"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "chatur"
+              }
+            },
+            {
+              "name": {
+                "value": "mehnati"
+              }
+            },
+            {
+              "name": {
+                "value": "aalsi",
+                "synonyms": [
+                  "alsi"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "dayalu"
+              }
+            },
+            {
+              "name": {
+                "value": "shaant",
+                "synonyms": [
+                  "shant"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "chanchal"
+              }
+            },
+            {
+              "name": {
+                "value": "majedaar",
+                "synonyms": [
+                  "majedar"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "ajeeb",
+                "synonyms": [
+                  "ajib"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "khaas",
+                "synonyms": [
+                  "khas"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "oopar",
+                "synonyms": [
+                  "upar"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "neeche",
+                "synonyms": [
+                  "niche"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "andar"
+              }
+            },
+            {
+              "name": {
+                "value": "baahar",
+                "synonyms": [
+                  "bahar"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "aage",
+                "synonyms": [
+                  "age"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "peeche",
+                "synonyms": [
+                  "piche"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "daayen",
+                "synonyms": [
+                  "dayen"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "baayen",
+                "synonyms": [
+                  "bayen"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "beech",
+                "synonyms": [
+                  "bich"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "paas",
+                "synonyms": [
+                  "pas"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "door",
+                "synonyms": [
+                  "dur"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "saamne",
+                "synonyms": [
+                  "samne"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "chaaron-or",
+                "synonyms": [
+                  "charon-or"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "uttar"
+              }
+            },
+            {
+              "name": {
+                "value": "dakshin"
+              }
+            },
+            {
+              "name": {
+                "value": "poorva",
+                "synonyms": [
+                  "purva"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "pashchim"
+              }
+            },
+            {
+              "name": {
+                "value": "kona"
+              }
+            },
+            {
+              "name": {
+                "value": "kinara"
+              }
+            },
+            {
+              "name": {
+                "value": "madhya"
+              }
+            },
+            {
+              "name": {
+                "value": "tees",
+                "synonyms": [
+                  "tis"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "chaalis",
+                "synonyms": [
+                  "chalis"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "pachaas",
+                "synonyms": [
+                  "pachas"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "saath",
+                "synonyms": [
+                  "sath"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "sattar"
+              }
+            },
+            {
+              "name": {
+                "value": "assi"
+              }
+            },
+            {
+              "name": {
+                "value": "nabbe"
+              }
+            },
+            {
+              "name": {
+                "value": "sau"
+              }
+            },
+            {
+              "name": {
+                "value": "hazaar",
+                "synonyms": [
+                  "hazar"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "laakh",
+                "synonyms": [
+                  "lakh"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "aadha",
+                "synonyms": [
+                  "adha"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "chauthai"
+              }
+            },
+            {
+              "name": {
+                "value": "pehla"
+              }
+            },
+            {
+              "name": {
+                "value": "doosra",
+                "synonyms": [
+                  "dusra"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "teesra",
+                "synonyms": [
+                  "tisra"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "aakhiri",
+                "synonyms": [
+                  "akhiri"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "kai"
+              }
+            },
+            {
+              "name": {
+                "value": "thoda"
+              }
+            },
+            {
+              "name": {
+                "value": "bahut"
+              }
+            },
+            {
+              "name": {
+                "value": "lagbhag"
+              }
+            },
+            {
+              "name": {
+                "value": "kyunki"
+              }
+            },
+            {
+              "name": {
+                "value": "isliye"
+              }
+            },
+            {
+              "name": {
+                "value": "agar"
+              }
+            },
+            {
+              "name": {
+                "value": "toh"
+              }
+            },
+            {
+              "name": {
+                "value": "jab"
+              }
+            },
+            {
+              "name": {
+                "value": "tab"
+              }
+            },
+            {
+              "name": {
+                "value": "phir"
+              }
+            },
+            {
+              "name": {
+                "value": "abhi"
+              }
+            },
+            {
+              "name": {
+                "value": "hamesha"
+              }
+            },
+            {
+              "name": {
+                "value": "kabhi"
+              }
+            },
+            {
+              "name": {
+                "value": "aksar"
+              }
+            },
+            {
+              "name": {
+                "value": "shayad"
+              }
+            },
+            {
+              "name": {
+                "value": "zaroor",
+                "synonyms": [
+                  "zarur"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "bilkul"
+              }
+            },
+            {
+              "name": {
+                "value": "turant"
+              }
+            },
+            {
+              "name": {
+                "value": "aakhir",
+                "synonyms": [
+                  "akhir"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "waise"
+              }
+            },
+            {
+              "name": {
+                "value": "milkar"
+              }
+            },
+            {
+              "name": {
+                "value": "alag"
+              }
+            },
+            {
+              "name": {
+                "value": "jaisa"
+              }
+            },
+            {
+              "name": {
+                "value": "sochna"
+              }
+            },
+            {
+              "name": {
+                "value": "maanna",
+                "synonyms": [
+                  "manna"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "jaanna",
+                "synonyms": [
+                  "janna"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "pehchaanna",
+                "synonyms": [
+                  "pehchanna"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "yaad karna",
+                "synonyms": [
+                  "yad karna"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "badalna"
+              }
+            },
+            {
+              "name": {
+                "value": "badhna"
+              }
+            },
+            {
+              "name": {
+                "value": "ghatna"
+              }
+            },
+            {
+              "name": {
+                "value": "jeetna",
+                "synonyms": [
+                  "jitna"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "haarna",
+                "synonyms": [
+                  "harna"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "ladna"
+              }
+            },
+            {
+              "name": {
+                "value": "bachana"
+              }
+            },
+            {
+              "name": {
+                "value": "madad karna"
+              }
+            },
+            {
+              "name": {
+                "value": "koshish karna"
+              }
+            },
+            {
+              "name": {
+                "value": "chahna"
+              }
+            },
+            {
+              "name": {
+                "value": "pasand karna"
+              }
+            },
+            {
+              "name": {
+                "value": "nafrat karna"
+              }
+            },
+            {
+              "name": {
+                "value": "maangna",
+                "synonyms": [
+                  "mangna"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "chunna"
+              }
+            },
+            {
+              "name": {
+                "value": "sujhaana",
+                "synonyms": [
+                  "sujhana"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "khazana"
+              }
+            },
+            {
+              "name": {
+                "value": "gufa"
+              }
+            },
+            {
+              "name": {
+                "value": "jaadoo",
+                "synonyms": [
+                  "jaadu",
+                  "jadoo"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "raaja",
+                "synonyms": [
+                  "raja"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "raani",
+                "synonyms": [
+                  "rani"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "killa"
+              }
+            },
+            {
+              "name": {
+                "value": "talwaar",
+                "synonyms": [
+                  "talwar"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "dhaal",
+                "synonyms": [
+                  "dhal"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "raakshas",
+                "synonyms": [
+                  "rakshas"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "pari"
+              }
+            },
+            {
+              "name": {
+                "value": "naksha"
+              }
+            },
+            {
+              "name": {
+                "value": "shikaar",
+                "synonyms": [
+                  "shikar"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "rahasya"
+              }
+            },
+            {
+              "name": {
+                "value": "khatra"
+              }
+            },
+            {
+              "name": {
+                "value": "suraksha"
+              }
+            },
+            {
+              "name": {
+                "value": "vijay"
+              }
+            },
+            {
+              "name": {
+                "value": "saahas",
+                "synonyms": [
+                  "sahas"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "kalpana"
+              }
+            },
+            {
+              "name": {
+                "value": "sapna"
+              }
+            },
+            {
+              "name": {
+                "value": "shakti"
+              }
+            },
+            {
+              "name": {
+                "value": "teekha",
+                "synonyms": [
+                  "tikha"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "namkeen",
+                "synonyms": [
+                  "namkin"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "kasaila"
+              }
+            },
+            {
+              "name": {
+                "value": "kadwa"
+              }
+            },
+            {
+              "name": {
+                "value": "swaadisht",
+                "synonyms": [
+                  "swadisht"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "chikna"
+              }
+            },
+            {
+              "name": {
+                "value": "khurdura"
+              }
+            },
+            {
+              "name": {
+                "value": "chamkeela",
+                "synonyms": [
+                  "chamkila"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "dhundhla"
+              }
+            },
+            {
+              "name": {
+                "value": "andhera"
+              }
+            },
+            {
+              "name": {
+                "value": "roshni"
+              }
+            },
+            {
+              "name": {
+                "value": "awaaz",
+                "synonyms": [
+                  "awaz"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "khamoshi"
+              }
+            },
+            {
+              "name": {
+                "value": "sugandh"
+              }
+            },
+            {
+              "name": {
+                "value": "badboo",
+                "synonyms": [
+                  "badbu"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "bhaap",
+                "synonyms": [
+                  "bhap"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "aag",
+                "synonyms": [
+                  "ag"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "dhuan"
+              }
+            },
+            {
+              "name": {
+                "value": "kachha"
+              }
+            },
+            {
+              "name": {
+                "value": "pakka"
+              }
+            },
+            {
+              "name": {
+                "value": "kaatna",
+                "synonyms": [
+                  "katna"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "jodna"
+              }
+            },
+            {
+              "name": {
+                "value": "todna"
+              }
+            },
+            {
+              "name": {
+                "value": "modna"
+              }
+            },
+            {
+              "name": {
+                "value": "maapna",
+                "synonyms": [
+                  "mapna"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "ginna"
+              }
+            },
+            {
+              "name": {
+                "value": "tolna"
+              }
+            },
+            {
+              "name": {
+                "value": "pakana"
+              }
+            },
+            {
+              "name": {
+                "value": "bharna"
+              }
+            },
+            {
+              "name": {
+                "value": "chhaanna",
+                "synonyms": [
+                  "chhanna"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "suljhana"
+              }
+            },
+            {
+              "name": {
+                "value": "samjhana"
+              }
+            },
+            {
+              "name": {
+                "value": "batana"
+              }
+            },
+            {
+              "name": {
+                "value": "poochna",
+                "synonyms": [
+                  "puchna"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "jawaab dena",
+                "synonyms": [
+                  "jawab dena"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "vaada karna",
+                "synonyms": [
+                  "vada karna"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "vishwaas karna",
+                "synonyms": [
+                  "vishwas karna"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "sambhaalna",
+                "synonyms": [
+                  "sambhalna"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "chhoona",
+                "synonyms": [
+                  "chhuna"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "rokna"
+              }
+            },
+            {
+              "name": {
+                "value": "swarna"
+              }
+            },
+            {
+              "name": {
+                "value": "chaandi",
+                "synonyms": [
+                  "chandi"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "loha"
+              }
+            },
+            {
+              "name": {
+                "value": "lakdi"
+              }
+            },
+            {
+              "name": {
+                "value": "kaanch",
+                "synonyms": [
+                  "kanch"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "kaagaz",
+                "synonyms": [
+                  "kagaz"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "rassi"
+              }
+            },
+            {
+              "name": {
+                "value": "chaakoo",
+                "synonyms": [
+                  "chaaku",
+                  "chakoo"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "kainchi"
+              }
+            },
+            {
+              "name": {
+                "value": "bartan"
+              }
+            },
+            {
+              "name": {
+                "value": "chaadar",
+                "synonyms": [
+                  "chadar"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "takiya"
+              }
+            },
+            {
+              "name": {
+                "value": "kambal"
+              }
+            },
+            {
+              "name": {
+                "value": "chhata"
+              }
+            },
+            {
+              "name": {
+                "value": "balti"
+              }
+            },
+            {
+              "name": {
+                "value": "saabun",
+                "synonyms": [
+                  "sabun"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "tauliya"
+              }
+            },
+            {
+              "name": {
+                "value": "gubbara"
+              }
+            },
+            {
+              "name": {
+                "value": "patang"
+              }
+            },
+            {
+              "name": {
+                "value": "khilauna"
+              }
+            },
+            {
+              "name": {
+                "value": "shabash"
+              }
+            },
+            {
+              "name": {
+                "value": "waah",
+                "synonyms": [
+                  "wah"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "arrey"
+              }
+            },
+            {
+              "name": {
+                "value": "bilkul nahi"
+              }
+            },
+            {
+              "name": {
+                "value": "koi baat nahi",
+                "synonyms": [
+                  "koi bat nahi"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "khush raho"
+              }
+            },
+            {
+              "name": {
+                "value": "savdhaan",
+                "synonyms": [
+                  "savdhan"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "taiyaar",
+                "synonyms": [
+                  "taiyar"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "shuru"
+              }
+            },
+            {
+              "name": {
+                "value": "khatam"
+              }
+            },
+            {
+              "name": {
+                "value": "baad mein",
+                "synonyms": [
+                  "bad mein"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "pehle se"
+              }
+            },
+            {
+              "name": {
+                "value": "ek saath",
+                "synonyms": [
+                  "ek sath"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "dheere-dheere",
+                "synonyms": [
+                  "dhire-dhire"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "jaan-bujhkar",
+                "synonyms": [
+                  "jan-bujhkar"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "galti se"
+              }
+            },
+            {
+              "name": {
+                "value": "sach"
+              }
+            },
+            {
+              "name": {
+                "value": "jhooth",
+                "synonyms": [
+                  "jhuth"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "matlab"
+              }
+            },
+            {
+              "name": {
+                "value": "udaharan"
+              }
+            },
+            {
+              "name": {
+                "value": "paisa"
+              }
+            },
+            {
+              "name": {
+                "value": "keemat",
+                "synonyms": [
+                  "kimat"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "bimaari",
+                "synonyms": [
+                  "bimari"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "dawai"
+              }
+            },
+            {
+              "name": {
+                "value": "niyam"
+              }
+            },
+            {
+              "name": {
+                "value": "kaam",
+                "synonyms": [
+                  "kam"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "naukri"
+              }
+            },
+            {
+              "name": {
+                "value": "samachaar",
+                "synonyms": [
+                  "samachar"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "sandesh"
+              }
+            },
+            {
+              "name": {
+                "value": "patra"
+              }
+            },
+            {
+              "name": {
+                "value": "tasveer",
+                "synonyms": [
+                  "tasvir"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "sangeet",
+                "synonyms": [
+                  "sangit"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "nritya"
+              }
+            },
+            {
+              "name": {
+                "value": "tyohaar",
+                "synonyms": [
+                  "tyohar"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "chhutti"
+              }
+            },
+            {
+              "name": {
+                "value": "bheed",
+                "synonyms": [
+                  "bhid"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "kachra"
+              }
+            },
+            {
+              "name": {
+                "value": "upkaran"
+              }
+            },
+            {
+              "name": {
+                "value": "yantra"
+              }
+            },
+            {
+              "name": {
+                "value": "vigyan"
+              }
+            },
+            {
+              "name": {
+                "value": "aangan",
+                "synonyms": [
+                  "angan"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "baalkani",
+                "synonyms": [
+                  "balkani"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "almari"
+              }
+            },
+            {
+              "name": {
+                "value": "parda"
+              }
+            },
+            {
+              "name": {
+                "value": "chatai"
+              }
+            },
+            {
+              "name": {
+                "value": "gadda"
+              }
+            },
+            {
+              "name": {
+                "value": "soofa",
+                "synonyms": [
+                  "sufa"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "darwaaz-ghanti",
+                "synonyms": [
+                  "darwaz-ghanti"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "choolha",
+                "synonyms": [
+                  "chulha"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "chakki"
+              }
+            },
+            {
+              "name": {
+                "value": "koodadaan",
+                "synonyms": [
+                  "koodadan",
+                  "kudadaan"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "jhaadoo",
+                "synonyms": [
+                  "jhaadu",
+                  "jhadoo"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "pocha"
+              }
+            },
+            {
+              "name": {
+                "value": "nal"
+              }
+            },
+            {
+              "name": {
+                "value": "tanki"
+              }
+            },
+            {
+              "name": {
+                "value": "geyser"
+              }
+            },
+            {
+              "name": {
+                "value": "fridge"
+              }
+            },
+            {
+              "name": {
+                "value": "balti-basta"
+              }
+            },
+            {
+              "name": {
+                "value": "sandooq",
+                "synonyms": [
+                  "sanduq"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "talakunchi"
+              }
+            },
+            {
+              "name": {
+                "value": "haldi"
+              }
+            },
+            {
+              "name": {
+                "value": "mirch"
+              }
+            },
+            {
+              "name": {
+                "value": "pyaaz",
+                "synonyms": [
+                  "pyaz"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "lehsun"
+              }
+            },
+            {
+              "name": {
+                "value": "adrak"
+              }
+            },
+            {
+              "name": {
+                "value": "dhaniya"
+              }
+            },
+            {
+              "name": {
+                "value": "jeera",
+                "synonyms": [
+                  "jira"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "rai"
+              }
+            },
+            {
+              "name": {
+                "value": "elaichi"
+              }
+            },
+            {
+              "name": {
+                "value": "laung"
+              }
+            },
+            {
+              "name": {
+                "value": "daalcheeni",
+                "synonyms": [
+                  "daalchini",
+                  "dalcheeni"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "imli"
+              }
+            },
+            {
+              "name": {
+                "value": "nimboo",
+                "synonyms": [
+                  "nimbu"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "dahi"
+              }
+            },
+            {
+              "name": {
+                "value": "chhaachh",
+                "synonyms": [
+                  "chhachh"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "makkhan"
+              }
+            },
+            {
+              "name": {
+                "value": "paneer",
+                "synonyms": [
+                  "panir"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "shahad"
+              }
+            },
+            {
+              "name": {
+                "value": "gud"
+              }
+            },
+            {
+              "name": {
+                "value": "aata",
+                "synonyms": [
+                  "ata"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "aaloo",
+                "synonyms": [
+                  "aalu",
+                  "aloo"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "tamatar"
+              }
+            },
+            {
+              "name": {
+                "value": "bhindi"
+              }
+            },
+            {
+              "name": {
+                "value": "baingan"
+              }
+            },
+            {
+              "name": {
+                "value": "gobhi"
+              }
+            },
+            {
+              "name": {
+                "value": "pattagobhi"
+              }
+            },
+            {
+              "name": {
+                "value": "gaajar",
+                "synonyms": [
+                  "gajar"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "mooli",
+                "synonyms": [
+                  "muli"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "matar"
+              }
+            },
+            {
+              "name": {
+                "value": "palak"
+              }
+            },
+            {
+              "name": {
+                "value": "kheera",
+                "synonyms": [
+                  "khira"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "kaddu"
+              }
+            },
+            {
+              "name": {
+                "value": "angoor",
+                "synonyms": [
+                  "angur"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "tarbooz",
+                "synonyms": [
+                  "tarbuz"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "papeeta",
+                "synonyms": [
+                  "papita"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "anaar",
+                "synonyms": [
+                  "anar"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "naariyal",
+                "synonyms": [
+                  "nariyal"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "badaam",
+                "synonyms": [
+                  "badam"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "kaaju",
+                "synonyms": [
+                  "kaju"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "moongphali",
+                "synonyms": [
+                  "mungphali"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "kurta"
+              }
+            },
+            {
+              "name": {
+                "value": "paajama",
+                "synonyms": [
+                  "pajama"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "salwar"
+              }
+            },
+            {
+              "name": {
+                "value": "dupatta"
+              }
+            },
+            {
+              "name": {
+                "value": "chappal"
+              }
+            },
+            {
+              "name": {
+                "value": "sandaal",
+                "synonyms": [
+                  "sandal"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "bellt"
+              }
+            },
+            {
+              "name": {
+                "value": "dastana"
+              }
+            },
+            {
+              "name": {
+                "value": "muffler"
+              }
+            },
+            {
+              "name": {
+                "value": "anguthi"
+              }
+            },
+            {
+              "name": {
+                "value": "haar",
+                "synonyms": [
+                  "har"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "choodi",
+                "synonyms": [
+                  "chudi"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "jhumka"
+              }
+            },
+            {
+              "name": {
+                "value": "kangha"
+              }
+            },
+            {
+              "name": {
+                "value": "kaajal",
+                "synonyms": [
+                  "kajal"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "bindi"
+              }
+            },
+            {
+              "name": {
+                "value": "katora"
+              }
+            },
+            {
+              "name": {
+                "value": "gilaas",
+                "synonyms": [
+                  "gilas"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "tawa"
+              }
+            },
+            {
+              "name": {
+                "value": "kadhai"
+              }
+            },
+            {
+              "name": {
+                "value": "ikkees",
+                "synonyms": [
+                  "ikkis"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "baaees",
+                "synonyms": [
+                  "baais",
+                  "baees"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "teees",
+                "synonyms": [
+                  "ties"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "chaubees",
+                "synonyms": [
+                  "chaubis"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "pachchees",
+                "synonyms": [
+                  "pachchis"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "chhabbees",
+                "synonyms": [
+                  "chhabbis"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "sattaaees",
+                "synonyms": [
+                  "sattaais",
+                  "sattaees"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "atthaaees",
+                "synonyms": [
+                  "atthaais",
+                  "atthaees"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "unatees",
+                "synonyms": [
+                  "unatis"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "ikatees",
+                "synonyms": [
+                  "ikatis"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "battees",
+                "synonyms": [
+                  "battis"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "taintees",
+                "synonyms": [
+                  "taintis"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "chauntees",
+                "synonyms": [
+                  "chauntis"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "paintees",
+                "synonyms": [
+                  "paintis"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "chhattees",
+                "synonyms": [
+                  "chhattis"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "saintees",
+                "synonyms": [
+                  "saintis"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "adtees",
+                "synonyms": [
+                  "adtis"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "untaalees",
+                "synonyms": [
+                  "untaalis",
+                  "untalees"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "iktaalees",
+                "synonyms": [
+                  "iktaalis",
+                  "iktalees"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "baayaalees",
+                "synonyms": [
+                  "baayaalis",
+                  "bayalees"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "jhaadu lagana",
+                "synonyms": [
+                  "jhadu lagana"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "pocha lagana"
+              }
+            },
+            {
+              "name": {
+                "value": "sukhaana",
+                "synonyms": [
+                  "sukhana"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "bhigona"
+              }
+            },
+            {
+              "name": {
+                "value": "ubaalna",
+                "synonyms": [
+                  "ubalna"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "talna"
+              }
+            },
+            {
+              "name": {
+                "value": "bhunna"
+              }
+            },
+            {
+              "name": {
+                "value": "peesna",
+                "synonyms": [
+                  "pisna"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "chheelna",
+                "synonyms": [
+                  "chhilna"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "belna"
+              }
+            },
+            {
+              "name": {
+                "value": "sikhna"
+              }
+            },
+            {
+              "name": {
+                "value": "parosna"
+              }
+            },
+            {
+              "name": {
+                "value": "sametna"
+              }
+            },
+            {
+              "name": {
+                "value": "chipkaana",
+                "synonyms": [
+                  "chipkana"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "baandhna",
+                "synonyms": [
+                  "bandhna"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "silna"
+              }
+            },
+            {
+              "name": {
+                "value": "bunna"
+              }
+            },
+            {
+              "name": {
+                "value": "taangna",
+                "synonyms": [
+                  "tangna"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "bichaana",
+                "synonyms": [
+                  "bichana"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "bujhana"
+              }
+            },
+            {
+              "name": {
+                "value": "cheenti",
+                "synonyms": [
+                  "chinti"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "makkhi"
+              }
+            },
+            {
+              "name": {
+                "value": "machhar"
+              }
+            },
+            {
+              "name": {
+                "value": "madhumakkhi"
+              }
+            },
+            {
+              "name": {
+                "value": "titli"
+              }
+            },
+            {
+              "name": {
+                "value": "makdi"
+              }
+            },
+            {
+              "name": {
+                "value": "tidda"
+              }
+            },
+            {
+              "name": {
+                "value": "keeda",
+                "synonyms": [
+                  "kida"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "mendhak"
+              }
+            },
+            {
+              "name": {
+                "value": "kachhua"
+              }
+            },
+            {
+              "name": {
+                "value": "magarmachh"
+              }
+            },
+            {
+              "name": {
+                "value": "chhipkali"
+              }
+            },
+            {
+              "name": {
+                "value": "kekda"
+              }
+            },
+            {
+              "name": {
+                "value": "ghongha"
+              }
+            },
+            {
+              "name": {
+                "value": "jhinga"
+              }
+            },
+            {
+              "name": {
+                "value": "whale"
+              }
+            },
+            {
+              "name": {
+                "value": "shaaark",
+                "synonyms": [
+                  "shaark"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "samundri ghoda"
+              }
+            },
+            {
+              "name": {
+                "value": "jugnu"
+              }
+            },
+            {
+              "name": {
+                "value": "bichchhoo",
+                "synonyms": [
+                  "bichchhu"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "kauwa"
+              }
+            },
+            {
+              "name": {
+                "value": "kabootar",
+                "synonyms": [
+                  "kabutar"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "chidiya"
+              }
+            },
+            {
+              "name": {
+                "value": "ullu"
+              }
+            },
+            {
+              "name": {
+                "value": "baaz",
+                "synonyms": [
+                  "baz"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "koyal"
+              }
+            },
+            {
+              "name": {
+                "value": "battakh"
+              }
+            },
+            {
+              "name": {
+                "value": "hans"
+              }
+            },
+            {
+              "name": {
+                "value": "murga"
+              }
+            },
+            {
+              "name": {
+                "value": "murgi"
+              }
+            },
+            {
+              "name": {
+                "value": "lomdi"
+              }
+            },
+            {
+              "name": {
+                "value": "bhediya"
+              }
+            },
+            {
+              "name": {
+                "value": "tendua"
+              }
+            },
+            {
+              "name": {
+                "value": "cheetah",
+                "synonyms": [
+                  "chitah"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "oont",
+                "synonyms": [
+                  "unt"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "gadha"
+              }
+            },
+            {
+              "name": {
+                "value": "gilhari"
+              }
+            },
+            {
+              "name": {
+                "value": "chamgaadad",
+                "synonyms": [
+                  "chamgadad"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "genda"
+              }
+            },
+            {
+              "name": {
+                "value": "daryaai ghoda",
+                "synonyms": [
+                  "daryai ghoda"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "paudha"
+              }
+            },
+            {
+              "name": {
+                "value": "jad"
+              }
+            },
+            {
+              "name": {
+                "value": "tana"
+              }
+            },
+            {
+              "name": {
+                "value": "patti"
+              }
+            },
+            {
+              "name": {
+                "value": "daali",
+                "synonyms": [
+                  "dali"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "beej",
+                "synonyms": [
+                  "bij"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "kaanta",
+                "synonyms": [
+                  "kanta"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "ghaas",
+                "synonyms": [
+                  "ghas"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "jhaadi",
+                "synonyms": [
+                  "jhadi"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "bel"
+              }
+            },
+            {
+              "name": {
+                "value": "jungle"
+              }
+            },
+            {
+              "name": {
+                "value": "registan"
+              }
+            },
+            {
+              "name": {
+                "value": "ghaati",
+                "synonyms": [
+                  "ghati"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "maidaan",
+                "synonyms": [
+                  "maidan"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "dweep",
+                "synonyms": [
+                  "dwip"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "jheel",
+                "synonyms": [
+                  "jhil"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "talaab",
+                "synonyms": [
+                  "talab"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "jharna"
+              }
+            },
+            {
+              "name": {
+                "value": "khet"
+              }
+            },
+            {
+              "name": {
+                "value": "fasal"
+              }
+            },
+            {
+              "name": {
+                "value": "mausam"
+              }
+            },
+            {
+              "name": {
+                "value": "ritu"
+              }
+            },
+            {
+              "name": {
+                "value": "vasant"
+              }
+            },
+            {
+              "name": {
+                "value": "varsha"
+              }
+            },
+            {
+              "name": {
+                "value": "sharad"
+              }
+            },
+            {
+              "name": {
+                "value": "kohra"
+              }
+            },
+            {
+              "name": {
+                "value": "oola",
+                "synonyms": [
+                  "ula"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "toofaan",
+                "synonyms": [
+                  "toofan",
+                  "tufaan"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "aandhi",
+                "synonyms": [
+                  "andhi"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "bhookamp",
+                "synonyms": [
+                  "bhukamp"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "baadh",
+                "synonyms": [
+                  "badh"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "sookha",
+                "synonyms": [
+                  "sukha"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "indradhanush"
+              }
+            },
+            {
+              "name": {
+                "value": "parchhaai",
+                "synonyms": [
+                  "parchhai"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "kiranein"
+              }
+            },
+            {
+              "name": {
+                "value": "prithvi"
+              }
+            },
+            {
+              "name": {
+                "value": "grah"
+              }
+            },
+            {
+              "name": {
+                "value": "antariksh"
+              }
+            },
+            {
+              "name": {
+                "value": "upagrah"
+              }
+            },
+            {
+              "name": {
+                "value": "brahmaand",
+                "synonyms": [
+                  "brahmand"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "aakaar",
+                "synonyms": [
+                  "akar"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "gol"
+              }
+            },
+            {
+              "name": {
+                "value": "chaukour"
+              }
+            },
+            {
+              "name": {
+                "value": "trikon"
+              }
+            },
+            {
+              "name": {
+                "value": "aayat",
+                "synonyms": [
+                  "ayat"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "andakaar",
+                "synonyms": [
+                  "andakar"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "rekha"
+              }
+            },
+            {
+              "name": {
+                "value": "bindu"
+              }
+            },
+            {
+              "name": {
+                "value": "kon"
+              }
+            },
+            {
+              "name": {
+                "value": "lambai"
+              }
+            },
+            {
+              "name": {
+                "value": "chaudai"
+              }
+            },
+            {
+              "name": {
+                "value": "oonchai",
+                "synonyms": [
+                  "unchai"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "gehrai"
+              }
+            },
+            {
+              "name": {
+                "value": "vajan"
+              }
+            },
+            {
+              "name": {
+                "value": "doori",
+                "synonyms": [
+                  "duri"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "gati"
+              }
+            },
+            {
+              "name": {
+                "value": "taapmaan",
+                "synonyms": [
+                  "tapman"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "maatra",
+                "synonyms": [
+                  "matra"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "bhaag",
+                "synonyms": [
+                  "bhag"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "guna"
+              }
+            },
+            {
+              "name": {
+                "value": "prakriti"
+              }
+            },
+            {
+              "name": {
+                "value": "paryaavaran",
+                "synonyms": [
+                  "paryavaran"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "pradooshan",
+                "synonyms": [
+                  "pradushan"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "oorja",
+                "synonyms": [
+                  "urja"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "chumbak"
+              }
+            },
+            {
+              "name": {
+                "value": "taar",
+                "synonyms": [
+                  "tar"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "swaas",
+                "synonyms": [
+                  "swas"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "oxygen"
+              }
+            },
+            {
+              "name": {
+                "value": "gas"
+              }
+            },
+            {
+              "name": {
+                "value": "taral"
+              }
+            },
+            {
+              "name": {
+                "value": "thos"
+              }
+            },
+            {
+              "name": {
+                "value": "dhaatu",
+                "synonyms": [
+                  "dhatu"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "pighalna"
+              }
+            },
+            {
+              "name": {
+                "value": "jamna"
+              }
+            },
+            {
+              "name": {
+                "value": "jalna"
+              }
+            },
+            {
+              "name": {
+                "value": "chamakna"
+              }
+            },
+            {
+              "name": {
+                "value": "ghoomna-firna",
+                "synonyms": [
+                  "ghumna-firna"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "prayog"
+              }
+            },
+            {
+              "name": {
+                "value": "khoj"
+              }
+            },
+            {
+              "name": {
+                "value": "aavishkaar",
+                "synonyms": [
+                  "avishkar"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "swasthya"
+              }
+            },
+            {
+              "name": {
+                "value": "bukhaar",
+                "synonyms": [
+                  "bukhar"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "sardi-zukaam",
+                "synonyms": [
+                  "sardi-zukam"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "khaansi",
+                "synonyms": [
+                  "khansi"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "chheenk",
+                "synonyms": [
+                  "chhink"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "sir-dard"
+              }
+            },
+            {
+              "name": {
+                "value": "chot"
+              }
+            },
+            {
+              "name": {
+                "value": "khoon",
+                "synonyms": [
+                  "khun"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "pasina"
+              }
+            },
+            {
+              "name": {
+                "value": "sujan"
+              }
+            },
+            {
+              "name": {
+                "value": "chakkar"
+              }
+            },
+            {
+              "name": {
+                "value": "neend",
+                "synonyms": [
+                  "nind"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "aaraam",
+                "synonyms": [
+                  "aram"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "ilaaj",
+                "synonyms": [
+                  "ilaj"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "teeka",
+                "synonyms": [
+                  "tika"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "patti"
+              }
+            },
+            {
+              "name": {
+                "value": "kasrat"
+              }
+            },
+            {
+              "name": {
+                "value": "rog"
+              }
+            },
+            {
+              "name": {
+                "value": "saans lena",
+                "synonyms": [
+                  "sans lena"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "theek hona",
+                "synonyms": [
+                  "thik hona"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "kisaan",
+                "synonyms": [
+                  "kisan"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "chikitsak"
+              }
+            },
+            {
+              "name": {
+                "value": "nurse"
+              }
+            },
+            {
+              "name": {
+                "value": "abhiyanta"
+              }
+            },
+            {
+              "name": {
+                "value": "vaigyanik"
+              }
+            },
+            {
+              "name": {
+                "value": "lekhak"
+              }
+            },
+            {
+              "name": {
+                "value": "kavi"
+              }
+            },
+            {
+              "name": {
+                "value": "kalakaar",
+                "synonyms": [
+                  "kalakar"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "gaayak",
+                "synonyms": [
+                  "gayak"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "abhineta"
+              }
+            },
+            {
+              "name": {
+                "value": "khiladi"
+              }
+            },
+            {
+              "name": {
+                "value": "sainik"
+              }
+            },
+            {
+              "name": {
+                "value": "police"
+              }
+            },
+            {
+              "name": {
+                "value": "vakeel",
+                "synonyms": [
+                  "vakil"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "dukandaar",
+                "synonyms": [
+                  "dukandar"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "darzi"
+              }
+            },
+            {
+              "name": {
+                "value": "badhai"
+              }
+            },
+            {
+              "name": {
+                "value": "lohaar",
+                "synonyms": [
+                  "lohar"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "kumhaar",
+                "synonyms": [
+                  "kumhar"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "maali",
+                "synonyms": [
+                  "mali"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "gend"
+              }
+            },
+            {
+              "name": {
+                "value": "balla"
+              }
+            },
+            {
+              "name": {
+                "value": "daud"
+              }
+            },
+            {
+              "name": {
+                "value": "match"
+              }
+            },
+            {
+              "name": {
+                "value": "team"
+              }
+            },
+            {
+              "name": {
+                "value": "jeet",
+                "synonyms": [
+                  "jit"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "haar",
+                "synonyms": [
+                  "har"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "inaam",
+                "synonyms": [
+                  "inam"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "padak"
+              }
+            },
+            {
+              "name": {
+                "value": "geet",
+                "synonyms": [
+                  "git"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "dhun"
+              }
+            },
+            {
+              "name": {
+                "value": "taal",
+                "synonyms": [
+                  "tal"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "baansuri",
+                "synonyms": [
+                  "bansuri"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "tabla"
+              }
+            },
+            {
+              "name": {
+                "value": "dhol"
+              }
+            },
+            {
+              "name": {
+                "value": "sitaar",
+                "synonyms": [
+                  "sitar"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "rangoli"
+              }
+            },
+            {
+              "name": {
+                "value": "moorti",
+                "synonyms": [
+                  "murti"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "naatak",
+                "synonyms": [
+                  "natak"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "chitrakala"
+              }
+            },
+            {
+              "name": {
+                "value": "ganit"
+              }
+            },
+            {
+              "name": {
+                "value": "bhasha"
+              }
+            },
+            {
+              "name": {
+                "value": "vyaakaran",
+                "synonyms": [
+                  "vyakaran"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "itihaas",
+                "synonyms": [
+                  "itihas"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "bhoogol",
+                "synonyms": [
+                  "bhugol"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "saahitya",
+                "synonyms": [
+                  "sahitya"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "nibandh"
+              }
+            },
+            {
+              "name": {
+                "value": "vaakya",
+                "synonyms": [
+                  "vakya"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "anuchchhed"
+              }
+            },
+            {
+              "name": {
+                "value": "shabdakosh"
+              }
+            },
+            {
+              "name": {
+                "value": "gyaan",
+                "synonyms": [
+                  "gyan"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "shiksha"
+              }
+            },
+            {
+              "name": {
+                "value": "vidyaarthi",
+                "synonyms": [
+                  "vidyarthi"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "pustakaalay",
+                "synonyms": [
+                  "pustakalay"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "prayogshaala",
+                "synonyms": [
+                  "prayogshala"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "grahkaarya",
+                "synonyms": [
+                  "grahkarya"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "parinaam",
+                "synonyms": [
+                  "parinam"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "pramanpatra"
+              }
+            },
+            {
+              "name": {
+                "value": "padak-bhashan"
+              }
+            },
+            {
+              "name": {
+                "value": "charcha"
+              }
+            },
+            {
+              "name": {
+                "value": "doorbhaash",
+                "synonyms": [
+                  "doorbhash",
+                  "durbhaash"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "sanchaar",
+                "synonyms": [
+                  "sanchar"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "sanganak"
+              }
+            },
+            {
+              "name": {
+                "value": "parda-screen",
+                "synonyms": [
+                  "parda-scrin"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "awaaz-baksa",
+                "synonyms": [
+                  "awaz-baksa"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "button"
+              }
+            },
+            {
+              "name": {
+                "value": "taar-jal",
+                "synonyms": [
+                  "tar-jal"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "jaankari",
+                "synonyms": [
+                  "jankari"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "aakda",
+                "synonyms": [
+                  "akda"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "soochana",
+                "synonyms": [
+                  "suchana"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "akhbaar",
+                "synonyms": [
+                  "akhbar"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "patrika"
+              }
+            },
+            {
+              "name": {
+                "value": "prasaaran",
+                "synonyms": [
+                  "prasaran"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "ghoshna"
+              }
+            },
+            {
+              "name": {
+                "value": "sampark"
+              }
+            },
+            {
+              "name": {
+                "value": "pata"
+              }
+            },
+            {
+              "name": {
+                "value": "chhapaai",
+                "synonyms": [
+                  "chhapai"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "record"
+              }
+            },
+            {
+              "name": {
+                "value": "suraksha-taala",
+                "synonyms": [
+                  "suraksha-tala"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "jodne wala"
+              }
+            },
+            {
+              "name": {
+                "value": "muhalla"
+              }
+            },
+            {
+              "name": {
+                "value": "gali"
+              }
+            },
+            {
+              "name": {
+                "value": "chauraha"
+              }
+            },
+            {
+              "name": {
+                "value": "building"
+              }
+            },
+            {
+              "name": {
+                "value": "maala",
+                "synonyms": [
+                  "mala"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "bank"
+              }
+            },
+            {
+              "name": {
+                "value": "khaata",
+                "synonyms": [
+                  "khata"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "raseed",
+                "synonyms": [
+                  "rasid"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "udhaar",
+                "synonyms": [
+                  "udhar"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "chhoot",
+                "synonyms": [
+                  "chhut"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "kiraaya",
+                "synonyms": [
+                  "kiraya"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "bachat"
+              }
+            },
+            {
+              "name": {
+                "value": "kharcha"
+              }
+            },
+            {
+              "name": {
+                "value": "mehman"
+              }
+            },
+            {
+              "name": {
+                "value": "mezbaan",
+                "synonyms": [
+                  "mezban"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "padosi"
+              }
+            },
+            {
+              "name": {
+                "value": "sevak"
+              }
+            },
+            {
+              "name": {
+                "value": "yaatri",
+                "synonyms": [
+                  "yatri"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "patti-daak",
+                "synonyms": [
+                  "patti-dak"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "mohar"
+              }
+            },
+            {
+              "name": {
+                "value": "nidar"
+              }
+            },
+            {
+              "name": {
+                "value": "kaayar",
+                "synonyms": [
+                  "kayar"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "samajhdaar",
+                "synonyms": [
+                  "samajhdar"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "moorkh",
+                "synonyms": [
+                  "murkh"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "shaandaar",
+                "synonyms": [
+                  "shandar"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "ghamandi"
+              }
+            },
+            {
+              "name": {
+                "value": "vinamra"
+              }
+            },
+            {
+              "name": {
+                "value": "ziddi"
+              }
+            },
+            {
+              "name": {
+                "value": "jigyaasu",
+                "synonyms": [
+                  "jigyasu"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "utsaahi",
+                "synonyms": [
+                  "utsahi"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "chintit"
+              }
+            },
+            {
+              "name": {
+                "value": "santusht"
+              }
+            },
+            {
+              "name": {
+                "value": "niraash",
+                "synonyms": [
+                  "nirash"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "ghabraaya",
+                "synonyms": [
+                  "ghabraya"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "uttejit"
+              }
+            },
+            {
+              "name": {
+                "value": "prabhavit"
+              }
+            },
+            {
+              "name": {
+                "value": "kripalu"
+              }
+            },
+            {
+              "name": {
+                "value": "vafaadaar",
+                "synonyms": [
+                  "vafadar"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "matlabi"
+              }
+            },
+            {
+              "name": {
+                "value": "paropkari"
+              }
+            },
+            {
+              "name": {
+                "value": "keemti",
+                "synonyms": [
+                  "kimti"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "sasta"
+              }
+            },
+            {
+              "name": {
+                "value": "zaroori",
+                "synonyms": [
+                  "zaruri"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "faaltu",
+                "synonyms": [
+                  "faltu"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "asambhav"
+              }
+            },
+            {
+              "name": {
+                "value": "sambhav"
+              }
+            },
+            {
+              "name": {
+                "value": "surakshit"
+              }
+            },
+            {
+              "name": {
+                "value": "khatarnak"
+              }
+            },
+            {
+              "name": {
+                "value": "prasiddh"
+              }
+            },
+            {
+              "name": {
+                "value": "gumnam"
+              }
+            },
+            {
+              "name": {
+                "value": "prakrutik"
+              }
+            },
+            {
+              "name": {
+                "value": "kritrim"
+              }
+            },
+            {
+              "name": {
+                "value": "adbhut"
+              }
+            },
+            {
+              "name": {
+                "value": "bhayanak"
+              }
+            },
+            {
+              "name": {
+                "value": "sundar"
+              }
+            },
+            {
+              "name": {
+                "value": "badsoorat",
+                "synonyms": [
+                  "badsurat"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "taaza",
+                "synonyms": [
+                  "taza"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "baasi",
+                "synonyms": [
+                  "basi"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "dhool-bhara",
+                "synonyms": [
+                  "dhul-bhara"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "majboot",
+                "synonyms": [
+                  "majbut"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "kalpana karna"
+              }
+            },
+            {
+              "name": {
+                "value": "dhyaan dena",
+                "synonyms": [
+                  "dhyan dena"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "gour karna"
+              }
+            },
+            {
+              "name": {
+                "value": "tulna karna"
+              }
+            },
+            {
+              "name": {
+                "value": "faisla karna"
+              }
+            },
+            {
+              "name": {
+                "value": "chinta karna"
+              }
+            },
+            {
+              "name": {
+                "value": "aasha karna",
+                "synonyms": [
+                  "asha karna"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "intezaar karna",
+                "synonyms": [
+                  "intezar karna"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "dhanyavaad dena",
+                "synonyms": [
+                  "dhanyavad dena"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "maafi maangna",
+                "synonyms": [
+                  "mafi mangna"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "prashansa karna"
+              }
+            },
+            {
+              "name": {
+                "value": "shikaayat karna",
+                "synonyms": [
+                  "shikayat karna"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "bahas karna"
+              }
+            },
+            {
+              "name": {
+                "value": "sehmat hona"
+              }
+            },
+            {
+              "name": {
+                "value": "mana karna"
+              }
+            },
+            {
+              "name": {
+                "value": "swikaar karna",
+                "synonyms": [
+                  "swikar karna"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "prastut karna"
+              }
+            },
+            {
+              "name": {
+                "value": "varnan karna"
+              }
+            },
+            {
+              "name": {
+                "value": "anuvad karna"
+              }
+            },
+            {
+              "name": {
+                "value": "chetaavani dena",
+                "synonyms": [
+                  "chetavani dena"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "daalna",
+                "synonyms": [
+                  "dalna"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "nikaalna",
+                "synonyms": [
+                  "nikalna"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "ghasitna"
+              }
+            },
+            {
+              "name": {
+                "value": "paltna"
+              }
+            },
+            {
+              "name": {
+                "value": "hilna"
+              }
+            },
+            {
+              "name": {
+                "value": "bajna"
+              }
+            },
+            {
+              "name": {
+                "value": "bajaana",
+                "synonyms": [
+                  "bajana"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "ghusna"
+              }
+            },
+            {
+              "name": {
+                "value": "phisna"
+              }
+            },
+            {
+              "name": {
+                "value": "takraana",
+                "synonyms": [
+                  "takrana"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "chaatna",
+                "synonyms": [
+                  "chatna"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "chabana"
+              }
+            },
+            {
+              "name": {
+                "value": "nigalna"
+              }
+            },
+            {
+              "name": {
+                "value": "soonghna",
+                "synonyms": [
+                  "sunghna"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "chakhna"
+              }
+            },
+            {
+              "name": {
+                "value": "jhukna"
+              }
+            },
+            {
+              "name": {
+                "value": "phailana"
+              }
+            },
+            {
+              "name": {
+                "value": "sikodna"
+              }
+            },
+            {
+              "name": {
+                "value": "ikattha karna"
+              }
+            },
+            {
+              "name": {
+                "value": "bichhadna"
+              }
+            },
+            {
+              "name": {
+                "value": "achanak"
+              }
+            },
+            {
+              "name": {
+                "value": "jaldi"
+              }
+            },
+            {
+              "name": {
+                "value": "der se"
+              }
+            },
+            {
+              "name": {
+                "value": "baar-baar",
+                "synonyms": [
+                  "bar-bar"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "lagataar",
+                "synonyms": [
+                  "lagatar"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "sabse pehle"
+              }
+            },
+            {
+              "name": {
+                "value": "ant mein"
+              }
+            },
+            {
+              "name": {
+                "value": "beech mein",
+                "synonyms": [
+                  "bich mein"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "sirf"
+              }
+            },
+            {
+              "name": {
+                "value": "keval"
+              }
+            },
+            {
+              "name": {
+                "value": "khaskar"
+              }
+            },
+            {
+              "name": {
+                "value": "aamtaur par",
+                "synonyms": [
+                  "amtaur par"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "vaastav mein",
+                "synonyms": [
+                  "vastav mein"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "zaroorat se zyada",
+                "synonyms": [
+                  "zarurat se zyada"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "kaafi",
+                "synonyms": [
+                  "kafi"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "kareeb",
+                "synonyms": [
+                  "karib"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "chupchaap",
+                "synonyms": [
+                  "chupchap"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "zor se"
+              }
+            },
+            {
+              "name": {
+                "value": "akele"
+              }
+            },
+            {
+              "name": {
+                "value": "aamne-saamne",
+                "synonyms": [
+                  "amne-samne"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "ke bina"
+              }
+            },
+            {
+              "name": {
+                "value": "ke liye"
+              }
+            },
+            {
+              "name": {
+                "value": "ke baare mein",
+                "synonyms": [
+                  "ke bare mein"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "ke bajay"
+              }
+            },
+            {
+              "name": {
+                "value": "ke baavjood",
+                "synonyms": [
+                  "ke baavjud",
+                  "ke bavjood"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "ke kaaran",
+                "synonyms": [
+                  "ke karan"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "ke anusaar",
+                "synonyms": [
+                  "ke anusar"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "ke alawa"
+              }
+            },
+            {
+              "name": {
+                "value": "ke pehle"
+              }
+            },
+            {
+              "name": {
+                "value": "ke baad",
+                "synonyms": [
+                  "ke bad"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "ke dauraan",
+                "synonyms": [
+                  "ke dauran"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "ke neeche",
+                "synonyms": [
+                  "ke niche"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "ke oopar",
+                "synonyms": [
+                  "ke upar"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "ke beech",
+                "synonyms": [
+                  "ke bich"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "yadyapi"
+              }
+            },
+            {
+              "name": {
+                "value": "phir bhi"
+              }
+            },
+            {
+              "name": {
+                "value": "taaki",
+                "synonyms": [
+                  "taki"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "jabki"
+              }
+            },
+            {
+              "name": {
+                "value": "chahe"
+              }
+            },
+            {
+              "name": {
+                "value": "jaise hi"
+              }
+            },
+            {
+              "name": {
+                "value": "azaadi",
+                "synonyms": [
+                  "azadi"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "shaanti",
+                "synonyms": [
+                  "shanti"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "ekta"
+              }
+            },
+            {
+              "name": {
+                "value": "sammaan",
+                "synonyms": [
+                  "samman"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "nyay"
+              }
+            },
+            {
+              "name": {
+                "value": "kartavya"
+              }
+            },
+            {
+              "name": {
+                "value": "adhikaar",
+                "synonyms": [
+                  "adhikar"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "zimmedari"
+              }
+            },
+            {
+              "name": {
+                "value": "sanyam"
+              }
+            },
+            {
+              "name": {
+                "value": "dhairy"
+              }
+            },
+            {
+              "name": {
+                "value": "mehnat"
+              }
+            },
+            {
+              "name": {
+                "value": "safalta"
+              }
+            },
+            {
+              "name": {
+                "value": "asafalta"
+              }
+            },
+            {
+              "name": {
+                "value": "anubhav"
+              }
+            },
+            {
+              "name": {
+                "value": "avsar"
+              }
+            },
+            {
+              "name": {
+                "value": "lakshya"
+              }
+            },
+            {
+              "name": {
+                "value": "prerna"
+              }
+            },
+            {
+              "name": {
+                "value": "ummeed",
+                "synonyms": [
+                  "ummid"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "aatmvishwas",
+                "synonyms": [
+                  "atmvishwas"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "yaadein",
+                "synonyms": [
+                  "yadein"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "desh"
+              }
+            },
+            {
+              "name": {
+                "value": "raajya",
+                "synonyms": [
+                  "rajya"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "raajdhani",
+                "synonyms": [
+                  "rajdhani"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "sarkaar",
+                "synonyms": [
+                  "sarkar"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "naagrik",
+                "synonyms": [
+                  "nagrik"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "kanoon",
+                "synonyms": [
+                  "kanun"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "chunaav",
+                "synonyms": [
+                  "chunav"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "neta"
+              }
+            },
+            {
+              "name": {
+                "value": "samaaj",
+                "synonyms": [
+                  "samaj"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "sanskriti"
+              }
+            },
+            {
+              "name": {
+                "value": "parampara"
+              }
+            },
+            {
+              "name": {
+                "value": "samasya"
+              }
+            },
+            {
+              "name": {
+                "value": "samaadhaan",
+                "synonyms": [
+                  "samadhan"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "yojana"
+              }
+            },
+            {
+              "name": {
+                "value": "pragati"
+              }
+            },
+            {
+              "name": {
+                "value": "vikaas",
+                "synonyms": [
+                  "vikas"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "jansankhya"
+              }
+            },
+            {
+              "name": {
+                "value": "seema",
+                "synonyms": [
+                  "sima"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "vyavastha"
+              }
+            },
+            {
+              "name": {
+                "value": "sahyog"
+              }
+            },
+            {
+              "name": {
+                "value": "utsav"
+              }
+            },
+            {
+              "name": {
+                "value": "janmdin"
+              }
+            },
+            {
+              "name": {
+                "value": "shaadi",
+                "synonyms": [
+                  "shadi"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "badhai"
+              }
+            },
+            {
+              "name": {
+                "value": "upahaar",
+                "synonyms": [
+                  "upahar"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "prasaad",
+                "synonyms": [
+                  "prasad"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "pooja",
+                "synonyms": [
+                  "puja"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "prarthana"
+              }
+            },
+            {
+              "name": {
+                "value": "diya"
+              }
+            },
+            {
+              "name": {
+                "value": "mombatti"
+              }
+            },
+            {
+              "name": {
+                "value": "patakha"
+              }
+            },
+            {
+              "name": {
+                "value": "mehandi"
+              }
+            },
+            {
+              "name": {
+                "value": "dholak"
+              }
+            },
+            {
+              "name": {
+                "value": "mithaai",
+                "synonyms": [
+                  "mithai"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "daawat",
+                "synonyms": [
+                  "dawat"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "aashirvaad",
+                "synonyms": [
+                  "ashirvad"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "shubhkaamna",
+                "synonyms": [
+                  "shubhkamna"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "mela"
+              }
+            },
+            {
+              "name": {
+                "value": "juloos",
+                "synonyms": [
+                  "julus"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "mandali"
+              }
+            },
+            {
+              "name": {
+                "value": "bhaada",
+                "synonyms": [
+                  "bhada"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "ticket"
+              }
+            },
+            {
+              "name": {
+                "value": "saamaan",
+                "synonyms": [
+                  "saman"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "baksa"
+              }
+            },
+            {
+              "name": {
+                "value": "praveesh",
+                "synonyms": [
+                  "pravish"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "nikaas",
+                "synonyms": [
+                  "nikas"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "mod"
+              }
+            },
+            {
+              "name": {
+                "value": "chadhaai",
+                "synonyms": [
+                  "chadhai"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "dhalan"
+              }
+            },
+            {
+              "name": {
+                "value": "surang"
+              }
+            },
+            {
+              "name": {
+                "value": "baandh",
+                "synonyms": [
+                  "bandh"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "bandargaah",
+                "synonyms": [
+                  "bandargah"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "hawai adda"
+              }
+            },
+            {
+              "name": {
+                "value": "vishraam",
+                "synonyms": [
+                  "vishram"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "ghat"
+              }
+            },
+            {
+              "name": {
+                "value": "kuaan",
+                "synonyms": [
+                  "kuan"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "baawdi",
+                "synonyms": [
+                  "bawdi"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "stambh"
+              }
+            },
+            {
+              "name": {
+                "value": "smarak"
+              }
+            },
+            {
+              "name": {
+                "value": "sangrahaalay",
+                "synonyms": [
+                  "sangrahalay"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "kaaran",
+                "synonyms": [
+                  "karan"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "nateeja",
+                "synonyms": [
+                  "natija"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "tark"
+              }
+            },
+            {
+              "name": {
+                "value": "saboot",
+                "synonyms": [
+                  "sabut"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "sanket"
+              }
+            },
+            {
+              "name": {
+                "value": "vikalp"
+              }
+            },
+            {
+              "name": {
+                "value": "antar"
+              }
+            },
+            {
+              "name": {
+                "value": "samaanta",
+                "synonyms": [
+                  "samanta"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "uddeshya"
+              }
+            },
+            {
+              "name": {
+                "value": "bhavishya"
+              }
+            },
+            {
+              "name": {
+                "value": "vartamaan",
+                "synonyms": [
+                  "vartaman"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "ateet",
+                "synonyms": [
+                  "atit"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "aadat",
+                "synonyms": [
+                  "adat"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "kshamta"
+              }
+            },
+            {
+              "name": {
+                "value": "sudhaar",
+                "synonyms": [
+                  "sudhar"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "rukawat"
+              }
+            },
+            {
+              "name": {
+                "value": "paristhiti"
+              }
+            },
+            {
+              "name": {
+                "value": "sambhaavna",
+                "synonyms": [
+                  "sambhavna"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "parichay"
+              }
+            },
+            {
+              "name": {
+                "value": "nishkarsh"
+              }
+            },
+            {
+              "name": {
+                "value": "suniye"
+              }
+            },
+            {
+              "name": {
+                "value": "dekhiye"
+              }
+            },
+            {
+              "name": {
+                "value": "samjhe"
+              }
+            },
+            {
+              "name": {
+                "value": "sach mein"
+              }
+            },
+            {
+              "name": {
+                "value": "sahi baat hai",
+                "synonyms": [
+                  "sahi bat hai"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "kya hua"
+              }
+            },
+            {
+              "name": {
+                "value": "chalta hai"
+              }
+            },
+            {
+              "name": {
+                "value": "rehne do"
+              }
+            },
+            {
+              "name": {
+                "value": "chinta mat karo"
+              }
+            },
+            {
+              "name": {
+                "value": "koi shak nahi"
+              }
+            },
+            {
+              "name": {
+                "value": "kaash",
+                "synonyms": [
+                  "kash"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "aakhirkaar",
+                "synonyms": [
+                  "akhirkar"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "maano",
+                "synonyms": [
+                  "mano"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "filhaal",
+                "synonyms": [
+                  "filhal"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "khaaskar ke",
+                "synonyms": [
+                  "khaskar ke"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "seedhe-seedhe",
+                "synonyms": [
+                  "sidhe-sidhe"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "haal-chaal",
+                "synonyms": [
+                  "hal-chal"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "phir milenge"
+              }
+            },
+            {
+              "name": {
+                "value": "apna khayal rakhna"
+              }
+            },
+            {
+              "name": {
+                "value": "bahut badhiya"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

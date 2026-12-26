@@ -1,0 +1,126 @@
+{
+  "short_id": "l4_s06",
+  "mode": "magic_doors",
+  "level": 4,
+  "title": "The Compass Explorer",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "door",
+      "is_review": false,
+      "prompt_ssml": "A twinkling mountain gleams way across the sea! Your parrot whispers: Far in Hindi is <lang xml:lang='hi-IN'>दूर</lang>. <break time='300ms'/>. Say door to pull out your spyglass!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "saamne",
+      "is_review": false,
+      "prompt_ssml": "A smiling gatekeeper stands right before you! Your parrot whispers: In front of in Hindi is <lang xml:lang='hi-IN'>सामने</lang>. <break time='300ms'/>. Say saamne to wave!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "chaaron_or",
+      "is_review": false,
+      "prompt_ssml": "Fireflies spin in a glowing circle around you! Your parrot whispers: All around in Hindi is <lang xml:lang='hi-IN'>चारों ओर</lang>. <break time='300ms'/>. Say chaaron-or to dance!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "uttar",
+      "is_review": false,
+      "prompt_ssml": "The compass needle clicks straight up! Your parrot whispers: North in Hindi is <lang xml:lang='hi-IN'>उत्तर</lang>. <break time='300ms'/>. Say uttar to hike the ridge!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "dakshin",
+      "is_review": false,
+      "prompt_ssml": "A warm breeze blows from the bottom map edge! Your parrot whispers: South in Hindi is <lang xml:lang='hi-IN'>दक्षिण</lang>. <break time='300ms'/>. Say dakshin to sail down!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "poorva",
+      "is_review": false,
+      "prompt_ssml": "Golden sunrise paints the morning sky! Your parrot whispers: East in Hindi is <lang xml:lang='hi-IN'>पूर्व</lang>. <break time='300ms'/>. Say poorva to greet the sun!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "pashchim",
+      "is_review": false,
+      "prompt_ssml": "Orange clouds glow as the sun dips low! Your parrot whispers: West in Hindi is <lang xml:lang='hi-IN'>पश्चिम</lang>. <break time='300ms'/>. Say pashchim to follow the trail!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "kona",
+      "is_review": false,
+      "prompt_ssml": "A tiny mouse hides at the edge of the room! Your parrot whispers: Corner in Hindi is <lang xml:lang='hi-IN'>कोना</lang>. <break time='300ms'/>. Say kona to peek there!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "kinara",
+      "is_review": false,
+      "prompt_ssml": "Smooth pebbles line the sandy water bank! Your parrot whispers: Edge or shore in Hindi is <lang xml:lang='hi-IN'>किनारा</lang>. <break time='300ms'/>. Say kinara to walk safely!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "madhya",
+      "is_review": false,
+      "prompt_ssml": "A gleaming star marks the exact heart of the map! Your parrot whispers: Center in Hindi is <lang xml:lang='hi-IN'>मध्य</lang>. <break time='300ms'/>. Say madhya to tap it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "door",
+      "prompt_ssml": "Recall Lock 1! Peer at the distant mountain—what is far in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with do...",
+      "choice_hint_ssml": "Try saying door!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>दूर</lang>, door! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "saamne",
+      "prompt_ssml": "Recall Lock 2! Greet the smiling gatekeeper ahead—say in front of in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with sa...",
+      "choice_hint_ssml": "Try saying saamne!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>सामने</lang>, saamne! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "uttar",
+      "prompt_ssml": "Recall Lock 3! Follow the needle straight up—what is north in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ut...",
+      "choice_hint_ssml": "Try saying uttar!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>उत्तर</lang>, uttar! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "poorva",
+      "prompt_ssml": "Recall Lock 4! Look where the morning sun rises—say east in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with po...",
+      "choice_hint_ssml": "Try saying poorva!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>पूर्व</lang>, poorva! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

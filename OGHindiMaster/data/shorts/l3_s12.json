@@ -1,0 +1,126 @@
+{
+  "short_id": "l3_s12",
+  "mode": "magic_doors",
+  "level": 3,
+  "title": "The Secret Maze Escape",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "mudna",
+      "is_review": false,
+      "prompt_ssml": "A leafy wall bends sharply to the left! Your parrot whispers: To turn in Hindi is <lang xml:lang='hi-IN'>मुड़ना</lang>. <break time='300ms'/>. Say mudna to pivot!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "khinchna",
+      "is_review": false,
+      "prompt_ssml": "A heavy rope hangs from the gate lever! Your parrot whispers: To pull in Hindi is <lang xml:lang='hi-IN'>खींचना</lang>. <break time='300ms'/>. Say khinchna to yank it down!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "dhakelna",
+      "is_review": false,
+      "prompt_ssml": "A giant rolling crate blocks the exit! Your parrot whispers: To push in Hindi is <lang xml:lang='hi-IN'>धकेलना</lang>. <break time='300ms'/>. Say dhakelna to shove it clear!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "phenkna",
+      "is_review": false,
+      "prompt_ssml": "A glowing ball must hit the high target! Your parrot whispers: To throw in Hindi is <lang xml:lang='hi-IN'>फेंकना</lang>. <break time='300ms'/>. Say phenkna to toss it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "chhupna",
+      "is_review": false,
+      "prompt_ssml": "A friendly giant plays hide-and-seek! Your parrot whispers: To hide in Hindi is <lang xml:lang='hi-IN'>छुपना</lang>. <break time='300ms'/>. Say chhupna to duck behind a bush!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "dhoondhna",
+      "is_review": false,
+      "prompt_ssml": "A golden whistle lies buried in leaves! Your parrot whispers: To search in Hindi is <lang xml:lang='hi-IN'>ढूँढना</lang>. <break time='300ms'/>. Say dhoondhna to spot it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "pahunchna",
+      "is_review": false,
+      "prompt_ssml": "The castle courtyard gleams just ahead! Your parrot whispers: To reach in Hindi is <lang xml:lang='hi-IN'>पहुँचना</lang>. <break time='300ms'/>. Say pahunchna to cross the line!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "lautna",
+      "is_review": false,
+      "prompt_ssml": "Time to zip back to your home base! Your parrot whispers: To return in Hindi is <lang xml:lang='hi-IN'>लौटना</lang>. <break time='300ms'/>. Say lautna to head back!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "paar_karna",
+      "is_review": false,
+      "prompt_ssml": "A stepping-stone creek needs quick hops! Your parrot whispers: To cross in Hindi is <lang xml:lang='hi-IN'>पार करना</lang>. <break time='300ms'/>. Say paar karna to pass it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "uthana",
+      "is_review": false,
+      "prompt_ssml": "A shiny trophy sits on the carpet! Your parrot whispers: To lift in Hindi is <lang xml:lang='hi-IN'>उठाना</lang>. <break time='300ms'/>. Say uthana to raise it high!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "khinchna",
+      "prompt_ssml": "Recall Lock 1! Yank the heavy gate lever—what is to pull in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with kh...",
+      "choice_hint_ssml": "Try saying khinchna!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>खींचना</lang>, khinchna! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "dhakelna",
+      "prompt_ssml": "Recall Lock 2! Shove the rolling crate clear—say to push in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with dh...",
+      "choice_hint_ssml": "Try saying dhakelna!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>धकेलना</lang>, dhakelna! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "chhupna",
+      "prompt_ssml": "Recall Lock 3! Duck behind the leafy bush—what is to hide in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ch...",
+      "choice_hint_ssml": "Try saying chhupna!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>छुपना</lang>, chhupna! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "uthana",
+      "prompt_ssml": "Recall Lock 4! Raise the shiny trophy high—say to lift in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ut...",
+      "choice_hint_ssml": "Try saying uthana!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>उठाना</lang>, uthana! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

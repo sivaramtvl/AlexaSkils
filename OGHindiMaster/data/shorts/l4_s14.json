@@ -1,0 +1,126 @@
+{
+  "short_id": "l4_s14",
+  "mode": "magic_doors",
+  "level": 4,
+  "title": "The Brain & Connector Challenge (Review)",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "sochna",
+      "is_review": true,
+      "prompt_ssml": "Hold up! Think before you leap! Your parrot whispers: To think in Hindi is <lang xml:lang='hi-IN'>सोचना</lang>. <break time='300ms'/> . Say sochna to solve it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "yaad_karna",
+      "is_review": true,
+      "prompt_ssml": "You remember the secret castle code! Your parrot whispers: To remember in Hindi is <lang xml:lang='hi-IN'>याद करना</lang>. <break time='300ms'/> . Say yaad karna to unlock!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "madad_karna",
+      "is_review": true,
+      "prompt_ssml": "Give your friend a lending hand! Your parrot whispers: To help in Hindi is <lang xml:lang='hi-IN'>मदद करना</lang>. <break time='300ms'/> . Say madad karna to pull!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "koshish_karna",
+      "is_review": true,
+      "prompt_ssml": "Do not quit—give it one more spin! Your parrot whispers: To try in Hindi is <lang xml:lang='hi-IN'>कोशिश करना</lang>. <break time='300ms'/> . Say koshish karna to score!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "kyunki",
+      "is_review": true,
+      "prompt_ssml": "The sky is clear, so grab your kite! Your parrot whispers: Because in Hindi is <lang xml:lang='hi-IN'>क्योंकि</lang>. <break time='300ms'/> . Say kyunki to fly!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "abhi",
+      "is_review": true,
+      "prompt_ssml": "A shooting star flashes at this moment! Your parrot whispers: Right now in Hindi is <lang xml:lang='hi-IN'>अभी</lang>. <break time='300ms'/> . Say abhi to wish!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "milkar",
+      "is_review": true,
+      "prompt_ssml": "Teamwork makes the boulder budge! Your parrot whispers: Together in Hindi is <lang xml:lang='hi-IN'>मिलकर</lang>. <break time='300ms'/> . Say milkar to cheer!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "pachaas",
+      "is_review": true,
+      "prompt_ssml": "Fifty glowing steps light the stairs! Your parrot whispers: Fifty in Hindi is <lang xml:lang='hi-IN'>पचास</lang>. <break time='300ms'/> . Say pachaas to race up!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "aadha",
+      "is_review": true,
+      "prompt_ssml": "Cut the golden ribbon evenly! Your parrot whispers: Half in Hindi is <lang xml:lang='hi-IN'>आधा</lang>. <break time='300ms'/> . Say aadha to share!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "jeetna",
+      "is_review": true,
+      "prompt_ssml": "A massive cheer rings for the champion! Your parrot whispers: To win in Hindi is <lang xml:lang='hi-IN'>जीतना</lang>. <break time='300ms'/> . Say jeetna to finish!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "yaad_karna",
+      "prompt_ssml": "Recall Lock 1! Bring back last week's secret code—what is to remember in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ya...",
+      "choice_hint_ssml": "Try saying yaad karna!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>याद करना</lang>, yaad karna! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "madad_karna",
+      "prompt_ssml": "Recall Lock 2! Lend a hand to your buddy—say to help in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ma...",
+      "choice_hint_ssml": "Try saying madad karna!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>मदद करना</lang>, madad karna! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "milkar",
+      "prompt_ssml": "Recall Lock 3! Push the boulder as a team—what is together in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with mi...",
+      "choice_hint_ssml": "Try saying milkar!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>मिलकर</lang>, milkar! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "pachaas",
+      "prompt_ssml": "Recall Lock 4! Count half a hundred glowing steps—say fifty in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with pa...",
+      "choice_hint_ssml": "Try saying pachaas!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>पचास</lang>, pachaas! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

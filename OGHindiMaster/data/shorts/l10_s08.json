@@ -1,0 +1,126 @@
+{
+  "short_id": "l10_s08",
+  "mode": "magic_doors",
+  "level": 10,
+  "title": "The Heritage Explorer Route",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "baandh",
+      "is_review": false,
+      "prompt_ssml": "A giant concrete wall holds back sparkling water! Your parrot whispers: Dam in Hindi is <lang xml:lang='hi-IN'>बाँध</lang>. <break time='300ms'/>. Say baandh to cross!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "bandargaah",
+      "is_review": false,
+      "prompt_ssml": "Tall ships anchor near wooden loading docks! Your parrot whispers: Port or harbor in Hindi is <lang xml:lang='hi-IN'>बंदरगाह</lang>. <break time='300ms'/>. Say bandargaah to wave!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "hawai_adda",
+      "is_review": false,
+      "prompt_ssml": "Jumbo jets taxi down wide glowing strips! Your parrot whispers: Airport in Hindi is <lang xml:lang='hi-IN'>हवाई अड्डा</lang>. <break time='300ms'/>. Say hawai adda to board!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "vishraam",
+      "is_review": false,
+      "prompt_ssml": "A shaded bench invites a quick snack pause! Your parrot whispers: Break or halt in Hindi is <lang xml:lang='hi-IN'>विश्राम</lang>. <break time='300ms'/>. Say vishraam to rest!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "ghat",
+      "is_review": false,
+      "prompt_ssml": "Wide stone steps dip down to the calm river! Your parrot whispers: Riverbank steps in Hindi is <lang xml:lang='hi-IN'>घाट</lang>. <break time='300ms'/>. Say ghat to descend!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "kuaan",
+      "is_review": false,
+      "prompt_ssml": "A wooden bucket lowers into cool deep water! Your parrot whispers: Well in Hindi is <lang xml:lang='hi-IN'>कुआँ</lang>. <break time='300ms'/>. Say kuaan to pull up!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "baawdi",
+      "is_review": false,
+      "prompt_ssml": "Carved underground stairs spiral to a pool! Your parrot whispers: Stepwell in Hindi is <lang xml:lang='hi-IN'>बावड़ी</lang>. <break time='300ms'/>. Say baawdi to marvel!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "stambh",
+      "is_review": false,
+      "prompt_ssml": "A towering carved column touches the sky! Your parrot whispers: Pillar in Hindi is <lang xml:lang='hi-IN'>स्तंभ</lang>. <break time='300ms'/>. Say stambh to look up!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "smarak",
+      "is_review": false,
+      "prompt_ssml": "A gleaming marble arch honors brave heroes! Your parrot whispers: Memorial in Hindi is <lang xml:lang='hi-IN'>स्मारक</lang>. <break time='300ms'/>. Say smarak to salute!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "sangrahaalay",
+      "is_review": false,
+      "prompt_ssml": "Glass cases display ancient coins and crowns! Your parrot whispers: Museum in Hindi is <lang xml:lang='hi-IN'>संग्रहालय</lang>. <break time='300ms'/>. Say sangrahaalay to explore!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "hawai_adda",
+      "prompt_ssml": "Recall Lock 1! Watch jumbo jets lift off glowing strips—what is airport in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ha...",
+      "choice_hint_ssml": "Try saying hawai adda!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>हवाई अड्डा</lang>, hawai adda! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "vishraam",
+      "prompt_ssml": "Recall Lock 2! Pause for a quick snack on the bench—say break / halt in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with vi...",
+      "choice_hint_ssml": "Try saying vishraam!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>विश्राम</lang>, vishraam! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "stambh",
+      "prompt_ssml": "Recall Lock 3! Look up at the towering carved column—what is pillar in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with st...",
+      "choice_hint_ssml": "Try saying stambh!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>स्तंभ</lang>, stambh! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "sangrahaalay",
+      "prompt_ssml": "Recall Lock 4! Explore glass cases full of ancient coins—say museum in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with sa...",
+      "choice_hint_ssml": "Try saying sangrahaalay!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>संग्रहालय</lang>, sangrahaalay! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "short_id": "l9_s10",
+  "mode": "magic_doors",
+  "level": 9,
+  "title": "The Secret Whisper Trail",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "khaskar",
+      "is_review": false,
+      "prompt_ssml": "Bring your raincoat, most of all today! Your parrot whispers: Especially in Hindi is <lang xml:lang='hi-IN'>खासकर</lang>. <break time='300ms'/>. Say khaskar to zip up!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "aamtaur_par",
+      "is_review": false,
+      "prompt_ssml": "Birds wake up singing every normal dawn! Your parrot whispers: Usually in Hindi is <lang xml:lang='hi-IN'>आमतौर पर</lang>. <break time='300ms'/>. Say aamtaur par to listen!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "vaastav_mein",
+      "is_review": false,
+      "prompt_ssml": "The magic trick used mirrors all along! Your parrot whispers: Actually in Hindi is <lang xml:lang='hi-IN'>वास्तव में</lang>. <break time='300ms'/>. Say vaastav mein to gasp!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "zaroorat_se_zyada",
+      "is_review": false,
+      "prompt_ssml": "A giant scoop piled way over the cone! Your parrot whispers: Mostly or extra in Hindi is <lang xml:lang='hi-IN'>ज़्यादातर</lang>. <break time='300ms'/>. Say zaroorat se zyada to laugh!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "kaafi",
+      "is_review": false,
+      "prompt_ssml": "Three big oranges fill your picnic bag! Your parrot whispers: Enough in Hindi is <lang xml:lang='hi-IN'>काफ़ी</lang>. <break time='300ms'/>. Say kaafi to close it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "kareeb",
+      "is_review": false,
+      "prompt_ssml": "You stand nearly at the summit marker! Your parrot whispers: Almost in Hindi is <lang xml:lang='hi-IN'>करीब</lang>. <break time='300ms'/>. Say kareeb to step up!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "chupchaap",
+      "is_review": false,
+      "prompt_ssml": "Tiptoe softly past the napping lion! Your parrot whispers: Quietly in Hindi is <lang xml:lang='hi-IN'>चुपचाप</lang>. <break time='300ms'/>. Say chupchaap to sneak!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "zor_se",
+      "is_review": false,
+      "prompt_ssml": "Shout the magic password across the valley! Your parrot whispers: Loudly in Hindi is <lang xml:lang='hi-IN'>ज़ोर से</lang>. <break time='300ms'/>. Say zor se to echo!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "akele",
+      "is_review": false,
+      "prompt_ssml": "One brave squirrel crosses on her own! Your parrot whispers: Alone in Hindi is <lang xml:lang='hi-IN'>अकेले</lang>. <break time='300ms'/>. Say akele to cheer!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "aamne_saamne",
+      "is_review": false,
+      "prompt_ssml": "Two knights stand right eye to eye! Your parrot whispers: Face to face in Hindi is <lang xml:lang='hi-IN'>आमने-सामने</lang>. <break time='300ms'/>. Say aamne-saamne to bow!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "kaafi",
+      "prompt_ssml": "Recall Lock 1! Three oranges fill the bag—what is enough in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ka...",
+      "choice_hint_ssml": "Try saying kaafi!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>काफ़ी</lang>, kaafi! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "chupchaap",
+      "prompt_ssml": "Recall Lock 2! Tiptoe softly past the napping lion—say quietly in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ch...",
+      "choice_hint_ssml": "Try saying chupchaap!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>चुपचाप</lang>, chupchaap! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "zor_se",
+      "prompt_ssml": "Recall Lock 3! Shout the password across the valley—what is loudly in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with zo...",
+      "choice_hint_ssml": "Try saying zor se!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>ज़ोर से</lang>, zor se! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "aamne_saamne",
+      "prompt_ssml": "Recall Lock 4! Stand eye to eye with a friend—say face to face in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with aa...",
+      "choice_hint_ssml": "Try saying aamne-saamne!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>आमने-सामने</lang>, aamne-saamne! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

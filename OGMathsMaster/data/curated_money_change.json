@@ -1,0 +1,2702 @@
+[
+  {
+    "id": "money_l1_01",
+    "mode": "MONEY_CHANGE",
+    "level": 1,
+    "kind": "NUMBER",
+    "prompt": "You buy a pen for 20 rupees and an eraser for 10 rupees. What is the total?",
+    "answer": 30,
+    "reveal": "The total is 30 rupees."
+  },
+  {
+    "id": "money_l1_02",
+    "mode": "MONEY_CHANGE",
+    "level": 1,
+    "kind": "NUMBER",
+    "prompt": "A book costs 40 rupees. You pay with 100 rupees. How much change do you get?",
+    "answer": 60,
+    "reveal": "100 minus 40 is 60 rupees."
+  },
+  {
+    "id": "money_l1_03",
+    "mode": "MONEY_CHANGE",
+    "level": 1,
+    "kind": "NUMBER",
+    "prompt": "A juice costs 30 rupees and biscuits cost 20 rupees. What is the total?",
+    "answer": 50,
+    "reveal": "The total is 50 rupees."
+  },
+  {
+    "id": "money_l1_04",
+    "mode": "MONEY_CHANGE",
+    "level": 1,
+    "kind": "NUMBER",
+    "prompt": "A toy car costs 70 rupees. You pay with 100 rupees. How much change?",
+    "answer": 30,
+    "reveal": "100 minus 70 is 30 rupees."
+  },
+  {
+    "id": "money_l1_05",
+    "mode": "MONEY_CHANGE",
+    "level": 1,
+    "kind": "NUMBER",
+    "prompt": "You buy 2 pencils for 10 rupees each. How much do you pay?",
+    "answer": 20,
+    "reveal": "2 times 10 is 20 rupees."
+  },
+  {
+    "id": "money_l1_06",
+    "mode": "MONEY_CHANGE",
+    "level": 1,
+    "kind": "NUMBER",
+    "prompt": "An ice cream costs 40 rupees. You pay with 50 rupees. How much change?",
+    "answer": 10,
+    "reveal": "50 minus 40 is 10 rupees."
+  },
+  {
+    "id": "money_l1_07",
+    "mode": "MONEY_CHANGE",
+    "level": 1,
+    "kind": "NUMBER",
+    "prompt": "A ball costs 60 rupees. You pay with 100 rupees. How much change?",
+    "answer": 40,
+    "reveal": "100 minus 60 is 40 rupees."
+  },
+  {
+    "id": "money_l1_08",
+    "mode": "MONEY_CHANGE",
+    "level": 1,
+    "kind": "NUMBER",
+    "prompt": "A notebook costs 30 rupees and a ruler costs 20 rupees. What is the total?",
+    "answer": 50,
+    "reveal": "The total is 50 rupees."
+  },
+  {
+    "id": "money_l1_09",
+    "mode": "MONEY_CHANGE",
+    "level": 1,
+    "kind": "NUMBER",
+    "prompt": "A sticker pack costs 20 rupees. You pay with 50 rupees. How much change?",
+    "answer": 30,
+    "reveal": "50 minus 20 is 30 rupees."
+  },
+  {
+    "id": "money_l1_10",
+    "mode": "MONEY_CHANGE",
+    "level": 1,
+    "kind": "NUMBER",
+    "prompt": "You buy 2 samosas for 20 rupees each. What is the total?",
+    "answer": 40,
+    "reveal": "2 times 20 is 40 rupees."
+  },
+  {
+    "id": "money_l1_11",
+    "mode": "MONEY_CHANGE",
+    "level": 1,
+    "kind": "NUMBER",
+    "prompt": "A mango costs 30 rupees. You pay with 50 rupees. How much change?",
+    "answer": 20,
+    "reveal": "50 minus 30 is 20 rupees."
+  },
+  {
+    "id": "money_l1_12",
+    "mode": "MONEY_CHANGE",
+    "level": 1,
+    "kind": "NUMBER",
+    "prompt": "Milk costs 40 rupees and bread costs 30 rupees. What is the total?",
+    "answer": 70,
+    "reveal": "The total is 70 rupees."
+  },
+  {
+    "id": "money_l1_13",
+    "mode": "MONEY_CHANGE",
+    "level": 1,
+    "kind": "NUMBER",
+    "prompt": "A crayon box costs 80 rupees. You pay with 100 rupees. How much change?",
+    "answer": 20,
+    "reveal": "100 minus 80 is 20 rupees."
+  },
+  {
+    "id": "money_l1_14",
+    "mode": "MONEY_CHANGE",
+    "level": 1,
+    "kind": "NUMBER",
+    "prompt": "You buy 3 candies for 10 rupees each. What is the total?",
+    "answer": 30,
+    "reveal": "3 times 10 is 30 rupees."
+  },
+  {
+    "id": "money_l1_15",
+    "mode": "MONEY_CHANGE",
+    "level": 1,
+    "kind": "NUMBER",
+    "prompt": "A kite costs 10 rupees. You pay with 50 rupees. How much change?",
+    "answer": 40,
+    "reveal": "50 minus 10 is 40 rupees."
+  },
+  {
+    "id": "money_l1_16",
+    "mode": "MONEY_CHANGE",
+    "level": 1,
+    "kind": "NUMBER",
+    "prompt": "A banana costs 10 rupees and an apple costs 40 rupees. What is the total?",
+    "answer": 50,
+    "reveal": "The total is 50 rupees."
+  },
+  {
+    "id": "money_l1_17",
+    "mode": "MONEY_CHANGE",
+    "level": 1,
+    "kind": "NUMBER",
+    "prompt": "A cap costs 50 rupees. You pay with 100 rupees. How much change?",
+    "answer": 50,
+    "reveal": "100 minus 50 is 50 rupees."
+  },
+  {
+    "id": "money_l1_18",
+    "mode": "MONEY_CHANGE",
+    "level": 1,
+    "kind": "NUMBER",
+    "prompt": "You buy 2 notebooks for 30 rupees each. What is the total?",
+    "answer": 60,
+    "reveal": "2 times 30 is 60 rupees."
+  },
+  {
+    "id": "money_l1_19",
+    "mode": "MONEY_CHANGE",
+    "level": 1,
+    "kind": "NUMBER",
+    "prompt": "A cup costs 90 rupees. You pay with 100 rupees. How much change?",
+    "answer": 10,
+    "reveal": "100 minus 90 is 10 rupees."
+  },
+  {
+    "id": "money_l1_20",
+    "mode": "MONEY_CHANGE",
+    "level": 1,
+    "kind": "NUMBER",
+    "prompt": "Chips cost 20 rupees and a bun costs 30 rupees. What is the total?",
+    "answer": 50,
+    "reveal": "The total is 50 rupees."
+  },
+  {
+    "id": "money_l2_01",
+    "mode": "MONEY_CHANGE",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "You buy 2 juices for 35 rupees each and pay with 100 rupees. How much change?",
+    "answer": 30,
+    "reveal": "Two juices cost 70 rupees, so change is 30 rupees."
+  },
+  {
+    "id": "money_l2_02",
+    "mode": "MONEY_CHANGE",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "A notebook is 45 rupees, a pen is 15 rupees, and an eraser is 10 rupees. Total?",
+    "answer": 70,
+    "reveal": "45 plus 15 plus 10 is 70 rupees."
+  },
+  {
+    "id": "money_l2_03",
+    "mode": "MONEY_CHANGE",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "A toy robot costs 125 rupees. You pay with 200 rupees. How much change?",
+    "answer": 75,
+    "reveal": "200 minus 125 is 75 rupees."
+  },
+  {
+    "id": "money_l2_04",
+    "mode": "MONEY_CHANGE",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "A sandwich costs 55 rupees and milk costs 25 rupees. What is the total?",
+    "answer": 80,
+    "reveal": "55 plus 25 is 80 rupees."
+  },
+  {
+    "id": "money_l2_05",
+    "mode": "MONEY_CHANGE",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "You buy 3 chocolates for 15 rupees each and pay with 100 rupees. How much change?",
+    "answer": 55,
+    "reveal": "Three chocolates cost 45 rupees, so change is 55 rupees."
+  },
+  {
+    "id": "money_l2_06",
+    "mode": "MONEY_CHANGE",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "A cricket ball costs 85 rupees. You pay with 100 rupees. How much change?",
+    "answer": 15,
+    "reveal": "100 minus 85 is 15 rupees."
+  },
+  {
+    "id": "money_l2_07",
+    "mode": "MONEY_CHANGE",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "You buy 2 dosas for 45 rupees each. What is the total?",
+    "answer": 90,
+    "reveal": "2 times 45 is 90 rupees."
+  },
+  {
+    "id": "money_l2_08",
+    "mode": "MONEY_CHANGE",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "A cap costs 135 rupees. You pay with 200 rupees. How much change?",
+    "answer": 65,
+    "reveal": "200 minus 135 is 65 rupees."
+  },
+  {
+    "id": "money_l2_09",
+    "mode": "MONEY_CHANGE",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "Chips cost 20 rupees, juice costs 35 rupees, and a cookie costs 15 rupees. Total?",
+    "answer": 70,
+    "reveal": "20 plus 35 plus 15 is 70 rupees."
+  },
+  {
+    "id": "money_l2_10",
+    "mode": "MONEY_CHANGE",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "A puzzle costs 165 rupees. You pay with 200 rupees. How much change?",
+    "answer": 35,
+    "reveal": "200 minus 165 is 35 rupees."
+  },
+  {
+    "id": "money_l2_11",
+    "mode": "MONEY_CHANGE",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "A comic book costs 65 rupees and a bookmark costs 15 rupees. What is the total?",
+    "answer": 80,
+    "reveal": "65 plus 15 is 80 rupees."
+  },
+  {
+    "id": "money_l2_12",
+    "mode": "MONEY_CHANGE",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "You buy 2 idlis plates for 30 rupees each and pay with 100 rupees. How much change?",
+    "answer": 40,
+    "reveal": "Two plates cost 60 rupees, so change is 40 rupees."
+  },
+  {
+    "id": "money_l2_13",
+    "mode": "MONEY_CHANGE",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "A water bottle costs 115 rupees. You pay with 200 rupees. How much change?",
+    "answer": 85,
+    "reveal": "200 minus 115 is 85 rupees."
+  },
+  {
+    "id": "money_l2_14",
+    "mode": "MONEY_CHANGE",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "Apples cost 55 rupees and oranges cost 35 rupees. What is the total?",
+    "answer": 90,
+    "reveal": "55 plus 35 is 90 rupees."
+  },
+  {
+    "id": "money_l2_15",
+    "mode": "MONEY_CHANGE",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "You buy 3 pens for 25 rupees each. What is the total?",
+    "answer": 75,
+    "reveal": "3 times 25 is 75 rupees."
+  },
+  {
+    "id": "money_l2_16",
+    "mode": "MONEY_CHANGE",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "A keychain costs 45 rupees. You pay with 100 rupees. How much change?",
+    "answer": 55,
+    "reveal": "100 minus 45 is 55 rupees."
+  },
+  {
+    "id": "money_l2_17",
+    "mode": "MONEY_CHANGE",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "A pencil box costs 145 rupees. You pay with 200 rupees. How much change?",
+    "answer": 55,
+    "reveal": "200 minus 145 is 55 rupees."
+  },
+  {
+    "id": "money_l2_18",
+    "mode": "MONEY_CHANGE",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "A bun is 15 rupees, butter is 45 rupees, and jam is 35 rupees. What is the total?",
+    "answer": 95,
+    "reveal": "15 plus 45 plus 35 is 95 rupees."
+  },
+  {
+    "id": "money_l2_19",
+    "mode": "MONEY_CHANGE",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "You buy 2 toy tops for 40 rupees each and pay with 100 rupees. How much change?",
+    "answer": 20,
+    "reveal": "Two tops cost 80 rupees, so change is 20 rupees."
+  },
+  {
+    "id": "money_l2_20",
+    "mode": "MONEY_CHANGE",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "A sketch book costs 75 rupees. You pay with 100 rupees. How much change?",
+    "answer": 25,
+    "reveal": "100 minus 75 is 25 rupees."
+  },
+  {
+    "id": "money_l2_21",
+    "mode": "MONEY_CHANGE",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "A muffin costs 35 rupees and hot chocolate costs 50 rupees. Total?",
+    "answer": 85,
+    "reveal": "35 plus 50 is 85 rupees."
+  },
+  {
+    "id": "money_l2_22",
+    "mode": "MONEY_CHANGE",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "You buy 4 erasers for 15 rupees each. What is the total?",
+    "answer": 60,
+    "reveal": "4 times 15 is 60 rupees."
+  },
+  {
+    "id": "money_l2_23",
+    "mode": "MONEY_CHANGE",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "A mug costs 175 rupees. You pay with 200 rupees. How much change?",
+    "answer": 25,
+    "reveal": "200 minus 175 is 25 rupees."
+  },
+  {
+    "id": "money_l2_24",
+    "mode": "MONEY_CHANGE",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "A pouch is 55 rupees and a scale is 25 rupees. You pay with 100 rupees. Change?",
+    "answer": 20,
+    "reveal": "The total is 80 rupees, so change is 20 rupees."
+  },
+  {
+    "id": "money_l2_25",
+    "mode": "MONEY_CHANGE",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "You buy 2 lassis for 35 rupees each. What is the total?",
+    "answer": 70,
+    "reveal": "2 times 35 is 70 rupees."
+  },
+  {
+    "id": "money_l2_26",
+    "mode": "MONEY_CHANGE",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "A frisbee costs 155 rupees. You pay with 200 rupees. How much change?",
+    "answer": 45,
+    "reveal": "200 minus 155 is 45 rupees."
+  },
+  {
+    "id": "money_l2_27",
+    "mode": "MONEY_CHANGE",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "You buy 3 bananas at 10 rupees each and 2 apples at 25 rupees each. Total?",
+    "answer": 80,
+    "reveal": "30 plus 50 is 80 rupees."
+  },
+  {
+    "id": "money_l2_28",
+    "mode": "MONEY_CHANGE",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "A coloring set costs 95 rupees. You pay with 100 rupees. How much change?",
+    "answer": 5,
+    "reveal": "100 minus 95 is 5 rupees."
+  },
+  {
+    "id": "money_l2_29",
+    "mode": "MONEY_CHANGE",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "A burger costs 75 rupees and fries cost 45 rupees. What is the total?",
+    "answer": 120,
+    "reveal": "75 plus 45 is 120 rupees."
+  },
+  {
+    "id": "money_l2_30",
+    "mode": "MONEY_CHANGE",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "You buy 2 tickets for 65 rupees each. What is the total?",
+    "answer": 130,
+    "reveal": "2 times 65 is 130 rupees."
+  },
+  {
+    "id": "money_l2_31",
+    "mode": "MONEY_CHANGE",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "A lantern costs 185 rupees. You pay with 200 rupees. How much change?",
+    "answer": 15,
+    "reveal": "200 minus 185 is 15 rupees."
+  },
+  {
+    "id": "money_l2_32",
+    "mode": "MONEY_CHANGE",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "Tea is 15 rupees, puff is 25 rupees, and cake is 35 rupees. Total?",
+    "answer": 75,
+    "reveal": "15 plus 25 plus 35 is 75 rupees."
+  },
+  {
+    "id": "money_l2_33",
+    "mode": "MONEY_CHANGE",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "A notebook costs 60 rupees. You pay with 100 rupees. How much change?",
+    "answer": 40,
+    "reveal": "100 minus 60 is 40 rupees."
+  },
+  {
+    "id": "money_l2_34",
+    "mode": "MONEY_CHANGE",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "You buy 3 ice creams for 20 rupees each and pay with 100 rupees. Change?",
+    "answer": 40,
+    "reveal": "Three ice creams cost 60 rupees, so change is 40 rupees."
+  },
+  {
+    "id": "money_l2_35",
+    "mode": "MONEY_CHANGE",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "A plant pot costs 120 rupees. You pay with 200 rupees. How much change?",
+    "answer": 80,
+    "reveal": "200 minus 120 is 80 rupees."
+  },
+  {
+    "id": "money_l2_36",
+    "mode": "MONEY_CHANGE",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "Curd costs 35 rupees and rice costs 65 rupees. What is the total?",
+    "answer": 100,
+    "reveal": "35 plus 65 is 100 rupees."
+  },
+  {
+    "id": "money_l2_37",
+    "mode": "MONEY_CHANGE",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "A bell costs 55 rupees. You pay with 100 rupees. How much change?",
+    "answer": 45,
+    "reveal": "100 minus 55 is 45 rupees."
+  },
+  {
+    "id": "money_l2_38",
+    "mode": "MONEY_CHANGE",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "You buy 2 mangoes for 55 rupees each. What is the total?",
+    "answer": 110,
+    "reveal": "2 times 55 is 110 rupees."
+  },
+  {
+    "id": "money_l2_39",
+    "mode": "MONEY_CHANGE",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "A ruler is 25 rupees and markers are 65 rupees. You pay with 100 rupees. Change?",
+    "answer": 10,
+    "reveal": "The total is 90 rupees, so change is 10 rupees."
+  },
+  {
+    "id": "money_l2_40",
+    "mode": "MONEY_CHANGE",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "A lamp costs 130 rupees. You pay with 200 rupees. How much change?",
+    "answer": 70,
+    "reveal": "200 minus 130 is 70 rupees."
+  },
+  {
+    "id": "money_l2_41",
+    "mode": "MONEY_CHANGE",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "Popcorn is 45 rupees and a drink is 30 rupees. What is the total?",
+    "answer": 75,
+    "reveal": "45 plus 30 is 75 rupees."
+  },
+  {
+    "id": "money_l2_42",
+    "mode": "MONEY_CHANGE",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "You buy 4 balloons for 10 rupees each and pay with 100 rupees. Change?",
+    "answer": 60,
+    "reveal": "Four balloons cost 40 rupees, so change is 60 rupees."
+  },
+  {
+    "id": "money_l2_43",
+    "mode": "MONEY_CHANGE",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "A skipping rope costs 110 rupees. You pay with 200 rupees. How much change?",
+    "answer": 90,
+    "reveal": "200 minus 110 is 90 rupees."
+  },
+  {
+    "id": "money_l2_44",
+    "mode": "MONEY_CHANGE",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "Peanuts cost 25 rupees, dates cost 45 rupees, and raisins cost 30 rupees. Total?",
+    "answer": 100,
+    "reveal": "25 plus 45 plus 30 is 100 rupees."
+  },
+  {
+    "id": "money_l2_45",
+    "mode": "MONEY_CHANGE",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "A hat costs 65 rupees. You pay with 100 rupees. How much change?",
+    "answer": 35,
+    "reveal": "100 minus 65 is 35 rupees."
+  },
+  {
+    "id": "money_l2_46",
+    "mode": "MONEY_CHANGE",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "You buy 2 jars for 75 rupees each. What is the total?",
+    "answer": 150,
+    "reveal": "2 times 75 is 150 rupees."
+  },
+  {
+    "id": "money_l2_47",
+    "mode": "MONEY_CHANGE",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "A compass costs 105 rupees. You pay with 200 rupees. How much change?",
+    "answer": 95,
+    "reveal": "200 minus 105 is 95 rupees."
+  },
+  {
+    "id": "money_l2_48",
+    "mode": "MONEY_CHANGE",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "A soap costs 35 rupees and a comb costs 25 rupees. Total?",
+    "answer": 60,
+    "reveal": "35 plus 25 is 60 rupees."
+  },
+  {
+    "id": "money_l2_49",
+    "mode": "MONEY_CHANGE",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "You buy 3 cups for 25 rupees each and pay with 100 rupees. Change?",
+    "answer": 25,
+    "reveal": "Three cups cost 75 rupees, so change is 25 rupees."
+  },
+  {
+    "id": "money_l2_50",
+    "mode": "MONEY_CHANGE",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "A wallet costs 190 rupees. You pay with 200 rupees. How much change?",
+    "answer": 10,
+    "reveal": "200 minus 190 is 10 rupees."
+  },
+  {
+    "id": "money_l3_01",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "You buy 3 juices for 35 rupees each and pay with 200 rupees. How much change?",
+    "answer": 95,
+    "reveal": "Three juices cost 105 rupees, so change is 95 rupees."
+  },
+  {
+    "id": "money_l3_02",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "A board game costs 320 rupees and you have 245 rupees. How many more rupees do you need?",
+    "answer": 75,
+    "reveal": "320 minus 245 is 75 rupees."
+  },
+  {
+    "id": "money_l3_03",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "You buy 2 books for 140 rupees each and pay with 500 rupees. How much change?",
+    "answer": 220,
+    "reveal": "Two books cost 280 rupees, so change is 220 rupees."
+  },
+  {
+    "id": "money_l3_04",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "A bat is 365 rupees and a ball is 85 rupees. You pay with 500 rupees. How much change?",
+    "answer": 50,
+    "reveal": "The total is 450 rupees, so change is 50 rupees."
+  },
+  {
+    "id": "money_l3_05",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "You buy 4 movie tickets for 60 rupees each and pay with 500 rupees. How much change?",
+    "answer": 260,
+    "reveal": "Four tickets cost 240 rupees, so change is 260 rupees."
+  },
+  {
+    "id": "money_l3_06",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "A backpack costs 450 rupees and you have 375 rupees. How many more rupees do you need?",
+    "answer": 75,
+    "reveal": "450 minus 375 is 75 rupees."
+  },
+  {
+    "id": "money_l3_07",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "You buy 3 samosas at 15 rupees each and 2 teas at 20 rupees each. Total?",
+    "answer": 85,
+    "reveal": "45 plus 40 is 85 rupees."
+  },
+  {
+    "id": "money_l3_08",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "A building set costs 425 rupees. You pay with 500 rupees. How much change?",
+    "answer": 75,
+    "reveal": "500 minus 425 is 75 rupees."
+  },
+  {
+    "id": "money_l3_09",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "You buy 2 shirts for 190 rupees each and pay with 500 rupees. How much change?",
+    "answer": 120,
+    "reveal": "Two shirts cost 380 rupees, so change is 120 rupees."
+  },
+  {
+    "id": "money_l3_10",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "A watch costs 500 rupees and you have 340 rupees. How many more rupees do you need?",
+    "answer": 160,
+    "reveal": "500 minus 340 is 160 rupees."
+  },
+  {
+    "id": "money_l3_11",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "A helmet costs 380 rupees and you have 295 rupees. How many more rupees do you need?",
+    "answer": 85,
+    "reveal": "380 minus 295 is 85 rupees."
+  },
+  {
+    "id": "money_l3_12",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "You buy 3 notebooks for 45 rupees each and pay with 200 rupees. How much change?",
+    "answer": 65,
+    "reveal": "Three notebooks cost 135 rupees, so change is 65 rupees."
+  },
+  {
+    "id": "money_l3_13",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "A football costs 410 rupees. You pay with 500 rupees. How much change?",
+    "answer": 90,
+    "reveal": "500 minus 410 is 90 rupees."
+  },
+  {
+    "id": "money_l3_14",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "You buy 2 pizzas for 165 rupees each and pay with 500 rupees. How much change?",
+    "answer": 170,
+    "reveal": "Two pizzas cost 330 rupees, so change is 170 rupees."
+  },
+  {
+    "id": "money_l3_15",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "A globe costs 460 rupees and you have 315 rupees. How many more rupees do you need?",
+    "answer": 145,
+    "reveal": "460 minus 315 is 145 rupees."
+  },
+  {
+    "id": "money_l3_16",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "You buy 4 pens for 25 rupees each and 2 pads for 45 rupees each. Total?",
+    "answer": 190,
+    "reveal": "100 plus 90 is 190 rupees."
+  },
+  {
+    "id": "money_l3_17",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "A pair of shoes costs 475 rupees. You pay with 500 rupees. How much change?",
+    "answer": 25,
+    "reveal": "500 minus 475 is 25 rupees."
+  },
+  {
+    "id": "money_l3_18",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "You buy 3 boxes for 75 rupees each and pay with 500 rupees. How much change?",
+    "answer": 275,
+    "reveal": "Three boxes cost 225 rupees, so change is 275 rupees."
+  },
+  {
+    "id": "money_l3_19",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "A racket costs 390 rupees and you have 245 rupees. How many more rupees do you need?",
+    "answer": 145,
+    "reveal": "390 minus 245 is 145 rupees."
+  },
+  {
+    "id": "money_l3_20",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "You buy 2 lunch boxes for 125 rupees each and pay with 500 rupees. Change?",
+    "answer": 250,
+    "reveal": "Two lunch boxes cost 250 rupees, so change is 250 rupees."
+  },
+  {
+    "id": "money_l3_21",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "A toy train costs 345 rupees and tracks cost 115 rupees. Pay with 500 rupees. Change?",
+    "answer": 40,
+    "reveal": "The total is 460 rupees, so change is 40 rupees."
+  },
+  {
+    "id": "money_l3_22",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "You buy 5 stickers packs at 25 rupees each. How much do you pay?",
+    "answer": 125,
+    "reveal": "5 times 25 is 125 rupees."
+  },
+  {
+    "id": "money_l3_23",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "A desk lamp costs 430 rupees and you have 280 rupees. How many more rupees do you need?",
+    "answer": 150,
+    "reveal": "430 minus 280 is 150 rupees."
+  },
+  {
+    "id": "money_l3_24",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "You buy 3 cakes at 80 rupees each and pay with 500 rupees. How much change?",
+    "answer": 260,
+    "reveal": "Three cakes cost 240 rupees, so change is 260 rupees."
+  },
+  {
+    "id": "money_l3_25",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "A chessboard costs 295 rupees. You pay with 500 rupees. How much change?",
+    "answer": 205,
+    "reveal": "500 minus 295 is 205 rupees."
+  },
+  {
+    "id": "money_l3_26",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "You buy 2 umbrellas at 155 rupees each. What is the total?",
+    "answer": 310,
+    "reveal": "2 times 155 is 310 rupees."
+  },
+  {
+    "id": "money_l3_27",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "A jacket costs 485 rupees and you have 330 rupees. How many more rupees do you need?",
+    "answer": 155,
+    "reveal": "485 minus 330 is 155 rupees."
+  },
+  {
+    "id": "money_l3_28",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "You buy 4 burgers at 55 rupees each and pay with 500 rupees. How much change?",
+    "answer": 280,
+    "reveal": "Four burgers cost 220 rupees, so change is 280 rupees."
+  },
+  {
+    "id": "money_l3_29",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "A telescope costs 440 rupees. You pay with 500 rupees. How much change?",
+    "answer": 60,
+    "reveal": "500 minus 440 is 60 rupees."
+  },
+  {
+    "id": "money_l3_30",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "You buy 3 packets of biscuits at 30 rupees each and 2 milks at 45 rupees each. Total?",
+    "answer": 180,
+    "reveal": "90 plus 90 is 180 rupees."
+  },
+  {
+    "id": "money_l3_31",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "A car toy costs 275 rupees. You pay with 500 rupees. How much change?",
+    "answer": 225,
+    "reveal": "500 minus 275 is 225 rupees."
+  },
+  {
+    "id": "money_l3_32",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "A kite kit costs 260 rupees and you have 175 rupees. How many more rupees do you need?",
+    "answer": 85,
+    "reveal": "260 minus 175 is 85 rupees."
+  },
+  {
+    "id": "money_l3_33",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "You buy 2 headphones cases at 115 rupees each and pay with 500 rupees. Change?",
+    "answer": 270,
+    "reveal": "Two cases cost 230 rupees, so change is 270 rupees."
+  },
+  {
+    "id": "money_l3_34",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "A clock costs 315 rupees. You pay with 500 rupees. How much change?",
+    "answer": 185,
+    "reveal": "500 minus 315 is 185 rupees."
+  },
+  {
+    "id": "money_l3_35",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "You buy 4 pencils at 15 rupees each and 3 notebooks at 40 rupees each. Total?",
+    "answer": 180,
+    "reveal": "60 plus 120 is 180 rupees."
+  },
+  {
+    "id": "money_l3_36",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "A tent toy costs 490 rupees and you have 365 rupees. How many more rupees do you need?",
+    "answer": 125,
+    "reveal": "490 minus 365 is 125 rupees."
+  },
+  {
+    "id": "money_l3_37",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "You buy 3 storybooks at 95 rupees each and pay with 500 rupees. Change?",
+    "answer": 215,
+    "reveal": "Three books cost 285 rupees, so change is 215 rupees."
+  },
+  {
+    "id": "money_l3_38",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "A bowl costs 180 rupees and a plate costs 140 rupees. Pay with 500 rupees. Change?",
+    "answer": 180,
+    "reveal": "The total is 320 rupees, so change is 180 rupees."
+  },
+  {
+    "id": "money_l3_39",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "You buy 5 mangoes at 30 rupees each and pay with 200 rupees. How much change?",
+    "answer": 50,
+    "reveal": "Five mangoes cost 150 rupees, so change is 50 rupees."
+  },
+  {
+    "id": "money_l3_40",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "A raincoat costs 350 rupees and you have 225 rupees. How many more rupees do you need?",
+    "answer": 125,
+    "reveal": "350 minus 225 is 125 rupees."
+  },
+  {
+    "id": "money_l3_41",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "A bottle is 215 rupees and a flask is 175 rupees. What is the total?",
+    "answer": 390,
+    "reveal": "215 plus 175 is 390 rupees."
+  },
+  {
+    "id": "money_l3_42",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "You buy 2 sets of paints at 135 rupees each and pay with 500 rupees. Change?",
+    "answer": 230,
+    "reveal": "Two sets cost 270 rupees, so change is 230 rupees."
+  },
+  {
+    "id": "money_l3_43",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "A thermos costs 370 rupees. You pay with 500 rupees. How much change?",
+    "answer": 130,
+    "reveal": "500 minus 370 is 130 rupees."
+  },
+  {
+    "id": "money_l3_44",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "A puzzle box costs 415 rupees and you have 290 rupees. How many more rupees do you need?",
+    "answer": 125,
+    "reveal": "415 minus 290 is 125 rupees."
+  },
+  {
+    "id": "money_l3_45",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "You buy 3 ice cream tubs at 70 rupees each and pay with 500 rupees. Change?",
+    "answer": 290,
+    "reveal": "Three tubs cost 210 rupees, so change is 290 rupees."
+  },
+  {
+    "id": "money_l3_46",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "A pillow costs 285 rupees. You pay with 500 rupees. How much change?",
+    "answer": 215,
+    "reveal": "500 minus 285 is 215 rupees."
+  },
+  {
+    "id": "money_l3_47",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "You buy 4 coffees at 35 rupees each. What is the total?",
+    "answer": 140,
+    "reveal": "4 times 35 is 140 rupees."
+  },
+  {
+    "id": "money_l3_48",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "A calendar costs 240 rupees and you have 165 rupees. How many more rupees do you need?",
+    "answer": 75,
+    "reveal": "240 minus 165 is 75 rupees."
+  },
+  {
+    "id": "money_l3_49",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "You buy 2 badminton bats at 175 rupees each and pay with 500 rupees. Change?",
+    "answer": 150,
+    "reveal": "Two bats cost 350 rupees, so change is 150 rupees."
+  },
+  {
+    "id": "money_l3_50",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "A toaster costs 465 rupees. You pay with 500 rupees. How much change?",
+    "answer": 35,
+    "reveal": "500 minus 465 is 35 rupees."
+  },
+  {
+    "id": "money_l3_51",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "You buy 3 cups of soup at 55 rupees each and pay with 200 rupees. Change?",
+    "answer": 35,
+    "reveal": "Three soups cost 165 rupees, so change is 35 rupees."
+  },
+  {
+    "id": "money_l3_52",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "A cushion costs 310 rupees and you have 195 rupees. How many more rupees do you need?",
+    "answer": 115,
+    "reveal": "310 minus 195 is 115 rupees."
+  },
+  {
+    "id": "money_l3_53",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "You buy 2 sunglasses at 145 rupees each and pay with 500 rupees. Change?",
+    "answer": 210,
+    "reveal": "Two sunglasses cost 290 rupees, so change is 210 rupees."
+  },
+  {
+    "id": "money_l3_54",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "A towel is 225 rupees and soap is 65 rupees. Pay with 500 rupees. Change?",
+    "answer": 210,
+    "reveal": "The total is 290 rupees, so change is 210 rupees."
+  },
+  {
+    "id": "money_l3_55",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "You buy 5 juice cans at 35 rupees each. What is the total?",
+    "answer": 175,
+    "reveal": "5 times 35 is 175 rupees."
+  },
+  {
+    "id": "money_l3_56",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "A speaker toy costs 495 rupees and you have 350 rupees. How many more rupees do you need?",
+    "answer": 145,
+    "reveal": "495 minus 350 is 145 rupees."
+  },
+  {
+    "id": "money_l3_57",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "You buy 3 boxes of crayons at 60 rupees each and pay with 500 rupees. Change?",
+    "answer": 320,
+    "reveal": "Three boxes cost 180 rupees, so change is 320 rupees."
+  },
+  {
+    "id": "money_l3_58",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "A scooter bell costs 165 rupees. You pay with 500 rupees. How much change?",
+    "answer": 335,
+    "reveal": "500 minus 165 is 335 rupees."
+  },
+  {
+    "id": "money_l3_59",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "You buy 2 scarves at 185 rupees each and pay with 500 rupees. Change?",
+    "answer": 130,
+    "reveal": "Two scarves cost 370 rupees, so change is 130 rupees."
+  },
+  {
+    "id": "money_l3_60",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "A dictionary costs 335 rupees and you have 240 rupees. How many more rupees do you need?",
+    "answer": 95,
+    "reveal": "335 minus 240 is 95 rupees."
+  },
+  {
+    "id": "money_l3_61",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "A bat is 290 rupees and gloves are 160 rupees. Pay with 500 rupees. Change?",
+    "answer": 50,
+    "reveal": "The total is 450 rupees, so change is 50 rupees."
+  },
+  {
+    "id": "money_l3_62",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "You buy 4 notebooks at 55 rupees each. What is the total?",
+    "answer": 220,
+    "reveal": "4 times 55 is 220 rupees."
+  },
+  {
+    "id": "money_l3_63",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "A diary costs 270 rupees and you have 185 rupees. How many more rupees do you need?",
+    "answer": 85,
+    "reveal": "270 minus 185 is 85 rupees."
+  },
+  {
+    "id": "money_l3_64",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "You buy 3 dolls at 120 rupees each and pay with 500 rupees. Change?",
+    "answer": 140,
+    "reveal": "Three dolls cost 360 rupees, so change is 140 rupees."
+  },
+  {
+    "id": "money_l3_65",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "A kettle costs 395 rupees. You pay with 500 rupees. How much change?",
+    "answer": 105,
+    "reveal": "500 minus 395 is 105 rupees."
+  },
+  {
+    "id": "money_l3_66",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "You buy 2 lunch trays at 130 rupees each and 1 bottle for 90 rupees. Total?",
+    "answer": 350,
+    "reveal": "260 plus 90 is 350 rupees."
+  },
+  {
+    "id": "money_l3_67",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "A math kit costs 405 rupees and you have 280 rupees. How many more rupees do you need?",
+    "answer": 125,
+    "reveal": "405 minus 280 is 125 rupees."
+  },
+  {
+    "id": "money_l3_68",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "You buy 3 mugs at 65 rupees each and pay with 500 rupees. Change?",
+    "answer": 305,
+    "reveal": "Three mugs cost 195 rupees, so change is 305 rupees."
+  },
+  {
+    "id": "money_l3_69",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "A basket costs 235 rupees. You pay with 500 rupees. How much change?",
+    "answer": 265,
+    "reveal": "500 minus 235 is 265 rupees."
+  },
+  {
+    "id": "money_l3_70",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "You buy 2 sweaters at 210 rupees each and pay with 500 rupees. Change?",
+    "answer": 80,
+    "reveal": "Two sweaters cost 420 rupees, so change is 80 rupees."
+  },
+  {
+    "id": "money_l3_71",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "A plant costs 175 rupees and soil costs 85 rupees. Pay with 500 rupees. Change?",
+    "answer": 240,
+    "reveal": "The total is 260 rupees, so change is 240 rupees."
+  },
+  {
+    "id": "money_l3_72",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "You buy 5 keychains at 40 rupees each and pay with 500 rupees. Change?",
+    "answer": 300,
+    "reveal": "Five keychains cost 200 rupees, so change is 300 rupees."
+  },
+  {
+    "id": "money_l3_73",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "A board costs 360 rupees and you have 215 rupees. How many more rupees do you need?",
+    "answer": 145,
+    "reveal": "360 minus 215 is 145 rupees."
+  },
+  {
+    "id": "money_l3_74",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "You buy 3 lanterns at 90 rupees each and pay with 500 rupees. Change?",
+    "answer": 230,
+    "reveal": "Three lanterns cost 270 rupees, so change is 230 rupees."
+  },
+  {
+    "id": "money_l3_75",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "A tiffin bag costs 255 rupees. You pay with 500 rupees. How much change?",
+    "answer": 245,
+    "reveal": "500 minus 255 is 245 rupees."
+  },
+  {
+    "id": "money_l3_76",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "You buy 2 pairs of socks at 65 rupees each and 1 cap for 120 rupees. Total?",
+    "answer": 250,
+    "reveal": "130 plus 120 is 250 rupees."
+  },
+  {
+    "id": "money_l3_77",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "A globe lamp costs 470 rupees and you have 385 rupees. How many more rupees do you need?",
+    "answer": 85,
+    "reveal": "470 minus 385 is 85 rupees."
+  },
+  {
+    "id": "money_l3_78",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "You buy 4 juice bottles at 45 rupees each and pay with 200 rupees. Change?",
+    "answer": 20,
+    "reveal": "Four bottles cost 180 rupees, so change is 20 rupees."
+  },
+  {
+    "id": "money_l3_79",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "A helmet lock costs 325 rupees. You pay with 500 rupees. How much change?",
+    "answer": 175,
+    "reveal": "500 minus 325 is 175 rupees."
+  },
+  {
+    "id": "money_l3_80",
+    "mode": "MONEY_CHANGE",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "You buy 2 art kits at 195 rupees each and pay with 500 rupees. Change?",
+    "answer": 110,
+    "reveal": "Two kits cost 390 rupees, so change is 110 rupees."
+  },
+  {
+    "id": "money_l4_01",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A school bag costs 640 rupees. You pay with 1000 rupees. How much change?",
+    "answer": 360,
+    "reveal": "1000 minus 640 is 360 rupees."
+  },
+  {
+    "id": "money_l4_02",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A pair of shoes costs 785 rupees. You pay with 1000 rupees. How much change?",
+    "answer": 215,
+    "reveal": "1000 minus 785 is 215 rupees."
+  },
+  {
+    "id": "money_l4_03",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A cricket bat costs 825 rupees. You pay with 1000 rupees. How much change?",
+    "answer": 175,
+    "reveal": "1000 minus 825 is 175 rupees."
+  },
+  {
+    "id": "money_l4_04",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A jacket costs 590 rupees. You pay with 1000 rupees. How much change?",
+    "answer": 410,
+    "reveal": "1000 minus 590 is 410 rupees."
+  },
+  {
+    "id": "money_l4_05",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A smartwatch strap costs 435 rupees. You pay with 1000 rupees. How much change?",
+    "answer": 565,
+    "reveal": "1000 minus 435 is 565 rupees."
+  },
+  {
+    "id": "money_l4_06",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A board game is 520 rupees and a puzzle is 245 rupees. Pay with 1000 rupees. Change?",
+    "answer": 235,
+    "reveal": "The total is 765 rupees, so change is 235 rupees."
+  },
+  {
+    "id": "money_l4_07",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A shirt is 480 rupees and a cap is 190 rupees. Pay with 1000 rupees. Change?",
+    "answer": 330,
+    "reveal": "The total is 670 rupees, so change is 330 rupees."
+  },
+  {
+    "id": "money_l4_08",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A kettle costs 695 rupees. You pay with 1000 rupees. How much change?",
+    "answer": 305,
+    "reveal": "1000 minus 695 is 305 rupees."
+  },
+  {
+    "id": "money_l4_09",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A football is 540 rupees and a pump is 215 rupees. Pay with 1000 rupees. Change?",
+    "answer": 245,
+    "reveal": "The total is 755 rupees, so change is 245 rupees."
+  },
+  {
+    "id": "money_l4_10",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A helmet costs 860 rupees. You pay with 1000 rupees. How much change?",
+    "answer": 140,
+    "reveal": "1000 minus 860 is 140 rupees."
+  },
+  {
+    "id": "money_l4_11",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A toy robot costs 730 rupees. You pay with 1000 rupees. How much change?",
+    "answer": 270,
+    "reveal": "1000 minus 730 is 270 rupees."
+  },
+  {
+    "id": "money_l4_12",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A dinner set is 615 rupees and spoons are 185 rupees. Pay with 1000 rupees. Change?",
+    "answer": 200,
+    "reveal": "The total is 800 rupees, so change is 200 rupees."
+  },
+  {
+    "id": "money_l4_13",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A backpack costs 915 rupees. You pay with 1000 rupees. How much change?",
+    "answer": 85,
+    "reveal": "1000 minus 915 is 85 rupees."
+  },
+  {
+    "id": "money_l4_14",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A lamp is 450 rupees and a bulb is 120 rupees. Pay with 1000 rupees. Change?",
+    "answer": 430,
+    "reveal": "The total is 570 rupees, so change is 430 rupees."
+  },
+  {
+    "id": "money_l4_15",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A dictionary costs 575 rupees. You pay with 1000 rupees. How much change?",
+    "answer": 425,
+    "reveal": "1000 minus 575 is 425 rupees."
+  },
+  {
+    "id": "money_l4_16",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A tiffin box is 390 rupees and a bottle is 270 rupees. Pay with 1000 rupees. Change?",
+    "answer": 340,
+    "reveal": "The total is 660 rupees, so change is 340 rupees."
+  },
+  {
+    "id": "money_l4_17",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A thermos flask costs 680 rupees. You pay with 1000 rupees. How much change?",
+    "answer": 320,
+    "reveal": "1000 minus 680 is 320 rupees."
+  },
+  {
+    "id": "money_l4_18",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A toy train is 745 rupees and batteries are 95 rupees. Pay with 1000 rupees. Change?",
+    "answer": 160,
+    "reveal": "The total is 840 rupees, so change is 160 rupees."
+  },
+  {
+    "id": "money_l4_19",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A wall clock costs 525 rupees. You pay with 1000 rupees. How much change?",
+    "answer": 475,
+    "reveal": "1000 minus 525 is 475 rupees."
+  },
+  {
+    "id": "money_l4_20",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A blanket is 650 rupees and a pillow is 220 rupees. Pay with 1000 rupees. Change?",
+    "answer": 130,
+    "reveal": "The total is 870 rupees, so change is 130 rupees."
+  },
+  {
+    "id": "money_l4_21",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A badminton racket costs 840 rupees. You pay with 1000 rupees. How much change?",
+    "answer": 160,
+    "reveal": "1000 minus 840 is 160 rupees."
+  },
+  {
+    "id": "money_l4_22",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A kurta is 560 rupees and sandals are 330 rupees. Pay with 1000 rupees. Change?",
+    "answer": 110,
+    "reveal": "The total is 890 rupees, so change is 110 rupees."
+  },
+  {
+    "id": "money_l4_23",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A telescope toy costs 770 rupees. You pay with 1000 rupees. How much change?",
+    "answer": 230,
+    "reveal": "1000 minus 770 is 230 rupees."
+  },
+  {
+    "id": "money_l4_24",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A book is 345 rupees and a notebook pack is 215 rupees. Pay with 1000 rupees. Change?",
+    "answer": 440,
+    "reveal": "The total is 560 rupees, so change is 440 rupees."
+  },
+  {
+    "id": "money_l4_25",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A mini speaker costs 895 rupees. You pay with 1000 rupees. How much change?",
+    "answer": 105,
+    "reveal": "1000 minus 895 is 105 rupees."
+  },
+  {
+    "id": "money_l4_26",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A raincoat is 470 rupees and an umbrella is 260 rupees. Pay with 1000 rupees. Change?",
+    "answer": 270,
+    "reveal": "The total is 730 rupees, so change is 270 rupees."
+  },
+  {
+    "id": "money_l4_27",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A roller skate set costs 940 rupees. You pay with 1000 rupees. How much change?",
+    "answer": 60,
+    "reveal": "1000 minus 940 is 60 rupees."
+  },
+  {
+    "id": "money_l4_28",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A rice bag is 580 rupees and oil is 240 rupees. Pay with 1000 rupees. Change?",
+    "answer": 180,
+    "reveal": "The total is 820 rupees, so change is 180 rupees."
+  },
+  {
+    "id": "money_l4_29",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A watch costs 610 rupees. You pay with 1000 rupees. How much change?",
+    "answer": 390,
+    "reveal": "1000 minus 610 is 390 rupees."
+  },
+  {
+    "id": "money_l4_30",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A chessboard is 425 rupees and a timer is 350 rupees. Pay with 1000 rupees. Change?",
+    "answer": 225,
+    "reveal": "The total is 775 rupees, so change is 225 rupees."
+  },
+  {
+    "id": "money_l4_31",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "You buy 3 books for 145 rupees each and pay with 500 rupees. How much change?",
+    "answer": 65,
+    "reveal": "Three books cost 435 rupees, so change is 65 rupees."
+  },
+  {
+    "id": "money_l4_32",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "You buy 4 movie tickets for 180 rupees each and pay with 1000 rupees. Change?",
+    "answer": 280,
+    "reveal": "Four tickets cost 720 rupees, so change is 280 rupees."
+  },
+  {
+    "id": "money_l4_33",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "You buy 5 juices for 45 rupees each and pay with 500 rupees. How much change?",
+    "answer": 275,
+    "reveal": "Five juices cost 225 rupees, so change is 275 rupees."
+  },
+  {
+    "id": "money_l4_34",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "You buy 3 pizzas for 210 rupees each and pay with 1000 rupees. How much change?",
+    "answer": 370,
+    "reveal": "Three pizzas cost 630 rupees, so change is 370 rupees."
+  },
+  {
+    "id": "money_l4_35",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "You buy 6 notebooks for 55 rupees each and pay with 500 rupees. How much change?",
+    "answer": 170,
+    "reveal": "Six notebooks cost 330 rupees, so change is 170 rupees."
+  },
+  {
+    "id": "money_l4_36",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "You buy 4 shirts for 220 rupees each and pay with 1000 rupees. How much change?",
+    "answer": 120,
+    "reveal": "Four shirts cost 880 rupees, so change is 120 rupees."
+  },
+  {
+    "id": "money_l4_37",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "You buy 5 burgers for 75 rupees each and pay with 500 rupees. How much change?",
+    "answer": 125,
+    "reveal": "Five burgers cost 375 rupees, so change is 125 rupees."
+  },
+  {
+    "id": "money_l4_38",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "You buy 3 bottles for 160 rupees each and pay with 500 rupees. How much change?",
+    "answer": 20,
+    "reveal": "Three bottles cost 480 rupees, so change is 20 rupees."
+  },
+  {
+    "id": "money_l4_39",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "You buy 2 jackets for 390 rupees each and pay with 1000 rupees. How much change?",
+    "answer": 220,
+    "reveal": "Two jackets cost 780 rupees, so change is 220 rupees."
+  },
+  {
+    "id": "money_l4_40",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "You buy 8 pens for 35 rupees each and pay with 500 rupees. How much change?",
+    "answer": 220,
+    "reveal": "Eight pens cost 280 rupees, so change is 220 rupees."
+  },
+  {
+    "id": "money_l4_41",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "You buy 4 ice cream tubs for 125 rupees each and pay with 1000 rupees. Change?",
+    "answer": 500,
+    "reveal": "Four tubs cost 500 rupees, so change is 500 rupees."
+  },
+  {
+    "id": "money_l4_42",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "You buy 3 toy cars for 195 rupees each and pay with 1000 rupees. Change?",
+    "answer": 415,
+    "reveal": "Three toy cars cost 585 rupees, so change is 415 rupees."
+  },
+  {
+    "id": "money_l4_43",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "You buy 6 samosas for 25 rupees each and pay with 500 rupees. How much change?",
+    "answer": 350,
+    "reveal": "Six samosas cost 150 rupees, so change is 350 rupees."
+  },
+  {
+    "id": "money_l4_44",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "You buy 5 plates of dosa for 85 rupees each and pay with 500 rupees. Change?",
+    "answer": 75,
+    "reveal": "Five dosas cost 425 rupees, so change is 75 rupees."
+  },
+  {
+    "id": "money_l4_45",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "You buy 4 pillows for 165 rupees each and pay with 1000 rupees. How much change?",
+    "answer": 340,
+    "reveal": "Four pillows cost 660 rupees, so change is 340 rupees."
+  },
+  {
+    "id": "money_l4_46",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "You buy 7 candy boxes for 40 rupees each and pay with 500 rupees. Change?",
+    "answer": 220,
+    "reveal": "Seven boxes cost 280 rupees, so change is 220 rupees."
+  },
+  {
+    "id": "money_l4_47",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "You buy 3 art kits for 240 rupees each and pay with 1000 rupees. Change?",
+    "answer": 280,
+    "reveal": "Three art kits cost 720 rupees, so change is 280 rupees."
+  },
+  {
+    "id": "money_l4_48",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "You buy 4 mugs for 95 rupees each and pay with 500 rupees. How much change?",
+    "answer": 120,
+    "reveal": "Four mugs cost 380 rupees, so change is 120 rupees."
+  },
+  {
+    "id": "money_l4_49",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "You buy 2 globes for 340 rupees each and pay with 1000 rupees. Change?",
+    "answer": 320,
+    "reveal": "Two globes cost 680 rupees, so change is 320 rupees."
+  },
+  {
+    "id": "money_l4_50",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "You buy 9 pencils for 15 rupees each and pay with 500 rupees. How much change?",
+    "answer": 365,
+    "reveal": "Nine pencils cost 135 rupees, so change is 365 rupees."
+  },
+  {
+    "id": "money_l4_51",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "You buy 3 caps for 135 rupees each and pay with 500 rupees. How much change?",
+    "answer": 95,
+    "reveal": "Three caps cost 405 rupees, so change is 95 rupees."
+  },
+  {
+    "id": "money_l4_52",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "You buy 5 mango boxes for 150 rupees each and pay with 1000 rupees. Change?",
+    "answer": 250,
+    "reveal": "Five boxes cost 750 rupees, so change is 250 rupees."
+  },
+  {
+    "id": "money_l4_53",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "You buy 4 cookie tins for 110 rupees each and pay with 500 rupees. Change?",
+    "answer": 60,
+    "reveal": "Four tins cost 440 rupees, so change is 60 rupees."
+  },
+  {
+    "id": "money_l4_54",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "You buy 6 coffees for 65 rupees each and pay with 500 rupees. How much change?",
+    "answer": 110,
+    "reveal": "Six coffees cost 390 rupees, so change is 110 rupees."
+  },
+  {
+    "id": "money_l4_55",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "You buy 2 toy drones for 420 rupees each and pay with 1000 rupees. Change?",
+    "answer": 160,
+    "reveal": "Two drones cost 840 rupees, so change is 160 rupees."
+  },
+  {
+    "id": "money_l4_56",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "You buy 3 diaries for 115 rupees each and pay with 500 rupees. Change?",
+    "answer": 155,
+    "reveal": "Three diaries cost 345 rupees, so change is 155 rupees."
+  },
+  {
+    "id": "money_l4_57",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "You buy 5 comic books for 90 rupees each and pay with 1000 rupees. Change?",
+    "answer": 550,
+    "reveal": "Five comics cost 450 rupees, so change is 550 rupees."
+  },
+  {
+    "id": "money_l4_58",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "You buy 4 umbrellas for 215 rupees each and pay with 1000 rupees. Change?",
+    "answer": 140,
+    "reveal": "Four umbrellas cost 860 rupees, so change is 140 rupees."
+  },
+  {
+    "id": "money_l4_59",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "You buy 8 juice cans for 30 rupees each and pay with 500 rupees. Change?",
+    "answer": 260,
+    "reveal": "Eight cans cost 240 rupees, so change is 260 rupees."
+  },
+  {
+    "id": "money_l4_60",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "You buy 3 puzzles for 260 rupees each and pay with 1000 rupees. Change?",
+    "answer": 220,
+    "reveal": "Three puzzles cost 780 rupees, so change is 220 rupees."
+  },
+  {
+    "id": "money_l4_61",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A bicycle bell set is 650 rupees and you have 485 rupees. How many more rupees do you need?",
+    "answer": 165,
+    "reveal": "650 minus 485 is 165 rupees."
+  },
+  {
+    "id": "money_l4_62",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A jacket costs 890 rupees and you have 645 rupees. How many more rupees do you need?",
+    "answer": 245,
+    "reveal": "890 minus 645 is 245 rupees."
+  },
+  {
+    "id": "money_l4_63",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A skateboard costs 950 rupees and you have 710 rupees. How many more rupees do you need?",
+    "answer": 240,
+    "reveal": "950 minus 710 is 240 rupees."
+  },
+  {
+    "id": "money_l4_64",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A pair of boots costs 780 rupees and you have 535 rupees. How many more rupees do you need?",
+    "answer": 245,
+    "reveal": "780 minus 535 is 245 rupees."
+  },
+  {
+    "id": "money_l4_65",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A tent costs 1000 rupees and you have 675 rupees. How many more rupees do you need?",
+    "answer": 325,
+    "reveal": "1000 minus 675 is 325 rupees."
+  },
+  {
+    "id": "money_l4_66",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A piano keyboard stand is 720 rupees and you have 490 rupees. How many more rupees?",
+    "answer": 230,
+    "reveal": "720 minus 490 is 230 rupees."
+  },
+  {
+    "id": "money_l4_67",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A science kit is 610 rupees and you have 385 rupees. How many more rupees do you need?",
+    "answer": 225,
+    "reveal": "610 minus 385 is 225 rupees."
+  },
+  {
+    "id": "money_l4_68",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A school bag is 840 rupees and you have 595 rupees. How many more rupees do you need?",
+    "answer": 245,
+    "reveal": "840 minus 595 is 245 rupees."
+  },
+  {
+    "id": "money_l4_69",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A desk lamp is 560 rupees and you have 375 rupees. How many more rupees do you need?",
+    "answer": 185,
+    "reveal": "560 minus 375 is 185 rupees."
+  },
+  {
+    "id": "money_l4_70",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A carrom coin set is 490 rupees and you have 325 rupees. How many more rupees?",
+    "answer": 165,
+    "reveal": "490 minus 325 is 165 rupees."
+  },
+  {
+    "id": "money_l4_71",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A cricket helmet is 920 rupees and you have 650 rupees. How many more rupees?",
+    "answer": 270,
+    "reveal": "920 minus 650 is 270 rupees."
+  },
+  {
+    "id": "money_l4_72",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A sweater costs 760 rupees and you have 580 rupees. How many more rupees do you need?",
+    "answer": 180,
+    "reveal": "760 minus 580 is 180 rupees."
+  },
+  {
+    "id": "money_l4_73",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A remote car costs 835 rupees and you have 490 rupees. How many more rupees?",
+    "answer": 345,
+    "reveal": "835 minus 490 is 345 rupees."
+  },
+  {
+    "id": "money_l4_74",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A yoga mat costs 540 rupees and you have 365 rupees. How many more rupees?",
+    "answer": 175,
+    "reveal": "540 minus 365 is 175 rupees."
+  },
+  {
+    "id": "money_l4_75",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A water jug costs 680 rupees and you have 445 rupees. How many more rupees?",
+    "answer": 235,
+    "reveal": "680 minus 445 is 235 rupees."
+  },
+  {
+    "id": "money_l4_76",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A lunch set costs 595 rupees and you have 410 rupees. How many more rupees?",
+    "answer": 185,
+    "reveal": "595 minus 410 is 185 rupees."
+  },
+  {
+    "id": "money_l4_77",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A football jersey is 715 rupees and you have 540 rupees. How many more rupees?",
+    "answer": 175,
+    "reveal": "715 minus 540 is 175 rupees."
+  },
+  {
+    "id": "money_l4_78",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A watch costs 980 rupees and you have 695 rupees. How many more rupees do you need?",
+    "answer": 285,
+    "reveal": "980 minus 695 is 285 rupees."
+  },
+  {
+    "id": "money_l4_79",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A guitar bag costs 875 rupees and you have 590 rupees. How many more rupees?",
+    "answer": 285,
+    "reveal": "875 minus 590 is 285 rupees."
+  },
+  {
+    "id": "money_l4_80",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A toy kitchen costs 945 rupees and you have 760 rupees. How many more rupees?",
+    "answer": 185,
+    "reveal": "945 minus 760 is 185 rupees."
+  },
+  {
+    "id": "money_l4_81",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A camera bag costs 690 rupees and you have 425 rupees. How many more rupees?",
+    "answer": 265,
+    "reveal": "690 minus 425 is 265 rupees."
+  },
+  {
+    "id": "money_l4_82",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A badminton kit costs 740 rupees and you have 515 rupees. How many more rupees?",
+    "answer": 225,
+    "reveal": "740 minus 515 is 225 rupees."
+  },
+  {
+    "id": "money_l4_83",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A pair of headphones is 1000 rupees and you have 745 rupees. How many more rupees?",
+    "answer": 255,
+    "reveal": "1000 minus 745 is 255 rupees."
+  },
+  {
+    "id": "money_l4_84",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A swimming kit costs 625 rupees and you have 380 rupees. How many more rupees?",
+    "answer": 245,
+    "reveal": "625 minus 380 is 245 rupees."
+  },
+  {
+    "id": "money_l4_85",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A bookshelf costs 860 rupees and you have 575 rupees. How many more rupees?",
+    "answer": 285,
+    "reveal": "860 minus 575 is 285 rupees."
+  },
+  {
+    "id": "money_l4_86",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "You buy 3 dosas at 60 rupees each and 2 coffees at 35 rupees each. Total?",
+    "answer": 250,
+    "reveal": "180 plus 70 is 250 rupees."
+  },
+  {
+    "id": "money_l4_87",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "You buy 4 pens at 25 rupees each and 3 notebooks at 70 rupees each. Total?",
+    "answer": 310,
+    "reveal": "100 plus 210 is 310 rupees."
+  },
+  {
+    "id": "money_l4_88",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "You buy 2 shirts at 240 rupees each and 1 cap at 120 rupees. Total?",
+    "answer": 600,
+    "reveal": "480 plus 120 is 600 rupees."
+  },
+  {
+    "id": "money_l4_89",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "You buy 5 samosas at 20 rupees each and 3 juices at 45 rupees each. Total?",
+    "answer": 235,
+    "reveal": "100 plus 135 is 235 rupees."
+  },
+  {
+    "id": "money_l4_90",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "You buy 2 pizzas at 220 rupees each and 2 drinks at 55 rupees each. Total?",
+    "answer": 550,
+    "reveal": "440 plus 110 is 550 rupees."
+  },
+  {
+    "id": "money_l4_91",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "You buy 3 toys at 150 rupees each and 2 puzzles at 95 rupees each. Total?",
+    "answer": 640,
+    "reveal": "450 plus 190 is 640 rupees."
+  },
+  {
+    "id": "money_l4_92",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "You buy 4 mangoes at 45 rupees each and 2 apples at 35 rupees each. Total?",
+    "answer": 250,
+    "reveal": "180 plus 70 is 250 rupees."
+  },
+  {
+    "id": "money_l4_93",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "You buy 3 tickets at 140 rupees each and 2 popcorns at 80 rupees each. Total?",
+    "answer": 580,
+    "reveal": "420 plus 160 is 580 rupees."
+  },
+  {
+    "id": "money_l4_94",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "You buy 6 erasers at 15 rupees each and 4 scales at 25 rupees each. Total?",
+    "answer": 190,
+    "reveal": "90 plus 100 is 190 rupees."
+  },
+  {
+    "id": "money_l4_95",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "You buy 2 bats at 260 rupees each and 3 balls at 45 rupees each. Total?",
+    "answer": 655,
+    "reveal": "520 plus 135 is 655 rupees."
+  },
+  {
+    "id": "money_l4_96",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "You buy 3 cakes at 120 rupees each and 4 muffins at 35 rupees each. Total?",
+    "answer": 500,
+    "reveal": "360 plus 140 is 500 rupees."
+  },
+  {
+    "id": "money_l4_97",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "You buy 2 bottles at 175 rupees each and 1 lunch box at 230 rupees. Total?",
+    "answer": 580,
+    "reveal": "350 plus 230 is 580 rupees."
+  },
+  {
+    "id": "money_l4_98",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "You buy 5 chocolates at 35 rupees each and 2 biscuit packs at 40 rupees each. Total?",
+    "answer": 255,
+    "reveal": "175 plus 80 is 255 rupees."
+  },
+  {
+    "id": "money_l4_99",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "You buy 4 mugs at 85 rupees each and 2 plates at 110 rupees each. Total?",
+    "answer": 560,
+    "reveal": "340 plus 220 is 560 rupees."
+  },
+  {
+    "id": "money_l4_100",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "You buy 3 pairs of socks at 65 rupees each and 1 scarf at 185 rupees. Total?",
+    "answer": 380,
+    "reveal": "195 plus 185 is 380 rupees."
+  },
+  {
+    "id": "money_l4_101",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "You buy 2 umbrellas at 195 rupees each and 1 raincoat at 340 rupees. Total?",
+    "answer": 730,
+    "reveal": "390 plus 340 is 730 rupees."
+  },
+  {
+    "id": "money_l4_102",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "You buy 4 ice creams at 55 rupees each and 3 cookies at 20 rupees each. Total?",
+    "answer": 280,
+    "reveal": "220 plus 60 is 280 rupees."
+  },
+  {
+    "id": "money_l4_103",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "You buy 3 storybooks at 130 rupees each and 2 diaries at 90 rupees each. Total?",
+    "answer": 570,
+    "reveal": "390 plus 180 is 570 rupees."
+  },
+  {
+    "id": "money_l4_104",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "You buy 5 teas at 25 rupees each and 4 puffs at 30 rupees each. Total?",
+    "answer": 245,
+    "reveal": "125 plus 120 is 245 rupees."
+  },
+  {
+    "id": "money_l4_105",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "You buy 2 backpacks at 325 rupees each and 1 pouch at 110 rupees. Total?",
+    "answer": 760,
+    "reveal": "650 plus 110 is 760 rupees."
+  },
+  {
+    "id": "money_l4_106",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "You buy 3 milk packets at 32 rupees each and 2 breads at 40 rupees each. Total?",
+    "answer": 176,
+    "reveal": "96 plus 80 is 176 rupees."
+  },
+  {
+    "id": "money_l4_107",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "You buy 4 sandwiches at 65 rupees each and 2 lassis at 50 rupees each. Total?",
+    "answer": 360,
+    "reveal": "260 plus 100 is 360 rupees."
+  },
+  {
+    "id": "money_l4_108",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "You buy 2 pillows at 215 rupees each and 1 sheet at 370 rupees. Total?",
+    "answer": 800,
+    "reveal": "430 plus 370 is 800 rupees."
+  },
+  {
+    "id": "money_l4_109",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "You buy 6 balloons at 15 rupees each and 2 party hats at 45 rupees each. Total?",
+    "answer": 180,
+    "reveal": "90 plus 90 is 180 rupees."
+  },
+  {
+    "id": "money_l4_110",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "You buy 3 burgers at 85 rupees each and 2 fries at 60 rupees each. Total?",
+    "answer": 375,
+    "reveal": "255 plus 120 is 375 rupees."
+  },
+  {
+    "id": "money_l4_111",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A toy costs 450 rupees with 75 rupees off. How much do you pay?",
+    "answer": 375,
+    "reveal": "450 minus 75 is 375 rupees."
+  },
+  {
+    "id": "money_l4_112",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A bag is 680 rupees with a 120 rupee discount. What is the final price?",
+    "answer": 560,
+    "reveal": "680 minus 120 is 560 rupees."
+  },
+  {
+    "id": "money_l4_113",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "Four friends split a 360 rupee pizza bill equally. How much does each pay?",
+    "answer": 90,
+    "reveal": "360 divided by 4 is 90 rupees."
+  },
+  {
+    "id": "money_l4_114",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "Three friends share a 270 rupee auto fare equally. How much each?",
+    "answer": 90,
+    "reveal": "270 divided by 3 is 90 rupees."
+  },
+  {
+    "id": "money_l4_115",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A book is 320 rupees with 45 rupees off. How much do you pay?",
+    "answer": 275,
+    "reveal": "320 minus 45 is 275 rupees."
+  },
+  {
+    "id": "money_l4_116",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "Five friends split a 450 rupee snack bill equally. How much each?",
+    "answer": 90,
+    "reveal": "450 divided by 5 is 90 rupees."
+  },
+  {
+    "id": "money_l4_117",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A shirt costs 590 rupees with 85 rupees off. What do you pay?",
+    "answer": 505,
+    "reveal": "590 minus 85 is 505 rupees."
+  },
+  {
+    "id": "money_l4_118",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "Six kids share a 480 rupee game cost equally. How much each?",
+    "answer": 80,
+    "reveal": "480 divided by 6 is 80 rupees."
+  },
+  {
+    "id": "money_l4_119",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A pair of shoes is 840 rupees with 150 rupees off. How much do you pay?",
+    "answer": 690,
+    "reveal": "840 minus 150 is 690 rupees."
+  },
+  {
+    "id": "money_l4_120",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "Four friends split a 520 rupee lunch equally. How much does each pay?",
+    "answer": 130,
+    "reveal": "520 divided by 4 is 130 rupees."
+  },
+  {
+    "id": "money_l4_121",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A bat is 750 rupees with 125 rupees off. What is the new price?",
+    "answer": 625,
+    "reveal": "750 minus 125 is 625 rupees."
+  },
+  {
+    "id": "money_l4_122",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "Three brothers share a 420 rupee gift equally. How much each?",
+    "answer": 140,
+    "reveal": "420 divided by 3 is 140 rupees."
+  },
+  {
+    "id": "money_l4_123",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A jacket is 920 rupees with 175 rupees off. How much do you pay?",
+    "answer": 745,
+    "reveal": "920 minus 175 is 745 rupees."
+  },
+  {
+    "id": "money_l4_124",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "Five friends share a 600 rupee cake bill equally. How much each?",
+    "answer": 120,
+    "reveal": "600 divided by 5 is 120 rupees."
+  },
+  {
+    "id": "money_l4_125",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A watch is 640 rupees with 95 rupees off. What is the final price?",
+    "answer": 545,
+    "reveal": "640 minus 95 is 545 rupees."
+  },
+  {
+    "id": "money_l4_126",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "Four people split a 640 rupee cab fare equally. How much each?",
+    "answer": 160,
+    "reveal": "640 divided by 4 is 160 rupees."
+  },
+  {
+    "id": "money_l4_127",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A lamp is 510 rupees with 65 rupees off. How much do you pay?",
+    "answer": 445,
+    "reveal": "510 minus 65 is 445 rupees."
+  },
+  {
+    "id": "money_l4_128",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "Three friends split a 375 rupee ice cream bill equally. How much each?",
+    "answer": 125,
+    "reveal": "375 divided by 3 is 125 rupees."
+  },
+  {
+    "id": "money_l4_129",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A puzzle is 380 rupees with 55 rupees off. What do you pay?",
+    "answer": 325,
+    "reveal": "380 minus 55 is 325 rupees."
+  },
+  {
+    "id": "money_l4_130",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "Six friends split a 540 rupee ticket bill equally. How much each?",
+    "answer": 90,
+    "reveal": "540 divided by 6 is 90 rupees."
+  },
+  {
+    "id": "money_l4_131",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A bag is 790 rupees with 140 rupees off. How much do you pay?",
+    "answer": 650,
+    "reveal": "790 minus 140 is 650 rupees."
+  },
+  {
+    "id": "money_l4_132",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "Two brothers split a 490 rupee game equally. How much each?",
+    "answer": 245,
+    "reveal": "490 divided by 2 is 245 rupees."
+  },
+  {
+    "id": "money_l4_133",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A thermos is 430 rupees with 80 rupees off. What do you pay?",
+    "answer": 350,
+    "reveal": "430 minus 80 is 350 rupees."
+  },
+  {
+    "id": "money_l4_134",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "Five kids split a 325 rupee toy equally. How much each?",
+    "answer": 65,
+    "reveal": "325 divided by 5 is 65 rupees."
+  },
+  {
+    "id": "money_l4_135",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A raincoat is 560 rupees with 115 rupees off. How much do you pay?",
+    "answer": 445,
+    "reveal": "560 minus 115 is 445 rupees."
+  },
+  {
+    "id": "money_l4_136",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "You have 500 rupees. You spend 185 rupees on snacks and 140 rupees on a book. How much is left?",
+    "answer": 175,
+    "reveal": "You spent 325 rupees, so 175 rupees is left."
+  },
+  {
+    "id": "money_l4_137",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "Shop A sells a ball for 245 rupees. Shop B sells it for 190 rupees. How much cheaper is Shop B?",
+    "answer": 55,
+    "reveal": "245 minus 190 is 55 rupees cheaper."
+  },
+  {
+    "id": "money_l4_138",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "You have 800 rupees. You buy a shirt for 360 rupees and a cap for 185 rupees. How much is left?",
+    "answer": 255,
+    "reveal": "You spent 545 rupees, so 255 rupees is left."
+  },
+  {
+    "id": "money_l4_139",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "One bag costs 620 rupees and another costs 475 rupees. What is the difference in price?",
+    "answer": 145,
+    "reveal": "620 minus 475 is 145 rupees."
+  },
+  {
+    "id": "money_l4_140",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "You have 600 rupees. You spend 215 rupees on fruit and 190 rupees on milk. How much is left?",
+    "answer": 195,
+    "reveal": "You spent 405 rupees, so 195 rupees is left."
+  },
+  {
+    "id": "money_l4_141",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A toy is 430 rupees online and 515 rupees in a store. How much do you save online?",
+    "answer": 85,
+    "reveal": "515 minus 430 is 85 rupees."
+  },
+  {
+    "id": "money_l4_142",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "You have 1000 rupees. You spend 420 rupees on toys and 295 rupees on clothes. How much is left?",
+    "answer": 285,
+    "reveal": "You spent 715 rupees, so 285 rupees is left."
+  },
+  {
+    "id": "money_l4_143",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "One cycle lock costs 345 rupees and a stronger one costs 520 rupees. How much more is the stronger one?",
+    "answer": 175,
+    "reveal": "520 minus 345 is 175 rupees."
+  },
+  {
+    "id": "money_l4_144",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "You have 700 rupees. You spend 240 rupees on lunch and 185 rupees on juice. How much is left?",
+    "answer": 275,
+    "reveal": "You spent 425 rupees, so 275 rupees is left."
+  },
+  {
+    "id": "money_l4_145",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A box of pencils is 160 rupees and a pen set is 295 rupees. How much more is the pen set?",
+    "answer": 135,
+    "reveal": "295 minus 160 is 135 rupees."
+  },
+  {
+    "id": "money_l4_146",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "You have 900 rupees. You spend 375 rupees on a game and 260 rupees on snacks. How much is left?",
+    "answer": 265,
+    "reveal": "You spent 635 rupees, so 265 rupees is left."
+  },
+  {
+    "id": "money_l4_147",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "One bottle is 280 rupees and a steel flask is 465 rupees. What is the price difference?",
+    "answer": 185,
+    "reveal": "465 minus 280 is 185 rupees."
+  },
+  {
+    "id": "money_l4_148",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "You have 450 rupees. You spend 125 rupees on stickers and 160 rupees on pens. How much is left?",
+    "answer": 165,
+    "reveal": "You spent 285 rupees, so 165 rupees is left."
+  },
+  {
+    "id": "money_l4_149",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "A comic pack is 310 rupees and a hardcover book is 495 rupees. How much more is the hardcover?",
+    "answer": 185,
+    "reveal": "495 minus 310 is 185 rupees."
+  },
+  {
+    "id": "money_l4_150",
+    "mode": "MONEY_CHANGE",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "You have 1000 rupees. You spend 340 rupees on books and 415 rupees on shoes. How much is left?",
+    "answer": 245,
+    "reveal": "You spent 755 rupees, so 245 rupees is left."
+  }
+]

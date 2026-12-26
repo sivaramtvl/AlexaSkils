@@ -1,0 +1,126 @@
+{
+  "short_id": "l5_s13",
+  "mode": "magic_doors",
+  "level": 5,
+  "title": "The Castle Quest Relay (Review)",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "killa",
+      "is_review": true,
+      "prompt_ssml": "A tall stone tower gleams ahead! Your parrot whispers: Castle in Hindi is <lang xml:lang='hi-IN'>किला</lang>. <break time='300ms'/> . Say killa to charge in!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "naksha",
+      "is_review": true,
+      "prompt_ssml": "Unroll the parchment showing the red X! Your parrot whispers: Map in Hindi is <lang xml:lang='hi-IN'>नक्शा</lang>. <break time='300ms'/> . Say naksha to navigate!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "roshni",
+      "is_review": true,
+      "prompt_ssml": "A gleaming beam breaks the cave darkness! Your parrot whispers: Light in Hindi is <lang xml:lang='hi-IN'>रोशनी</lang>. <break time='300ms'/> . Say roshni to shine!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "saahas",
+      "is_review": true,
+      "prompt_ssml": "A brave lion badge flashes bright! Your parrot whispers: Bravery in Hindi is <lang xml:lang='hi-IN'>साहस</lang>. <break time='300ms'/> . Say saahas to march!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "swarna",
+      "is_review": true,
+      "prompt_ssml": "A golden crown waits behind the lock! Your parrot whispers: Gold in Hindi is <lang xml:lang='hi-IN'>स्वर्ण</lang>. <break time='300ms'/> . Say swarna to polish!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "rassi",
+      "is_review": true,
+      "prompt_ssml": "The rope sways across the wide moat! Your parrot whispers: Rope in Hindi is <lang xml:lang='hi-IN'>रस्सी</lang>. <break time='300ms'/> . Say rassi to swing!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "rahasya",
+      "is_review": true,
+      "prompt_ssml": "A clever smile cracks the riddle! Your parrot whispers: Secret in Hindi is <lang xml:lang='hi-IN'>रहस्य</lang>. <break time='300ms'/> . Say rahasya to solve!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "khazana",
+      "is_review": true,
+      "prompt_ssml": "You found the glittering chest! Your parrot whispers: Treasure in Hindi is <lang xml:lang='hi-IN'>खज़ाना</lang>. <break time='300ms'/> . Say khazana to claim it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "vijay",
+      "is_review": true,
+      "prompt_ssml": "Fireworks crackle over the courtyard! Your parrot whispers: Victory in Hindi is <lang xml:lang='hi-IN'>विजय</lang>. <break time='300ms'/> . Say vijay to cheer!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "shabash",
+      "is_review": true,
+      "prompt_ssml": "Give yourself a huge cheer! Your parrot whispers: Well done in Hindi is <lang xml:lang='hi-IN'>शाबाश</lang>. <break time='300ms'/> . Say shabash to finish!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "naksha",
+      "prompt_ssml": "Recall Lock 1! Spot the red X on your parchment—what is map in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with na...",
+      "choice_hint_ssml": "Try saying naksha!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>नक्शा</lang>, naksha! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "rassi",
+      "prompt_ssml": "Recall Lock 2! Swing across the castle moat—say rope in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ra...",
+      "choice_hint_ssml": "Try saying rassi!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>रस्सी</lang>, rassi! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "rahasya",
+      "prompt_ssml": "Recall Lock 3! Crack the hidden clue—what is secret in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ra...",
+      "choice_hint_ssml": "Try saying rahasya!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>रहस्य</lang>, rahasya! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "vijay",
+      "prompt_ssml": "Recall Lock 4! Raise the winner's flag—say victory in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with vi...",
+      "choice_hint_ssml": "Try saying vijay!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>विजय</lang>, vijay! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

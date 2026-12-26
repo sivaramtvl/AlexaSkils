@@ -1,0 +1,126 @@
+{
+  "short_id": "l1_s10",
+  "mode": "magic_doors",
+  "level": 1,
+  "title": "The Bridge of Connectors",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "aur",
+      "is_review": false,
+      "prompt_ssml": "Milk stands alone without its cookie! Your parrot whispers: And in Hindi is <lang xml:lang='hi-IN'>और</lang>. <break time='300ms'/>. Say aur to pair them up!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "ya",
+      "is_review": false,
+      "prompt_ssml": "You can ride a scooter or a skateboard! Your parrot whispers: Or in Hindi is <lang xml:lang='hi-IN'>या</lang>. <break time='300ms'/>. Say ya to choose your ride!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "lekin",
+      "is_review": false,
+      "prompt_ssml": "The castle looks spooky, still you have a torch! Your parrot whispers: But in Hindi is <lang xml:lang='hi-IN'>लेकिन</lang>. <break time='300ms'/>. Say lekin to step right in!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "par",
+      "is_review": false,
+      "prompt_ssml": "A little frog naps right on a stone! Your parrot whispers: On / At in Hindi is <lang xml:lang='hi-IN'>पर</lang>. <break time='300ms'/>. Say par to bounce past him!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "mein",
+      "is_review": false,
+      "prompt_ssml": "A shiny marble hides inside the cup! Your parrot whispers: In / Inside in Hindi is <lang xml:lang='hi-IN'>में</lang>. <break time='300ms'/>. Say mein to fish it out!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "se",
+      "is_review": false,
+      "prompt_ssml": "A kite drifts smoothly from the hilltop! Your parrot whispers: From in Hindi is <lang xml:lang='hi-IN'>से</lang>. <break time='300ms'/>. Say se to reel it down!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "ko",
+      "is_review": false,
+      "prompt_ssml": "A messenger delivers a letter to the king! Your parrot whispers: To in Hindi is <lang xml:lang='hi-IN'>को</lang>. <break time='300ms'/>. Say ko to hand it over!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "ke_saath",
+      "is_review": false,
+      "prompt_ssml": "A brave puppy walks right beside your boot! Your parrot whispers: With in Hindi is <lang xml:lang='hi-IN'>के साथ</lang>. <break time='300ms'/>. Say ke saath to march together!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "ke_paas",
+      "is_review": false,
+      "prompt_ssml": "A friendly genie hovers right near your elbow! Your parrot whispers: Near / Have in Hindi is <lang xml:lang='hi-IN'>के पास</lang>. <break time='300ms'/>. Say ke paas to high-five him!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "chalna",
+      "is_review": true,
+      "prompt_ssml": "Your compass points straight down the road! Your parrot whispers: To walk in Hindi is <lang xml:lang='hi-IN'>चलना</lang>. <break time='300ms'/> . Say chalna to keep moving!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "aur",
+      "prompt_ssml": "Recall Lock 1! Bread needs jam—what is and in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with au...",
+      "choice_hint_ssml": "Try saying aur!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>और</lang>, aur! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "ya",
+      "prompt_ssml": "Recall Lock 2! Left path or right path—say or in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ya...",
+      "choice_hint_ssml": "Try saying ya!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>या</lang>, ya! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "mein",
+      "prompt_ssml": "Recall Lock 3! The ball dropped inside the basket—what is in / inside in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with me...",
+      "choice_hint_ssml": "Try saying mein!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>में</lang>, mein! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "ke_saath",
+      "prompt_ssml": "Recall Lock 4! March right beside your friend—say with in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ke...",
+      "choice_hint_ssml": "Try saying ke saath!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>के साथ</lang>, ke saath! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

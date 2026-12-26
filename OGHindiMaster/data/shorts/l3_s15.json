@@ -1,0 +1,126 @@
+{
+  "short_id": "l3_s15",
+  "mode": "magic_doors",
+  "level": 3,
+  "title": "The Level 3 Grand Champion Gate (Review)",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "chaand",
+      "is_review": true,
+      "prompt_ssml": "Silver moonlight lights the castle road! Your parrot whispers: Moon in Hindi is <lang xml:lang='hi-IN'>चाँद</lang>. <break time='300ms'/> . Say chaand to begin!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "tota",
+      "is_review": true,
+      "prompt_ssml": "Your loyal green buddy sits on your shoulder! Your parrot whispers: Parrot in Hindi is <lang xml:lang='hi-IN'>तोता</lang>. <break time='300ms'/> . Say tota to unlock gate one!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "machhli",
+      "is_review": true,
+      "prompt_ssml": "A sparkling fish leaps from the moat! Your parrot whispers: Fish in Hindi is <lang xml:lang='hi-IN'>मछली</lang>. <break time='300ms'/> . Say machhli to pass!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "hawaijahaaz",
+      "is_review": true,
+      "prompt_ssml": "A giant airplane drops your trophy parachute! Your parrot whispers: Airplane in Hindi is <lang xml:lang='hi-IN'>हवाई जहाज़</lang>. <break time='300ms'/> . Say hawaijahaaz to catch it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "naav",
+      "is_review": true,
+      "prompt_ssml": "A wooden boat waits at the harbor! Your parrot whispers: Boat in Hindi is <lang xml:lang='hi-IN'>नाव</lang>. <break time='300ms'/> . Say naav to sail across!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "aaj",
+      "is_review": true,
+      "prompt_ssml": "Today is your big victory day! Your parrot whispers: Today in Hindi is <lang xml:lang='hi-IN'>आज</lang>. <break time='300ms'/> . Say aaj to ring the bell!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "manzil",
+      "is_review": true,
+      "prompt_ssml": "Golden banners wave at the summit! Your parrot whispers: Destination in Hindi is <lang xml:lang='hi-IN'>मंज़िल</lang>. <break time='300ms'/> . Say manzil to arrive!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "dost",
+      "is_review": false,
+      "prompt_ssml": "Warm sunshine greets the champion! Your parrot whispers: Friend in Hindi is <lang xml:lang='hi-IN'>दोस्त</lang>. <break time='300ms'/> (Level 2 review). Say dost to high-five!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "dhanyavaad",
+      "is_review": false,
+      "prompt_ssml": "You turn around to cheer your parrot! Your parrot whispers: Thank you in Hindi is <lang xml:lang='hi-IN'>धन्यवाद</lang>. <break time='300ms'/> (Level 1 review). Say dhanyavaad for the quest!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "alvida",
+      "is_review": false,
+      "prompt_ssml": "The glowing portal to Level 4 swings open! Your parrot whispers: Goodbye in Hindi is <lang xml:lang='hi-IN'>अलविदा</lang>. <break time='300ms'/> (Level 1 review). Say alvida to Level 3!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "hawaijahaaz",
+      "prompt_ssml": "Recall Lock 1! Catch the parachute trophy—what is airplane in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ha...",
+      "choice_hint_ssml": "Try saying hawaijahaaz!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>हवाई जहाज़</lang>, hawaijahaaz! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "naav",
+      "prompt_ssml": "Recall Lock 2! Sail across the harbor—say boat in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with na...",
+      "choice_hint_ssml": "Try saying naav!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>नाव</lang>, naav! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "aaj",
+      "prompt_ssml": "Recall Lock 3! Celebrate the present moment—what is today in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with aa...",
+      "choice_hint_ssml": "Try saying aaj!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>आज</lang>, aaj! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "manzil",
+      "prompt_ssml": "Recall Lock 4! Reach the summit banners—say destination in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ma...",
+      "choice_hint_ssml": "Try saying manzil!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>मंज़िल</lang>, manzil! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

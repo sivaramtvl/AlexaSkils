@@ -1,0 +1,126 @@
+{
+  "short_id": "l9_s01",
+  "mode": "magic_doors",
+  "level": 9,
+  "title": "The Knight's Character Test",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "nidar",
+      "is_review": false,
+      "prompt_ssml": "A tiny mouse marches boldly past a snoring dragon! Your parrot whispers: Fearless in Hindi is <lang xml:lang='hi-IN'>निडर</lang>. <break time='300ms'/>. Say nidar to cheer him on!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "kaayar",
+      "is_review": false,
+      "prompt_ssml": "A shaky goblin hides behind a pebble! Your parrot whispers: Cowardly in Hindi is <lang xml:lang='hi-IN'>कायर</lang>. <break time='300ms'/>. Say kaayar to spot him!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "samajhdaar",
+      "is_review": false,
+      "prompt_ssml": "A wise owl solves the riddle in one guess! Your parrot whispers: Wise in Hindi is <lang xml:lang='hi-IN'>समझदार</lang>. <break time='300ms'/>. Say samajhdaar to earn her nod!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "moorkh",
+      "is_review": false,
+      "prompt_ssml": "A goofy troll puts his boots on his ears! Your parrot whispers: Foolish in Hindi is <lang xml:lang='hi-IN'>मूर्ख</lang>. <break time='300ms'/>. Say moorkh to giggle!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "shaandaar",
+      "is_review": false,
+      "prompt_ssml": "A glittering crystal palace rises before you! Your parrot whispers: Magnificent in Hindi is <lang xml:lang='hi-IN'>शानदार</lang>. <break time='300ms'/>. Say shaandaar to enter!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "ghamandi",
+      "is_review": false,
+      "prompt_ssml": "A strutting peacock refuses to share the path! Your parrot whispers: Arrogant in Hindi is <lang xml:lang='hi-IN'>घमंडी</lang>. <break time='300ms'/>. Say ghamandi to step around!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "vinamra",
+      "is_review": false,
+      "prompt_ssml": "A gentle deer bows politely to the guards! Your parrot whispers: Humble in Hindi is <lang xml:lang='hi-IN'>विनम्र</lang>. <break time='300ms'/>. Say vinamra to pass!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "ziddi",
+      "is_review": false,
+      "prompt_ssml": "A cranky goat refuses to budge off the bridge! Your parrot whispers: Stubborn in Hindi is <lang xml:lang='hi-IN'>ज़िद्दी</lang>. <break time='300ms'/>. Say ziddi to offer an apple!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "jigyaasu",
+      "is_review": false,
+      "prompt_ssml": "A blinking puppy pokes every mystery button! Your parrot whispers: Curious in Hindi is <lang xml:lang='hi-IN'>जिज्ञासु</lang>. <break time='300ms'/>. Say jigyaasu to open the hatch!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "utsaahi",
+      "is_review": false,
+      "prompt_ssml": "Your cheering parrot bounces with bright energy! Your parrot whispers: Enthusiastic in Hindi is <lang xml:lang='hi-IN'>उत्साही</lang>. <break time='300ms'/>. Say utsaahi to sprint ahead!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "nidar",
+      "prompt_ssml": "Recall Lock 1! March boldly past the snoring dragon—what is fearless in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ni...",
+      "choice_hint_ssml": "Try saying nidar!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>निडर</lang>, nidar! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "samajhdaar",
+      "prompt_ssml": "Recall Lock 2! Praise the wise owl who solved the riddle—say wise in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with sa...",
+      "choice_hint_ssml": "Try saying samajhdaar!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>समझदार</lang>, samajhdaar! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "shaandaar",
+      "prompt_ssml": "Recall Lock 3! Gasp at the glittering crystal palace—what is magnificent in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with sh...",
+      "choice_hint_ssml": "Try saying shaandaar!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>शानदार</lang>, shaandaar! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "jigyaasu",
+      "prompt_ssml": "Recall Lock 4! Spot the puppy poking every button—say curious in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ji...",
+      "choice_hint_ssml": "Try saying jigyaasu!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>जिज्ञासु</lang>, jigyaasu! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

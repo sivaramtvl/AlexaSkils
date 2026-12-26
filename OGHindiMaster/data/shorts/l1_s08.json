@@ -1,0 +1,126 @@
+{
+  "short_id": "l1_s08",
+  "mode": "magic_doors",
+  "level": 1,
+  "title": "The Whispering Library",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "sunna",
+      "is_review": false,
+      "prompt_ssml": "A seashell hums with a hidden riddle! Your parrot whispers: To hear in Hindi is <lang xml:lang='hi-IN'>सुनना</lang>. <break time='300ms'/>. Say sunna to catch the tune!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "bolna",
+      "is_review": false,
+      "prompt_ssml": "A talking bookmark opens the big atlas! Your parrot whispers: To speak in Hindi is <lang xml:lang='hi-IN'>बोलना</lang>. <break time='300ms'/>. Say bolna to echo the spell!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "padhna",
+      "is_review": false,
+      "prompt_ssml": "A glowing fairy tale book flips open! Your parrot whispers: To read in Hindi is <lang xml:lang='hi-IN'>पढ़ना</lang>. <break time='300ms'/>. Say padhna to light up the page!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "likhna",
+      "is_review": false,
+      "prompt_ssml": "A golden quill hovers over parchment! Your parrot whispers: To write in Hindi is <lang xml:lang='hi-IN'>लिखना</lang>. <break time='300ms'/>. Say likhna to sign your name!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "khelna",
+      "is_review": false,
+      "prompt_ssml": "A chessboard jumps up with dancing pieces! Your parrot whispers: To play in Hindi is <lang xml:lang='hi-IN'>खेलना</lang>. <break time='300ms'/>. Say khelna to start the match!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "daudna",
+      "is_review": false,
+      "prompt_ssml": "A ticking clock starts a hallway race! Your parrot whispers: To run in Hindi is <lang xml:lang='hi-IN'>दौड़ना</lang>. <break time='300ms'/>. Say daudna to zoom past!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "chalna",
+      "is_review": false,
+      "prompt_ssml": "A narrow beam needs slow, careful steps! Your parrot whispers: To walk in Hindi is <lang xml:lang='hi-IN'>चलना</lang>. <break time='300ms'/>. Say chalna to balance safely!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "lena",
+      "is_review": false,
+      "prompt_ssml": "A friendly owl hands you a golden key! Your parrot whispers: To take in Hindi is <lang xml:lang='hi-IN'>लेना</lang>. <break time='300ms'/>. Say lena to grab it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "dena",
+      "is_review": false,
+      "prompt_ssml": "A bridge troll asks for one silver coin! Your parrot whispers: To give in Hindi is <lang xml:lang='hi-IN'>देना</lang>. <break time='300ms'/>. Say dena to pass through!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "rakhna",
+      "is_review": false,
+      "prompt_ssml": "A glowing gem needs a safe shelf! Your parrot whispers: To keep / put in Hindi is <lang xml:lang='hi-IN'>रखना</lang>. <break time='300ms'/>. Say rakhna to lock it away!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "padhna",
+      "prompt_ssml": "Recall Lock 1! Open the giant storybook—what is to read in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with pa...",
+      "choice_hint_ssml": "Try saying padhna!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>पढ़ना</lang>, padhna! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "likhna",
+      "prompt_ssml": "Recall Lock 2! Grab the magic feather pen—say to write in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with li...",
+      "choice_hint_ssml": "Try saying likhna!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>लिखना</lang>, likhna! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "khelna",
+      "prompt_ssml": "Recall Lock 3! The park slide is calling—what is to play in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with kh...",
+      "choice_hint_ssml": "Try saying khelna!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>खेलना</lang>, khelna! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "dena",
+      "prompt_ssml": "Recall Lock 4! Hand the coin to the troll—say to give in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with de...",
+      "choice_hint_ssml": "Try saying dena!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>देना</lang>, dena! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

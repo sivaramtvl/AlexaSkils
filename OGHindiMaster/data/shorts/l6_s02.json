@@ -1,0 +1,126 @@
+{
+  "short_id": "l6_s02",
+  "mode": "magic_doors",
+  "level": 6,
+  "title": "The Super Clean House Race",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "koodadaan",
+      "is_review": false,
+      "prompt_ssml": "Paper scraps need tossing right away! Your parrot whispers: Dustbin in Hindi is <lang xml:lang='hi-IN'>कूड़ादान</lang>. <break time='300ms'/>. Say koodadaan to dunk them!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "jhaadoo",
+      "is_review": false,
+      "prompt_ssml": "Dust bunnies hide under the living-room rug! Your parrot whispers: Broom in Hindi is <lang xml:lang='hi-IN'>झाड़ू</lang>. <break time='300ms'/>. Say jhaadoo to sweep them out!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "pocha",
+      "is_review": false,
+      "prompt_ssml": "Spilled juice leaves a sticky spot on tile! Your parrot whispers: Mop in Hindi is <lang xml:lang='hi-IN'>पोछा</lang>. <break time='300ms'/>. Say pocha to wipe it clean!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "nal",
+      "is_review": false,
+      "prompt_ssml": "Turn the shiny metal handle to splash your face! Your parrot whispers: Tap in Hindi is <lang xml:lang='hi-IN'>नल</lang>. <break time='300ms'/>. Say nal to start the flow!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "tanki",
+      "is_review": false,
+      "prompt_ssml": "A giant barrel sits high on the roof! Your parrot whispers: Water tank in Hindi is <lang xml:lang='hi-IN'>टंकी</lang>. <break time='300ms'/>. Say tanki to fill it up!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "geyser",
+      "is_review": false,
+      "prompt_ssml": "Chilly morning water needs a warm boost! Your parrot whispers: Water heater in Hindi is <lang xml:lang='hi-IN'>गीज़र</lang>. <break time='300ms'/>. Say geyser to switch it on!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "fridge",
+      "is_review": false,
+      "prompt_ssml": "Open the frosty box for cool mangoes! Your parrot whispers: Refrigerator in Hindi is <lang xml:lang='hi-IN'>फ़्रिज</lang>. <break time='300ms'/>. Say fridge to grab a snack!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "balti_basta",
+      "is_review": false,
+      "prompt_ssml": "A dusty metal crate holds old toys! Your parrot whispers: Trunk or chest in Hindi is <lang xml:lang='hi-IN'>संन्दूक</lang>. <break time='300ms'/>. Say balti-basta to inspect it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "sandooq",
+      "is_review": false,
+      "prompt_ssml": "A sturdy wooden box locks up the maps! Your parrot whispers: Box in Hindi is <lang xml:lang='hi-IN'>संदूक</lang>. <break time='300ms'/>. Say sandooq to lift the latch!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "talakunchi",
+      "is_review": false,
+      "prompt_ssml": "A shiny golden opener fits every lock! Your parrot whispers: Master key in Hindi is <lang xml:lang='hi-IN'>कुंजी</lang>. <break time='300ms'/>. Say talakunchi to unlock all doors!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "koodadaan",
+      "prompt_ssml": "Recall Lock 1! Dunk the paper scraps inside—what is dustbin in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ko...",
+      "choice_hint_ssml": "Try saying koodadaan!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>कूड़ादान</lang>, koodadaan! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "jhaadoo",
+      "prompt_ssml": "Recall Lock 2! Sweep away the dust bunnies—say broom in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with jh...",
+      "choice_hint_ssml": "Try saying jhaadoo!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>झाड़ू</lang>, jhaadoo! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "fridge",
+      "prompt_ssml": "Recall Lock 3! Grab cool mangoes from the frosty box—what is refrigerator in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with fr...",
+      "choice_hint_ssml": "Try saying fridge!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>फ़्रिज</lang>, fridge! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "nal",
+      "prompt_ssml": "Recall Lock 4! Turn on the shiny water handle—say tap in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with na...",
+      "choice_hint_ssml": "Try saying nal!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>नल</lang>, nal! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

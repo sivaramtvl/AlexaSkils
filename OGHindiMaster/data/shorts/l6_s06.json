@@ -1,0 +1,126 @@
+{
+  "short_id": "l6_s06",
+  "mode": "magic_doors",
+  "level": 6,
+  "title": "The Orchard & Nut Treasure",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "kheera",
+      "is_review": false,
+      "prompt_ssml": "A cool crunchy green stick slices for salad! Your parrot whispers: Cucumber in Hindi is <lang xml:lang='hi-IN'>खीरा</lang>. <break time='300ms'/>. Say kheera to toss it in!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "kaddu",
+      "is_review": false,
+      "prompt_ssml": "A giant orange squash rests near the gate! Your parrot whispers: Pumpkin in Hindi is <lang xml:lang='hi-IN'>कद्दू</lang>. <break time='300ms'/>. Say kaddu to roll it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "angoor",
+      "is_review": false,
+      "prompt_ssml": "A sweet purple bunch hangs from the arch! Your parrot whispers: Grapes in Hindi is <lang xml:lang='hi-IN'>अंगूर</lang>. <break time='300ms'/>. Say angoor to grab a cluster!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "tarbooz",
+      "is_review": false,
+      "prompt_ssml": "A giant striped green ball hides pink juice! Your parrot whispers: Watermelon in Hindi is <lang xml:lang='hi-IN'>तरबूज़</lang>. <break time='300ms'/>. Say tarbooz to slice it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "papeeta",
+      "is_review": false,
+      "prompt_ssml": "Soft orange melon glows on the top branch! Your parrot whispers: Papaya in Hindi is <lang xml:lang='hi-IN'>पपीता</lang>. <break time='300ms'/>. Say papeeta to catch it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "anaar",
+      "is_review": false,
+      "prompt_ssml": "Ruby seeds sparkle inside a round shell! Your parrot whispers: Pomegranate in Hindi is <lang xml:lang='hi-IN'>अनार</lang>. <break time='300ms'/>. Say anaar to crack it open!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "naariyal",
+      "is_review": false,
+      "prompt_ssml": "A tall palm drops a hairy round nut! Your parrot whispers: Coconut in Hindi is <lang xml:lang='hi-IN'>नारियल</lang>. <break time='300ms'/>. Say naariyal to sip the water!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "badaam",
+      "is_review": false,
+      "prompt_ssml": "A crunchy oval nut boosts your brain power! Your parrot whispers: Almond in Hindi is <lang xml:lang='hi-IN'>बादाम</lang>. <break time='300ms'/>. Say badaam to munch it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "kaaju",
+      "is_review": false,
+      "prompt_ssml": "A creamy curved nut shines in the snack box! Your parrot whispers: Cashew in Hindi is <lang xml:lang='hi-IN'>काजू</lang>. <break time='300ms'/>. Say kaaju to share!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "moongphali",
+      "is_review": false,
+      "prompt_ssml": "Salty little pods crackle at the park! Your parrot whispers: Peanut in Hindi is <lang xml:lang='hi-IN'>मूँगफली</lang>. <break time='300ms'/>. Say moongphali to toss one!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "tarbooz",
+      "prompt_ssml": "Recall Lock 1! Slice the giant green striped ball—what is watermelon in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ta...",
+      "choice_hint_ssml": "Try saying tarbooz!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>तरबूज़</lang>, tarbooz! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "naariyal",
+      "prompt_ssml": "Recall Lock 2! Sip sweet water from the palm tree nut—say coconut in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with na...",
+      "choice_hint_ssml": "Try saying naariyal!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>नारियल</lang>, naariyal! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "angoor",
+      "prompt_ssml": "Recall Lock 3! Grab a sweet purple fruit bunch—what is grapes in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with an...",
+      "choice_hint_ssml": "Try saying angoor!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>अंगूर</lang>, angoor! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "badaam",
+      "prompt_ssml": "Recall Lock 4! Munch the crunchy brain-boosting nut—say almond in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ba...",
+      "choice_hint_ssml": "Try saying badaam!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>बादाम</lang>, badaam! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

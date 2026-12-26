@@ -1,0 +1,126 @@
+{
+  "short_id": "l9_s12",
+  "mode": "magic_doors",
+  "level": 9,
+  "title": "The Master Link Bridge",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "ke_dauraan",
+      "is_review": false,
+      "prompt_ssml": "Stay seated while the train zips along! Your parrot whispers: During in Hindi is <lang xml:lang='hi-IN'>के दौरान</lang>. <break time='300ms'/>. Say ke dauraan to buckle!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "ke_neeche",
+      "is_review": false,
+      "prompt_ssml": "A sleeping cat curls beneath the wooden bench! Your parrot whispers: Under in Hindi is <lang xml:lang='hi-IN'>के नीचे</lang>. <break time='300ms'/>. Say ke neeche to peek!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "ke_oopar",
+      "is_review": false,
+      "prompt_ssml": "A bright kite dances high over the roof! Your parrot whispers: On top of in Hindi is <lang xml:lang='hi-IN'>के ऊपर</lang>. <break time='300ms'/>. Say ke oopar to wave!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "ke_beech",
+      "is_review": false,
+      "prompt_ssml": "A shiny coin rests right amid the pebbles! Your parrot whispers: Among or between in Hindi is <lang xml:lang='hi-IN'>के बीच</lang>. <break time='300ms'/>. Say ke beech to spot!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "yadyapi",
+      "is_review": false,
+      "prompt_ssml": "Though the puzzle is tough, keep smiling! Your parrot whispers: Although in Hindi is <lang xml:lang='hi-IN'>यद्यपि</lang>. <break time='300ms'/>. Say yadyapi to think!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "phir_bhi",
+      "is_review": false,
+      "prompt_ssml": "The bell rang, yet the puppy kept playing! Your parrot whispers: Still or even then in Hindi is <lang xml:lang='hi-IN'>फिर भी</lang>. <break time='300ms'/>. Say phir bhi to cheer!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "taaki",
+      "is_review": false,
+      "prompt_ssml": "Carry a torch so you can spot clues! Your parrot whispers: So that in Hindi is <lang xml:lang='hi-IN'>ताकि</lang>. <break time='300ms'/>. Say taaki to light up!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "jabki",
+      "is_review": false,
+      "prompt_ssml": "Day glows bright, while night sparkles cool! Your parrot whispers: Whereas in Hindi is <lang xml:lang='hi-IN'>जबकि</lang>. <break time='300ms'/>. Say jabki to compare!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "chahe",
+      "is_review": false,
+      "prompt_ssml": "Whether it rains or shines, we hike on! Your parrot whispers: Whether in Hindi is <lang xml:lang='hi-IN'>चाहे</lang>. <break time='300ms'/>. Say chahe to march!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "jaise_hi",
+      "is_review": false,
+      "prompt_ssml": "The instant the door clicks, shout hooray! Your parrot whispers: As soon as in Hindi is <lang xml:lang='hi-IN'>जैसे ही</lang>. <break time='300ms'/>. Say jaise hi to finish Level 9!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "ke_neeche",
+      "prompt_ssml": "Recall Lock 1! Peek at the cat beneath the bench—what is under in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ke...",
+      "choice_hint_ssml": "Try saying ke neeche!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>के नीचे</lang>, ke neeche! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "ke_oopar",
+      "prompt_ssml": "Recall Lock 2! Wave at the kite over the roof—say on top of in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ke...",
+      "choice_hint_ssml": "Try saying ke oopar!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>के ऊपर</lang>, ke oopar! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "taaki",
+      "prompt_ssml": "Recall Lock 3! Carry a torch for spotting clues—what is so that in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ta...",
+      "choice_hint_ssml": "Try saying taaki!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>ताकि</lang>, taaki! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "jaise_hi",
+      "prompt_ssml": "Recall Lock 4! Shout hooray the instant it opens—say as soon as in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ja...",
+      "choice_hint_ssml": "Try saying jaise hi!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>जैसे ही</lang>, jaise hi! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

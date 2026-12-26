@@ -1,0 +1,101 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "o g maths master",
+      "intents": [
+        {
+          "name": "PlaySpeedMathIntent",
+          "slots": [],
+          "samples": ["speed math", "speed arithmetic", "arithmetic", "quick math"]
+        },
+        {
+          "name": "PlayMoneyModeIntent",
+          "slots": [],
+          "samples": ["money", "money mode", "money and change", "shopping math", "rupees"]
+        },
+        {
+          "name": "PlayBluffBusterIntent",
+          "slots": [],
+          "samples": [
+            "bluff buster",
+            "play bluff buster",
+            "start bluff buster",
+            "bluff blaster",
+            "bluff master",
+            "bluff",
+            "estimation",
+            "true or false",
+            "play true or false",
+            "traps",
+            "math traps"
+          ]
+        },
+        {
+          "name": "PlayMarathonIntent",
+          "slots": [],
+          "samples": [
+            "addition marathon",
+            "play addition marathon",
+            "start addition marathon",
+            "marathon",
+            "play marathon",
+            "start marathon",
+            "marathon mode",
+            "endless addition",
+            "play endless addition"
+          ]
+        },
+        {
+          "name": "SetLevelIntent",
+          "slots": [{ "name": "level", "type": "AMAZON.NUMBER" }],
+          "samples": ["level {level}", "switch to level {level}"]
+        },
+        {
+          "name": "AnswerNumberIntent",
+          "slots": [{ "name": "number", "type": "AMAZON.NUMBER" }],
+          "samples": ["{number}", "the answer is {number}", "is it {number}"]
+        },
+        {
+          "name": "TrueFalseIntent",
+          "slots": [{ "name": "tfAnswer", "type": "TrueFalseSlot" }],
+          "samples": [
+            "{tfAnswer}",
+            "it is {tfAnswer}",
+            "that is {tfAnswer}",
+            "its {tfAnswer}",
+            "answer is {tfAnswer}"
+          ]
+        },
+        {
+          "name": "WaitIntent",
+          "slots": [],
+          "samples": [
+            "wait",
+            "hold on",
+            "give me a second",
+            "one second",
+            "more time",
+            "still thinking"
+          ]
+        },
+        { "name": "AMAZON.YesIntent", "samples": [] },
+        { "name": "AMAZON.NoIntent", "samples": [] },
+        { "name": "AMAZON.RepeatIntent", "samples": [] },
+        { "name": "AMAZON.HelpIntent", "samples": [] },
+        { "name": "AMAZON.StopIntent", "samples": [] },
+        { "name": "AMAZON.CancelIntent", "samples": [] },
+        { "name": "AMAZON.NavigateHomeIntent", "samples": [] },
+        { "name": "AMAZON.FallbackIntent", "samples": [] }
+      ],
+      "types": [
+        {
+          "name": "TrueFalseSlot",
+          "values": [
+            { "name": { "value": "true", "synonyms": ["right", "correct", "yes", "yeah", "yep", "truth", "through"] } },
+            { "name": { "value": "false", "synonyms": ["wrong", "incorrect", "no", "nope", "bluff", "lie", "falls", "fault", "faults"] } }
+          ]
+        }
+      ]
+    }
+  }
+}

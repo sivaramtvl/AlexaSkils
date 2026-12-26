@@ -1,0 +1,126 @@
+{
+  "short_id": "l7_s08",
+  "mode": "magic_doors",
+  "level": 7,
+  "title": "The Cosmic Galaxy Ship",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "baadh",
+      "is_review": false,
+      "prompt_ssml": "Rising river water covers the low bridge! Your parrot whispers: Flood in Hindi is <lang xml:lang='hi-IN'>बाढ़</lang>. <break time='300ms'/>. Say baadh to lift into your chopper!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "sookha",
+      "is_review": false,
+      "prompt_ssml": "Cracked dry earth longs for rain clouds! Your parrot whispers: Drought in Hindi is <lang xml:lang='hi-IN'>सूखा</lang>. <break time='300ms'/>. Say sookha to summon mist!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "indradhanush",
+      "is_review": false,
+      "prompt_ssml": "Seven bright arches paint the sky after rain! Your parrot whispers: Rainbow in Hindi is <lang xml:lang='hi-IN'>इंद्रधनुष</lang>. <break time='300ms'/>. Say indradhanush to slide down!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "parchhaai",
+      "is_review": false,
+      "prompt_ssml": "A dark twin copies your exact jump on the wall! Your parrot whispers: Shadow in Hindi is <lang xml:lang='hi-IN'>परछाई</lang>. <break time='300ms'/>. Say parchhaai to wave!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "kiranein",
+      "is_review": false,
+      "prompt_ssml": "Bright golden beams stream through the clouds! Your parrot whispers: Light rays in Hindi is <lang xml:lang='hi-IN'>किरणें</lang>. <break time='300ms'/>. Say kiranein to catch one!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "prithvi",
+      "is_review": false,
+      "prompt_ssml": "A swirling blue and green marble spins below! Your parrot whispers: Earth in Hindi is <lang xml:lang='hi-IN'>पृथ्वी</lang>. <break time='300ms'/>. Say prithvi to zoom out!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "grah",
+      "is_review": false,
+      "prompt_ssml": "Rings of ice spin around a glowing world! Your parrot whispers: Planet in Hindi is <lang xml:lang='hi-IN'>ग्रह</lang>. <break time='300ms'/>. Say grah to plot the course!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "antariksh",
+      "is_review": false,
+      "prompt_ssml": "Zero gravity lifts your boots off the deck! Your parrot whispers: Outer space in Hindi is <lang xml:lang='hi-IN'>अंतरिक्ष</lang>. <break time='300ms'/>. Say antariksh to float!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "upagrah",
+      "is_review": false,
+      "prompt_ssml": "A shiny silver box orbits with blinking lights! Your parrot whispers: Satellite in Hindi is <lang xml:lang='hi-IN'>उपग्रह</lang>. <break time='300ms'/>. Say upagrah to ping Earth!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "brahmaand",
+      "is_review": false,
+      "prompt_ssml": "Millions of sparkling galaxies swirl endlessly! Your parrot whispers: Universe in Hindi is <lang xml:lang='hi-IN'>ब्रह्मांड</lang>. <break time='300ms'/>. Say brahmaand to cheer!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "indradhanush",
+      "prompt_ssml": "Recall Lock 1! Slide down seven glowing sky arches—what is rainbow in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with in...",
+      "choice_hint_ssml": "Try saying indradhanush!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>इंद्रधनुष</lang>, indradhanush! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "parchhaai",
+      "prompt_ssml": "Recall Lock 2! Watch your dark twin copy your jump—say shadow in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with pa...",
+      "choice_hint_ssml": "Try saying parchhaai!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>परछाई</lang>, parchhaai! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "prithvi",
+      "prompt_ssml": "Recall Lock 3! Zoom out past the blue-and-green marble—what is Earth in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with pr...",
+      "choice_hint_ssml": "Try saying prithvi!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>पृथ्वी</lang>, prithvi! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "antariksh",
+      "prompt_ssml": "Recall Lock 4! Float freely in zero gravity—say outer space in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with an...",
+      "choice_hint_ssml": "Try saying antariksh!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>अंतरिक्ष</lang>, antariksh! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

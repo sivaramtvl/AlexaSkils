@@ -1,0 +1,14 @@
+{
+  "name": "milk-tracker-skill",
+  "version": "1.0.0",
+  "description": "My Milk Tracker — Voice-only Alexa Custom Skill sharing DynamoDB MilkTracker.",
+  "main": "src/index.js",
+  "dependencies": {
+    "ask-sdk-core": "^2.14.0",
+    "@aws-sdk/client-dynamodb": "^3.700.0",
+    "@aws-sdk/lib-dynamodb": "^3.700.0"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

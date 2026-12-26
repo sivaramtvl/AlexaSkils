@@ -1,0 +1,126 @@
+{
+  "short_id": "l1_s12",
+  "mode": "magic_doors",
+  "level": 1,
+  "title": "The Weather & Snack Market",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "garam",
+      "is_review": false,
+      "prompt_ssml": "A steaming mug of cocoa bubbles on the stall! Your parrot whispers: Hot in Hindi is <lang xml:lang='hi-IN'>गरम</lang>. <break time='300ms'/>. Say garam to warm your hands!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "thanda",
+      "is_review": false,
+      "prompt_ssml": "A frosty snowball slides down the roof! Your parrot whispers: Cold in Hindi is <lang xml:lang='hi-IN'>ठंडा</lang>. <break time='300ms'/>. Say thanda to chill the lemonade!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "meetha",
+      "is_review": false,
+      "prompt_ssml": "A sticky mango dribbles golden juice! Your parrot whispers: Sweet in Hindi is <lang xml:lang='hi-IN'>मीठा</lang>. <break time='300ms'/>. Say meetha to take a yummy bite!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "khatta",
+      "is_review": false,
+      "prompt_ssml": "A yellow lemon makes the parrot pucker! Your parrot whispers: Sour in Hindi is <lang xml:lang='hi-IN'>खट्टा</lang>. <break time='300ms'/>. Say khatta to giggle and pass it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "saaf",
+      "is_review": false,
+      "prompt_ssml": "A sparkling floor shines like a mirror! Your parrot whispers: Clean in Hindi is <lang xml:lang='hi-IN'>साफ़</lang>. <break time='300ms'/>. Say saaf to skate across!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "ganda",
+      "is_review": false,
+      "prompt_ssml": "Muddy boots leave prints on the bridge! Your parrot whispers: Dirty in Hindi is <lang xml:lang='hi-IN'>गंदा</lang>. <break time='300ms'/>. Say ganda to wash them off!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "khush",
+      "is_review": false,
+      "prompt_ssml": "You found a shiny coin under the stall! Your parrot whispers: Happy in Hindi is <lang xml:lang='hi-IN'>खुश</lang>. <break time='300ms'/>. Say khush to jump for joy!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "udaas",
+      "is_review": false,
+      "prompt_ssml": "A lost puppy droops his floppy ears! Your parrot whispers: Sad in Hindi is <lang xml:lang='hi-IN'>उदास</lang>. <break time='300ms'/>. Say udaas to cheer him up!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "khaana",
+      "is_review": true,
+      "prompt_ssml": "A friendly chef hands you a warm snack! Your parrot whispers: To eat in Hindi is <lang xml:lang='hi-IN'>खाना</lang>. <break time='300ms'/> . Say khaana to munch it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "chalo",
+      "is_review": true,
+      "prompt_ssml": "Time to carry your basket home! Your parrot whispers: Let's go in Hindi is <lang xml:lang='hi-IN'>चलो</lang>. <break time='300ms'/> . Say chalo to head out!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "garam",
+      "prompt_ssml": "Recall Lock 1! Watch out, the soup is steaming—say hot in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ga...",
+      "choice_hint_ssml": "Try saying garam!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>गरम</lang>, garam! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "thanda",
+      "prompt_ssml": "Recall Lock 2! Brr, that ice cream is frosty—what is cold in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with th...",
+      "choice_hint_ssml": "Try saying thanda!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>ठंडा</lang>, thanda! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "meetha",
+      "prompt_ssml": "Recall Lock 3! A ripe golden mango tastes so—say sweet in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with me...",
+      "choice_hint_ssml": "Try saying meetha!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>मीठा</lang>, meetha! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "saaf",
+      "prompt_ssml": "Recall Lock 4! Your bedroom floor finally sparkles—what is clean in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with sa...",
+      "choice_hint_ssml": "Try saying saaf!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>साफ़</lang>, saaf! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

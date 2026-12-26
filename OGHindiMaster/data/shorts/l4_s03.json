@@ -1,0 +1,126 @@
+{
+  "short_id": "l4_s03",
+  "mode": "magic_doors",
+  "level": 4,
+  "title": "The Hall of Feelings",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "pyaar",
+      "is_review": false,
+      "prompt_ssml": "A puppy licks your cheek with glowing hearts! Your parrot whispers: Love in Hindi is <lang xml:lang='hi-IN'>प्यार</lang>. <break time='300ms'/>. Say pyaar to light the arch!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "gussa",
+      "is_review": false,
+      "prompt_ssml": "A tiny volcano dragon stomps and puffs! Your parrot whispers: Anger in Hindi is <lang xml:lang='hi-IN'>गुस्सा</lang>. <break time='300ms'/>. Say gussa to cool him down!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "darr",
+      "is_review": false,
+      "prompt_ssml": "A goofy shadow spooks the squeaky mouse! Your parrot whispers: Fear in Hindi is <lang xml:lang='hi-IN'>डर</lang>. <break time='300ms'/>. Say darr to turn on the lights!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "hairaani",
+      "is_review": false,
+      "prompt_ssml": "A gift box bursts with flying butterflies! Your parrot whispers: Surprise in Hindi is <lang xml:lang='hi-IN'>हैरानी</lang>. <break time='300ms'/>. Say hairaani to cheer!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "sharm",
+      "is_review": false,
+      "prompt_ssml": "A blushing turtle hides inside his shell! Your parrot whispers: Shyness in Hindi is <lang xml:lang='hi-IN'>शर्म</lang>. <break time='300ms'/>. Say sharm to wave kindly!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "thakaan",
+      "is_review": false,
+      "prompt_ssml": "A sleepy sloth yawns after climbing stairs! Your parrot whispers: Tiredness in Hindi is <lang xml:lang='hi-IN'>थकान</lang>. <break time='300ms'/>. Say thakaan to offer a hammock!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "bhookh",
+      "is_review": false,
+      "prompt_ssml": "Your explorer tummy lets out a loud rumble! Your parrot whispers: Hunger in Hindi is <lang xml:lang='hi-IN'>भूख</lang>. <break time='300ms'/>. Say bhookh to summon a sandwich!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "pyaas",
+      "is_review": false,
+      "prompt_ssml": "A dusty desert trail dries your throat! Your parrot whispers: Thirst in Hindi is <lang xml:lang='hi-IN'>प्यास</lang>. <break time='300ms'/>. Say pyaas to fill your flask!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "dard",
+      "is_review": false,
+      "prompt_ssml": "A stubbed toe makes the troll say ouch! Your parrot whispers: Pain in Hindi is <lang xml:lang='hi-IN'>दर्द</lang>. <break time='300ms'/>. Say dard to bring a bandage!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "himmat",
+      "is_review": false,
+      "prompt_ssml": "A shiny shield powers up your bravery! Your parrot whispers: Courage in Hindi is <lang xml:lang='hi-IN'>हिम्मत</lang>. <break time='300ms'/>. Say himmat to step ahead!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "gussa",
+      "prompt_ssml": "Recall Lock 1! Cool down the stomping dragon—what is anger in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with gu...",
+      "choice_hint_ssml": "Try saying gussa!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>गुस्सा</lang>, gussa! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "bhookh",
+      "prompt_ssml": "Recall Lock 2! A rumble echoes from your tummy—say hunger in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with bh...",
+      "choice_hint_ssml": "Try saying bhookh!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>भूख</lang>, bhookh! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "pyaas",
+      "prompt_ssml": "Recall Lock 3! Fill your flask on the desert trail—what is thirst in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with py...",
+      "choice_hint_ssml": "Try saying pyaas!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>प्यास</lang>, pyaas! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "himmat",
+      "prompt_ssml": "Recall Lock 4! Raise your shield bravely—say courage in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with hi...",
+      "choice_hint_ssml": "Try saying himmat!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>हिम्मत</lang>, himmat! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

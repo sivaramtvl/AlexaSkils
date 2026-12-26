@@ -1,0 +1,92 @@
+[
+  {
+    "id": "namaste",
+    "level": 1,
+    "transliteration": "namaste",
+    "devanagari": "नमस्ते",
+    "meaning": "hello",
+    "accepted_phonetics": ["namaste", "namastey", "namaste ji", "नमस्ते"],
+    "hint": "Starts with na-mas..."
+  },
+  {
+    "id": "swagat",
+    "level": 1,
+    "transliteration": "swagat",
+    "devanagari": "स्वागत",
+    "meaning": "welcome",
+    "accepted_phonetics": ["swagat", "svagat", "swagatam", "swag at", "स्वागत"],
+    "hint": "Starts with swa..."
+  },
+  {
+    "id": "shubh_prabhat",
+    "level": 1,
+    "transliteration": "shubh prabhat",
+    "devanagari": "शुभ प्रभात",
+    "meaning": "good morning",
+    "accepted_phonetics": ["shubh prabhat", "shubh prabat", "subh prabhat", "शुभ प्रभात"],
+    "hint": "Two words. Starts with shubh..."
+  },
+  {
+    "id": "dhanyavaad",
+    "level": 1,
+    "transliteration": "dhanyavaad",
+    "devanagari": "धन्यवाद",
+    "meaning": "thank you",
+    "accepted_phonetics": ["dhanyavaad", "dhanyavad", "danyavad", "danya vaad", "धन्यवाद"],
+    "hint": "Starts with dhan-ya..."
+  },
+  {
+    "id": "kripya",
+    "level": 1,
+    "transliteration": "kripya",
+    "devanagari": "कृपया",
+    "meaning": "please",
+    "accepted_phonetics": ["kripya", "kripaya", "kripa", "कृपया"],
+    "hint": "Starts with krip..."
+  },
+  {
+    "id": "maaf_kijiye",
+    "level": 1,
+    "transliteration": "maaf kijiye",
+    "devanagari": "माफ़ कीजिए",
+    "meaning": "sorry",
+    "accepted_phonetics": ["maaf kijiye", "maf kijiye", "maaf kijiye ji", "maaf", "माफ़ कीजिए"],
+    "hint": "Two words. Starts with maaf..."
+  },
+  {
+    "id": "haan",
+    "level": 1,
+    "transliteration": "haan",
+    "devanagari": "हाँ",
+    "meaning": "yes",
+    "accepted_phonetics": ["haan", "han", "ha", "haa", "हाँ"],
+    "hint": "One short word starting with ha..."
+  },
+  {
+    "id": "nahi",
+    "level": 1,
+    "transliteration": "nahi",
+    "devanagari": "नहीं",
+    "meaning": "no",
+    "accepted_phonetics": ["nahi", "nahin", "nah", "nahee", "नहीं"],
+    "hint": "Starts with na-hee..."
+  },
+  {
+    "id": "theek_hai",
+    "level": 1,
+    "transliteration": "theek hai",
+    "devanagari": "ठीक है",
+    "meaning": "okay",
+    "accepted_phonetics": ["theek hai", "thik hai", "teek hai", "theek", "ठीक है"],
+    "hint": "Two words. Starts with theek..."
+  },
+  {
+    "id": "alvida",
+    "level": 1,
+    "transliteration": "alvida",
+    "devanagari": "अलविदा",
+    "meaning": "goodbye",
+    "accepted_phonetics": ["alvida", "alwida", "al vida", "अलविदा"],
+    "hint": "Starts with al-vi..."
+  }
+]

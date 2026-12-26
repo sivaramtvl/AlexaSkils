@@ -1,0 +1,126 @@
+{
+  "short_id": "l2_s09",
+  "mode": "magic_doors",
+  "level": 2,
+  "title": "The Rainbow Paint Castle",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "laal",
+      "is_review": false,
+      "prompt_ssml": "A fire-engine dragon guards the first door! Your parrot whispers: Red in Hindi is <lang xml:lang='hi-IN'>लाल</lang>. <break time='300ms'/>. Say laal to splash the lock!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "neela",
+      "is_review": false,
+      "prompt_ssml": "An ocean wave paints the sky bridge! Your parrot whispers: Blue in Hindi is <lang xml:lang='hi-IN'>नीला</lang>. <break time='300ms'/>. Say neela to cross over!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "peela",
+      "is_review": false,
+      "prompt_ssml": "A bright sunflower bursts into bloom! Your parrot whispers: Yellow in Hindi is <lang xml:lang='hi-IN'>पीला</lang>. <break time='300ms'/>. Say peela to light the hall!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "hara",
+      "is_review": false,
+      "prompt_ssml": "A bouncing frog hides in the leafy hedge! Your parrot whispers: Green in Hindi is <lang xml:lang='hi-IN'>हरा</lang>. <break time='300ms'/>. Say hara to open the vines!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "kaala",
+      "is_review": false,
+      "prompt_ssml": "A sneaky panther leaps onto the shadow wall! Your parrot whispers: Black in Hindi is <lang xml:lang='hi-IN'>काला</lang>. <break time='300ms'/>. Say kaala to turn on the stars!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "safed",
+      "is_review": false,
+      "prompt_ssml": "A fluffy cloud floats down like a carpet! Your parrot whispers: White in Hindi is <lang xml:lang='hi-IN'>सफ़ेद</lang>. <break time='300ms'/>. Say safed to float smoothly!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "bhura",
+      "is_review": false,
+      "prompt_ssml": "A chocolate bear waves from a log! Your parrot whispers: Brown in Hindi is <lang xml:lang='hi-IN'>भूरा</lang>. <break time='300ms'/>. Say bhura to open the tree door!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "gulabi",
+      "is_review": false,
+      "prompt_ssml": "A cotton-candy flamingo blocks the pond! Your parrot whispers: Pink in Hindi is <lang xml:lang='hi-IN'>गुलाबी</lang>. <break time='300ms'/>. Say gulabi to tiptoe past!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "narangi",
+      "is_review": false,
+      "prompt_ssml": "A glowing pumpkin lantern lights the stairs! Your parrot whispers: Orange color in Hindi is <lang xml:lang='hi-IN'>नारंगी</lang>. <break time='300ms'/>. Say narangi to climb up!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "baingani",
+      "is_review": false,
+      "prompt_ssml": "A royal grape crown gleams on the pedestal! Your parrot whispers: Purple in Hindi is <lang xml:lang='hi-IN'>बैंगनी</lang>. <break time='300ms'/>. Say baingani to claim the castle!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "laal",
+      "prompt_ssml": "Recall Lock 1! Splash the fire-engine lock—what is red in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with la...",
+      "choice_hint_ssml": "Try saying laal!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>लाल</lang>, laal! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "neela",
+      "prompt_ssml": "Recall Lock 2! Paint the ocean bridge—say blue in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ne...",
+      "choice_hint_ssml": "Try saying neela!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>नीला</lang>, neela! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "hara",
+      "prompt_ssml": "Recall Lock 3! Wake up the leafy hedge—what is green in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ha...",
+      "choice_hint_ssml": "Try saying hara!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>हरा</lang>, hara! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "safed",
+      "prompt_ssml": "Recall Lock 4! Ride the fluffy cloud carpet—say white in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with sa...",
+      "choice_hint_ssml": "Try saying safed!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>सफ़ेद</lang>, safed! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

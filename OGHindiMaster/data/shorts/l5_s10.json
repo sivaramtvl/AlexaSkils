@@ -1,0 +1,126 @@
+{
+  "short_id": "l5_s10",
+  "mode": "magic_doors",
+  "level": 5,
+  "title": "The Truth Detective Agency",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "baad_mein",
+      "is_review": false,
+      "prompt_ssml": "The robot says he'll tell the joke soon! Your parrot whispers: Later in Hindi is <lang xml:lang='hi-IN'>बाद में</lang>. <break time='300ms'/>. Say baad mein to pause!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "pehle_se",
+      "is_review": false,
+      "prompt_ssml": "You packed your lucky compass ahead of time! Your parrot whispers: Already in Hindi is <lang xml:lang='hi-IN'>पहले से</lang>. <break time='300ms'/>. Say pehle se to grin!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "ek_saath",
+      "is_review": false,
+      "prompt_ssml": "Five lanterns pop open simultaneously! Your parrot whispers: All at once in Hindi is <lang xml:lang='hi-IN'>एक साथ</lang>. <break time='300ms'/>. Say ek saath to clap!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "dheere_dheere",
+      "is_review": false,
+      "prompt_ssml": "A careful turtle creeps toward the finish line! Your parrot whispers: Slowly in Hindi is <lang xml:lang='hi-IN'>धीरे-धीरे</lang>. <break time='300ms'/>. Say dheere-dheere to pace it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "jaan_bujhkar",
+      "is_review": false,
+      "prompt_ssml": "The prankster hid your cap on purpose! Your parrot whispers: On purpose in Hindi is <lang xml:lang='hi-IN'>जान-बूझकर</lang>. <break time='300ms'/>. Say jaan-bujhkar to catch him!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "galti_se",
+      "is_review": false,
+      "prompt_ssml": "Oops, a frog hopped right onto the button! Your parrot whispers: By mistake in Hindi is <lang xml:lang='hi-IN'>गलती से</lang>. <break time='300ms'/>. Say galti se to giggle!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "sach",
+      "is_review": false,
+      "prompt_ssml": "The golden scale glows bright blue for honesty! Your parrot whispers: Truth in Hindi is <lang xml:lang='hi-IN'>सच</lang>. <break time='300ms'/>. Say sach to unlock!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "jhooth",
+      "is_review": false,
+      "prompt_ssml": "A silly fish claims it can fly to Mars! Your parrot whispers: Lie in Hindi is <lang xml:lang='hi-IN'>झूठ</lang>. <break time='300ms'/>. Say jhooth to buzzer it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "matlab",
+      "is_review": false,
+      "prompt_ssml": "A mystery word sparkles on the wall! Your parrot whispers: Meaning in Hindi is <lang xml:lang='hi-IN'>मतलब</lang>. <break time='300ms'/>. Say matlab to translate!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "udaharan",
+      "is_review": false,
+      "prompt_ssml": "A helpful owl shows one clear sample! Your parrot whispers: Example in Hindi is <lang xml:lang='hi-IN'>उदाहरण</lang>. <break time='300ms'/>. Say udaharan to crack the case!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "dheere_dheere",
+      "prompt_ssml": "Recall Lock 1! Creep carefully step by step—what is slowly in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with dh...",
+      "choice_hint_ssml": "Try saying dheere-dheere!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>धीरे-धीरे</lang>, dheere-dheere! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "sach",
+      "prompt_ssml": "Recall Lock 2! Light up the golden scale of honesty—say truth in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with sa...",
+      "choice_hint_ssml": "Try saying sach!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>सच</lang>, sach! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "jhooth",
+      "prompt_ssml": "Recall Lock 3! Buzzer the silly flying-fish claim—what is lie in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with jh...",
+      "choice_hint_ssml": "Try saying jhooth!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>झूठ</lang>, jhooth! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "matlab",
+      "prompt_ssml": "Recall Lock 4! Decode the mystery word—say meaning in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ma...",
+      "choice_hint_ssml": "Try saying matlab!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>मतलब</lang>, matlab! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

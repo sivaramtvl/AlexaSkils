@@ -1,0 +1,126 @@
+{
+  "short_id": "l8_s06",
+  "mode": "magic_doors",
+  "level": 8,
+  "title": "The Melody & Art Festival",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "dhun",
+      "is_review": false,
+      "prompt_ssml": "A catchy whistling line floats down the lane! Your parrot whispers: Tune in Hindi is <lang xml:lang='hi-IN'>धुन</lang>. <break time='300ms'/>. Say dhun to hum it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "taal",
+      "is_review": false,
+      "prompt_ssml": "Clap-clap-boom keeps the dancers in step! Your parrot whispers: Rhythm in Hindi is <lang xml:lang='hi-IN'>ताल</lang>. <break time='300ms'/>. Say taal to tap!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "baansuri",
+      "is_review": false,
+      "prompt_ssml": "Sweet bamboo notes drift near the river! Your parrot whispers: Flute in Hindi is <lang xml:lang='hi-IN'>बाँसुरी</lang>. <break time='300ms'/>. Say baansuri to sway!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "tabla",
+      "is_review": false,
+      "prompt_ssml": "Twin hand drums ripple fast with energy! Your parrot whispers: Tabla drums in Hindi is <lang xml:lang='hi-IN'>तबला</lang>. <break time='300ms'/>. Say tabla to tap along!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "dhol",
+      "is_review": false,
+      "prompt_ssml": "Boom-boom! A big festival drum leads the march! Your parrot whispers: Drum in Hindi is <lang xml:lang='hi-IN'>ढोल</lang>. <break time='300ms'/>. Say dhol to march!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "sitaar",
+      "is_review": false,
+      "prompt_ssml": "Long sparkling strings hum a royal song! Your parrot whispers: Sitar in Hindi is <lang xml:lang='hi-IN'>सितार</lang>. <break time='300ms'/>. Say sitaar to pluck!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "rangoli",
+      "is_review": false,
+      "prompt_ssml": "Bright colored powders swirl at the doorstep! Your parrot whispers: Rangoli art in Hindi is <lang xml:lang='hi-IN'>रंगोली</lang>. <break time='300ms'/>. Say rangoli to admire!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "moorti",
+      "is_review": false,
+      "prompt_ssml": "A carved stone elephant guards the plaza! Your parrot whispers: Statue in Hindi is <lang xml:lang='hi-IN'>मूर्ति</lang>. <break time='300ms'/>. Say moorti to bow!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "naatak",
+      "is_review": false,
+      "prompt_ssml": "Curtains sweep open for a funny stage skit! Your parrot whispers: Drama or play in Hindi is <lang xml:lang='hi-IN'>नाटक</lang>. <break time='300ms'/>. Say naatak to watch!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "chitrakala",
+      "is_review": false,
+      "prompt_ssml": "Splashes of bright color fill the gallery! Your parrot whispers: Painting in Hindi is <lang xml:lang='hi-IN'>चित्रकला</lang>. <break time='300ms'/>. Say chitrakala to cheer!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "baansuri",
+      "prompt_ssml": "Recall Lock 1! Sway to sweet bamboo notes—what is flute in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ba...",
+      "choice_hint_ssml": "Try saying baansuri!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>बाँसुरी</lang>, baansuri! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "dhol",
+      "prompt_ssml": "Recall Lock 2! March to the big boom-boom beat—say drum in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with dh...",
+      "choice_hint_ssml": "Try saying dhol!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>ढोल</lang>, dhol! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "rangoli",
+      "prompt_ssml": "Recall Lock 3! Admire bright powders at the doorstep—what is rangoli in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ra...",
+      "choice_hint_ssml": "Try saying rangoli!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>रंगोली</lang>, rangoli! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "naatak",
+      "prompt_ssml": "Recall Lock 4! Watch the curtains open for a stage skit—say play / drama in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with na...",
+      "choice_hint_ssml": "Try saying naatak!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>नाटक</lang>, naatak! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

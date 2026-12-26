@@ -1,0 +1,126 @@
+{
+  "short_id": "l8_s14",
+  "mode": "magic_doors",
+  "level": 8,
+  "title": "The Hobby, School & City Sprint (Review)",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "balla",
+      "is_review": true,
+      "prompt_ssml": "Grab your willow blade at the crease! Your parrot whispers: Bat in Hindi is <lang xml:lang='hi-IN'>बल्ला</lang>. <break time='300ms'/> . Say balla to swing!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "padak",
+      "is_review": true,
+      "prompt_ssml": "Wear your shiny blue-ribbon disc! Your parrot whispers: Medal in Hindi is <lang xml:lang='hi-IN'>पदक</lang>. <break time='300ms'/> . Say padak to shine!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "dhol",
+      "is_review": true,
+      "prompt_ssml": "March to the big boom-boom beat! Your parrot whispers: Drum in Hindi is <lang xml:lang='hi-IN'>ढोल</lang>. <break time='300ms'/> . Say dhol to tap!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "pustakaalay",
+      "is_review": true,
+      "prompt_ssml": "Tiptoe among tall quiet bookshelves! Your parrot whispers: Library in Hindi is <lang xml:lang='hi-IN'>पुस्तकालय</lang>. <break time='300ms'/> . Say pustakaalay to read!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "shabdakosh",
+      "is_review": true,
+      "prompt_ssml": "Look up tricky words in this book! Your parrot whispers: Dictionary in Hindi is <lang xml:lang='hi-IN'>शब्दकोश</lang>. <break time='300ms'/> . Say shabdakosh to flip!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "sanganak",
+      "is_review": true,
+      "prompt_ssml": "Type fast on the glowing keyboard! Your parrot whispers: Computer in Hindi is <lang xml:lang='hi-IN'>संगणक</lang>. <break time='300ms'/> . Say sanganak to launch!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "akhbaar",
+      "is_review": true,
+      "prompt_ssml": "Read morning headlines on the porch! Your parrot whispers: Newspaper in Hindi is <lang xml:lang='hi-IN'>अख़बार</lang>. <break time='300ms'/> . Say akhbaar to skim!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "chauraha",
+      "is_review": true,
+      "prompt_ssml": "Pause where four streets cross! Your parrot whispers: Crossroads in Hindi is <lang xml:lang='hi-IN'>चौराहा</lang>. <break time='300ms'/> . Say chauraha to wait!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "bachat",
+      "is_review": true,
+      "prompt_ssml": "Count coins saved in your piggy bank! Your parrot whispers: Savings in Hindi is <lang xml:lang='hi-IN'>बचत</lang>. <break time='300ms'/> . Say bachat to clink!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "mehman",
+      "is_review": true,
+      "prompt_ssml": "Welcome the smiling visitor inside! Your parrot whispers: Guest in Hindi is <lang xml:lang='hi-IN'>मेहमान</lang>. <break time='300ms'/> . Say mehman to finish!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "balla",
+      "prompt_ssml": "Recall Lock 1! Swing the sturdy willow blade—what is bat in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ba...",
+      "choice_hint_ssml": "Try saying balla!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>बल्ला</lang>, balla! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "pustakaalay",
+      "prompt_ssml": "Recall Lock 2! Tiptoe among tall quiet bookshelves—say library in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with pu...",
+      "choice_hint_ssml": "Try saying pustakaalay!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>पुस्तकालय</lang>, pustakaalay! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "sanganak",
+      "prompt_ssml": "Recall Lock 3! Type fast on the glowing keyboard—what is computer in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with sa...",
+      "choice_hint_ssml": "Try saying sanganak!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>संगणक</lang>, sanganak! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "bachat",
+      "prompt_ssml": "Recall Lock 4! Clink coins inside your piggy bank—say savings in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ba...",
+      "choice_hint_ssml": "Try saying bachat!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>बचत</lang>, bachat! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

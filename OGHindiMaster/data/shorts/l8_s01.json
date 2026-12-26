@@ -1,0 +1,126 @@
+{
+  "short_id": "l8_s01",
+  "mode": "magic_doors",
+  "level": 8,
+  "title": "The Rescue Clinic Dash",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "swasthya",
+      "is_review": false,
+      "prompt_ssml": "A glowing heart meter lights up the clinic door! Your parrot whispers: Health in Hindi is <lang xml:lang='hi-IN'>स्वास्थ्य</lang>. <break time='300ms'/>. Say swasthya to enter!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "bukhaar",
+      "is_review": false,
+      "prompt_ssml": "A tiny thermometer glows red on a teddy bear! Your parrot whispers: Fever in Hindi is <lang xml:lang='hi-IN'>बुखार</lang>. <break time='300ms'/>. Say bukhaar to check it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "sardi_zukaam",
+      "is_review": false,
+      "prompt_ssml": "A sniffly penguin needs a soft tissue box! Your parrot whispers: Cold or runny nose in Hindi is <lang xml:lang='hi-IN'>ज़ुकाम</lang>. <break time='300ms'/>. Say sardi-zukaam to pass it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "khaansi",
+      "is_review": false,
+      "prompt_ssml": "A frog clears a tickle from his throat! Your parrot whispers: Cough in Hindi is <lang xml:lang='hi-IN'>खाँसी</lang>. <break time='300ms'/>. Say khaansi to bring warm tea!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "chheenk",
+      "is_review": false,
+      "prompt_ssml": "A-choo! Dust tickles the parrot's beak! Your parrot whispers: Sneeze in Hindi is <lang xml:lang='hi-IN'>छींक</lang>. <break time='300ms'/>. Say chheenk to giggle!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "sir_dard",
+      "is_review": false,
+      "prompt_ssml": "The sleepy giant rubs his forehead gently! Your parrot whispers: Headache in Hindi is <lang xml:lang='hi-IN'>सिरदर्द</lang>. <break time='300ms'/>. Say sir-dard to dim the lights!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "chot",
+      "is_review": false,
+      "prompt_ssml": "A clumsy puppy bumps his paw on a step! Your parrot whispers: Injury in Hindi is <lang xml:lang='hi-IN'>चोट</lang>. <break time='300ms'/>. Say chot to inspect it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "khoon",
+      "is_review": false,
+      "prompt_ssml": "A bright red pulse flashes on the monitor! Your parrot whispers: Blood in Hindi is <lang xml:lang='hi-IN'>खून</lang>. <break time='300ms'/>. Say khoon to check the heartbeat!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "pasina",
+      "is_review": false,
+      "prompt_ssml": "Shiny drops sparkle after a long sprint! Your parrot whispers: Sweat in Hindi is <lang xml:lang='hi-IN'>पसीना</lang>. <break time='300ms'/>. Say pasina to wipe your brow!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "sujan",
+      "is_review": false,
+      "prompt_ssml": "A bumpy knee puffs up like a small pillow! Your parrot whispers: Swelling in Hindi is <lang xml:lang='hi-IN'>सूजन</lang>. <break time='300ms'/>. Say sujan to grab an ice pack!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "swasthya",
+      "prompt_ssml": "Recall Lock 1! Light up the glowing heart meter—what is health in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with sw...",
+      "choice_hint_ssml": "Try saying swasthya!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>स्वास्थ्य</lang>, swasthya! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "bukhaar",
+      "prompt_ssml": "Recall Lock 2! Read the red thermometer on the teddy bear—say fever in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with bu...",
+      "choice_hint_ssml": "Try saying bukhaar!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>बुखार</lang>, bukhaar! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "khaansi",
+      "prompt_ssml": "Recall Lock 3! Pass warm tea for a throat tickle—what is cough in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with kh...",
+      "choice_hint_ssml": "Try saying khaansi!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>खाँसी</lang>, khaansi! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "sujan",
+      "prompt_ssml": "Recall Lock 4! Grab an ice pack for the puffy knee—say swelling in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with su...",
+      "choice_hint_ssml": "Try saying sujan!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>सूजन</lang>, sujan! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

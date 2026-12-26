@@ -1,0 +1,126 @@
+{
+  "short_id": "l2_s13",
+  "mode": "magic_doors",
+  "level": 2,
+  "title": "The Cozy Home Express (Review)",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "ghar",
+      "is_review": true,
+      "prompt_ssml": "A friendly puppy waves at your front porch! Your parrot whispers: House in Hindi is <lang xml:lang='hi-IN'>घर</lang>. <break time='300ms'/> . Say ghar to walk right in!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "chaabi",
+      "is_review": true,
+      "prompt_ssml": "Someone tucked a golden key under the mat! Your parrot whispers: Key in Hindi is <lang xml:lang='hi-IN'>चाबी</lang>. <break time='300ms'/> . Say chaabi to grab it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "darwaza",
+      "is_review": true,
+      "prompt_ssml": "The front lock clicks open smoothly! Your parrot whispers: Door in Hindi is <lang xml:lang='hi-IN'>दरवाज़ा</lang>. <break time='300ms'/> . Say darwaza to swing it wide!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "khidki",
+      "is_review": true,
+      "prompt_ssml": "Sunlight beams through the glass panes! Your parrot whispers: Window in Hindi is <lang xml:lang='hi-IN'>खिड़की</lang>. <break time='300ms'/> . Say khidki to peek outside!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "rasoi",
+      "is_review": true,
+      "prompt_ssml": "Warm food steams on the counter! Your parrot whispers: Kitchen in Hindi is <lang xml:lang='hi-IN'>रसोई</lang>. <break time='300ms'/> . Say rasoi to sniff the curry!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "paani",
+      "is_review": true,
+      "prompt_ssml": "A tall glass of cool water sparkles! Your parrot whispers: Water in Hindi is <lang xml:lang='hi-IN'>पानी</lang>. <break time='300ms'/> . Say paani to take a sip!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "kela",
+      "is_review": true,
+      "prompt_ssml": "A yellow banana sits in the fruit bowl! Your parrot whispers: Banana in Hindi is <lang xml:lang='hi-IN'>केला</lang>. <break time='300ms'/> . Say kela to peel it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "thali",
+      "is_review": true,
+      "prompt_ssml": "Time to shine your gleaming steel plate! Your parrot whispers: Plate in Hindi is <lang xml:lang='hi-IN'>थाली</lang>. <break time='300ms'/> . Say thali to set the table!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "parivaar",
+      "is_review": true,
+      "prompt_ssml": "The family gathers for a big dinner hug! Your parrot whispers: Family in Hindi is <lang xml:lang='hi-IN'>परिवार</lang>. <break time='300ms'/> . Say parivaar to cheer together!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "ghadi",
+      "is_review": true,
+      "prompt_ssml": "A golden clock chimes bedtime! Your parrot whispers: Clock in Hindi is <lang xml:lang='hi-IN'>घड़ी</lang>. <break time='300ms'/> . Say ghadi to lock your star!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "ghar",
+      "prompt_ssml": "Recall Lock 1! Step onto your cozy porch—what is house in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with gh...",
+      "choice_hint_ssml": "Try saying ghar!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>घर</lang>, ghar! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "kela",
+      "prompt_ssml": "Recall Lock 2! Peel the yellow fruit—say banana in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ke...",
+      "choice_hint_ssml": "Try saying kela!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>केला</lang>, kela! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "thali",
+      "prompt_ssml": "Recall Lock 3! Set your gleaming steel platter—what is plate in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with th...",
+      "choice_hint_ssml": "Try saying thali!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>थाली</lang>, thali! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "ghadi",
+      "prompt_ssml": "Recall Lock 4! Check the golden chime—say clock in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with gh...",
+      "choice_hint_ssml": "Try saying ghadi!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>घड़ी</lang>, ghadi! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

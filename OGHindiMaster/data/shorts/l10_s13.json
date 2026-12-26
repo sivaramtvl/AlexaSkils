@@ -1,0 +1,126 @@
+{
+  "short_id": "l10_s13",
+  "mode": "magic_doors",
+  "level": 10,
+  "title": "The Values & Culture Relay (Review)",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "azaadi",
+      "is_review": true,
+      "prompt_ssml": "Set the glowing bird soaring free! Your parrot whispers: Freedom in Hindi is <lang xml:lang='hi-IN'>आज़ादी</lang>. <break time='300ms'/> . Say azaadi to launch!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "shaanti",
+      "is_review": true,
+      "prompt_ssml": "Welcome the quiet dove on the branch! Your parrot whispers: Peace in Hindi is <lang xml:lang='hi-IN'>शांति</lang>. <break time='300ms'/> . Say shaanti to smile!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "ekta",
+      "is_review": true,
+      "prompt_ssml": "Braid ten ribbons into one strong rope! Your parrot whispers: Unity in Hindi is <lang xml:lang='hi-IN'>एकता</lang>. <break time='300ms'/> . Say ekta to pull!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "mehnat",
+      "is_review": true,
+      "prompt_ssml": "Cheer on the hardworking ant! Your parrot whispers: Hard work in Hindi is <lang xml:lang='hi-IN'>मेहनत</lang>. <break time='300ms'/> . Say mehnat to climb!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "safalta",
+      "is_review": true,
+      "prompt_ssml": "Jump up as the gold banner drops! Your parrot whispers: Success in Hindi is <lang xml:lang='hi-IN'>सफलता</lang>. <break time='300ms'/> . Say safalta to cheer!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "desh",
+      "is_review": true,
+      "prompt_ssml": "Wave the flag for your homeland! Your parrot whispers: Country in Hindi is <lang xml:lang='hi-IN'>देश</lang>. <break time='300ms'/> . Say desh to salute!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "samaadhaan",
+      "is_review": true,
+      "prompt_ssml": "Snap in the clever bridge fix! Your parrot whispers: Solution in Hindi is <lang xml:lang='hi-IN'>समाधान</lang>. <break time='300ms'/> . Say samaadhaan to cross!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "janmdin",
+      "is_review": true,
+      "prompt_ssml": "Blow out candles on the frosting cake! Your parrot whispers: Birthday in Hindi is <lang xml:lang='hi-IN'>जन्मदिन</lang>. <break time='300ms'/> . Say janmdin to clap!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "diya",
+      "is_review": true,
+      "prompt_ssml": "Light a tiny clay flame by the door! Your parrot whispers: Oil lamp in Hindi is <lang xml:lang='hi-IN'>दिया</lang>. <break time='300ms'/> . Say diya to glow!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "mithaai",
+      "is_review": true,
+      "prompt_ssml": "Pick a saffron laddoo from the tray! Your parrot whispers: Sweet in Hindi is <lang xml:lang='hi-IN'>मिठाई</lang>. <break time='300ms'/> . Say mithaai to savor!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "azaadi",
+      "prompt_ssml": "Recall Lock 1! Set the glowing bird free—what is freedom in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with az...",
+      "choice_hint_ssml": "Try saying azaadi!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>आज़ादी</lang>, azaadi! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "safalta",
+      "prompt_ssml": "Recall Lock 2! Celebrate a big milestone win—say success in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with sa...",
+      "choice_hint_ssml": "Try saying safalta!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>सफलता</lang>, safalta! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "samaadhaan",
+      "prompt_ssml": "Recall Lock 3! Snap in the clever fix—what is solution in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with sa...",
+      "choice_hint_ssml": "Try saying samaadhaan!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>समाधान</lang>, samaadhaan! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "diya",
+      "prompt_ssml": "Recall Lock 4! Light the tiny clay flame—say oil lamp in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with di...",
+      "choice_hint_ssml": "Try saying diya!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>दिया</lang>, diya! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

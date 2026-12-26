@@ -1,0 +1,126 @@
+{
+  "short_id": "l1_s09",
+  "mode": "magic_doors",
+  "level": 1,
+  "title": "The Detective's Clue Trail",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "milna",
+      "is_review": false,
+      "prompt_ssml": "Two footprints point toward the park bench! Your parrot whispers: To meet / get in Hindi is <lang xml:lang='hi-IN'>मिलना</lang>. <break time='300ms'/>. Say milna to greet your partner!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "kya",
+      "is_review": false,
+      "prompt_ssml": "A mystery box rattles on the table! Your parrot whispers: What in Hindi is <lang xml:lang='hi-IN'>क्या</lang>. <break time='300ms'/>. Say kya to peek inside!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "kaun",
+      "is_review": false,
+      "prompt_ssml": "Someone knocks on the treehouse trapdoor! Your parrot whispers: Who in Hindi is <lang xml:lang='hi-IN'>कौन</lang>. <break time='300ms'/>. Say kaun to spot the visitor!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "kahan",
+      "is_review": false,
+      "prompt_ssml": "The treasure arrow vanished from the map! Your parrot whispers: Where in Hindi is <lang xml:lang='hi-IN'>कहाँ</lang>. <break time='300ms'/>. Say kahan to track it down!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "kab",
+      "is_review": false,
+      "prompt_ssml": "A pocket watch stops at twilight! Your parrot whispers: When in Hindi is <lang xml:lang='hi-IN'>कब</lang>. <break time='300ms'/>. Say kab to wind the hands!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "kyun",
+      "is_review": false,
+      "prompt_ssml": "A penguin stands in the middle of a desert! Your parrot whispers: Why in Hindi is <lang xml:lang='hi-IN'>क्यों</lang>. <break time='300ms'/>. Say kyun to ask his story!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "kaise",
+      "is_review": false,
+      "prompt_ssml": "A locked safe has a twisty puzzle! Your parrot whispers: How in Hindi is <lang xml:lang='hi-IN'>कैसे</lang>. <break time='300ms'/>. Say kaise to crack the code!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "kitna",
+      "is_review": false,
+      "prompt_ssml": "A jar overflows with jellybeans! Your parrot whispers: How much / many in Hindi is <lang xml:lang='hi-IN'>कितना</lang>. <break time='300ms'/>. Say kitna to count them!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "kaunsa",
+      "is_review": false,
+      "prompt_ssml": "Three mystery doors glow side by side! Your parrot whispers: Which in Hindi is <lang xml:lang='hi-IN'>कौनसा</lang>. <break time='300ms'/>. Say kaunsa to pick the right one!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "suno",
+      "is_review": true,
+      "prompt_ssml": "A glowing magnifying glass zooms in! Your parrot whispers: Listen in Hindi is <lang xml:lang='hi-IN'>सुनो</lang>. <break time='300ms'/> . Say suno to hear the final clue!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "kya",
+      "prompt_ssml": "Recall Lock 1! A mysterious parcel sits outside—what is what in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ky...",
+      "choice_hint_ssml": "Try saying kya!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>क्या</lang>, kya! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "kahan",
+      "prompt_ssml": "Recall Lock 2! Footprints vanish into the fog—say where in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ka...",
+      "choice_hint_ssml": "Try saying kahan!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>कहाँ</lang>, kahan! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "kaun",
+      "prompt_ssml": "Recall Lock 3! A funny knock echoes at the door—what is who in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ka...",
+      "choice_hint_ssml": "Try saying kaun!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>कौन</lang>, kaun! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "kitna",
+      "prompt_ssml": "Recall Lock 4! A giant box of marbles appears—say how many in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ki...",
+      "choice_hint_ssml": "Try saying kitna!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>कितना</lang>, kitna! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

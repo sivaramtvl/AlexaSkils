@@ -1,0 +1,2702 @@
+[
+  {
+    "id": "arith_l1_01",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 1,
+    "kind": "NUMBER",
+    "prompt": "What is 18 plus 14?",
+    "answer": 32,
+    "reveal": "18 plus 14 is 32."
+  },
+  {
+    "id": "arith_l1_02",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 1,
+    "kind": "NUMBER",
+    "prompt": "What is 42 minus 17?",
+    "answer": 25,
+    "reveal": "42 minus 17 is 25."
+  },
+  {
+    "id": "arith_l1_03",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 1,
+    "kind": "NUMBER",
+    "prompt": "What is 4 times 7?",
+    "answer": 28,
+    "reveal": "4 times 7 is 28."
+  },
+  {
+    "id": "arith_l1_04",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 1,
+    "kind": "NUMBER",
+    "prompt": "What is 5 times 9?",
+    "answer": 45,
+    "reveal": "5 times 9 is 45."
+  },
+  {
+    "id": "arith_l1_05",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 1,
+    "kind": "NUMBER",
+    "prompt": "What is double 16?",
+    "answer": 32,
+    "reveal": "Double 16 is 32."
+  },
+  {
+    "id": "arith_l1_06",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 1,
+    "kind": "NUMBER",
+    "prompt": "What is 35 minus 19?",
+    "answer": 16,
+    "reveal": "35 minus 19 is 16."
+  },
+  {
+    "id": "arith_l1_07",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 1,
+    "kind": "NUMBER",
+    "prompt": "What is 3 times 8?",
+    "answer": 24,
+    "reveal": "3 times 8 is 24."
+  },
+  {
+    "id": "arith_l1_08",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 1,
+    "kind": "NUMBER",
+    "prompt": "What is 10 times 6?",
+    "answer": 60,
+    "reveal": "10 times 6 is 60."
+  },
+  {
+    "id": "arith_l1_09",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 1,
+    "kind": "NUMBER",
+    "prompt": "What is 27 plus 16?",
+    "answer": 43,
+    "reveal": "27 plus 16 is 43."
+  },
+  {
+    "id": "arith_l1_10",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 1,
+    "kind": "NUMBER",
+    "prompt": "What is 2 times 13?",
+    "answer": 26,
+    "reveal": "2 times 13 is 26."
+  },
+  {
+    "id": "arith_l1_11",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 1,
+    "kind": "NUMBER",
+    "prompt": "What is 19 plus 15?",
+    "answer": 34,
+    "reveal": "19 plus 15 is 34."
+  },
+  {
+    "id": "arith_l1_12",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 1,
+    "kind": "NUMBER",
+    "prompt": "What is 48 minus 23?",
+    "answer": 25,
+    "reveal": "48 minus 23 is 25."
+  },
+  {
+    "id": "arith_l1_13",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 1,
+    "kind": "NUMBER",
+    "prompt": "What is 4 times 9?",
+    "answer": 36,
+    "reveal": "4 times 9 is 36."
+  },
+  {
+    "id": "arith_l1_14",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 1,
+    "kind": "NUMBER",
+    "prompt": "What is 5 times 6?",
+    "answer": 30,
+    "reveal": "5 times 6 is 30."
+  },
+  {
+    "id": "arith_l1_15",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 1,
+    "kind": "NUMBER",
+    "prompt": "What is double 14?",
+    "answer": 28,
+    "reveal": "Double 14 is 28."
+  },
+  {
+    "id": "arith_l1_16",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 1,
+    "kind": "NUMBER",
+    "prompt": "What is 3 times 7?",
+    "answer": 21,
+    "reveal": "3 times 7 is 21."
+  },
+  {
+    "id": "arith_l1_17",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 1,
+    "kind": "NUMBER",
+    "prompt": "What is 10 times 9?",
+    "answer": 90,
+    "reveal": "10 times 9 is 90."
+  },
+  {
+    "id": "arith_l1_18",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 1,
+    "kind": "NUMBER",
+    "prompt": "What is 26 plus 18?",
+    "answer": 44,
+    "reveal": "26 plus 18 is 44."
+  },
+  {
+    "id": "arith_l1_19",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 1,
+    "kind": "NUMBER",
+    "prompt": "What is 39 minus 14?",
+    "answer": 25,
+    "reveal": "39 minus 14 is 25."
+  },
+  {
+    "id": "arith_l1_20",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 1,
+    "kind": "NUMBER",
+    "prompt": "What is double 19?",
+    "answer": 38,
+    "reveal": "Double 19 is 38."
+  },
+  {
+    "id": "arith_l2_01",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "What is 48 plus 37?",
+    "answer": 85,
+    "reveal": "48 plus 37 is 85."
+  },
+  {
+    "id": "arith_l2_02",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "What is 91 minus 34?",
+    "answer": 57,
+    "reveal": "91 minus 34 is 57."
+  },
+  {
+    "id": "arith_l2_03",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "What is 7 times 8?",
+    "answer": 56,
+    "reveal": "7 times 8 is 56."
+  },
+  {
+    "id": "arith_l2_04",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "What is 6 times 9?",
+    "answer": 54,
+    "reveal": "6 times 9 is 54."
+  },
+  {
+    "id": "arith_l2_05",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "What times 7 makes 42?",
+    "answer": 6,
+    "reveal": "6 times 7 makes 42."
+  },
+  {
+    "id": "arith_l2_06",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "What is half of 74?",
+    "answer": 37,
+    "reveal": "Half of 74 is 37."
+  },
+  {
+    "id": "arith_l2_07",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "What is 8 times 8?",
+    "answer": 64,
+    "reveal": "8 times 8 is 64."
+  },
+  {
+    "id": "arith_l2_08",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "What is 63 plus 29?",
+    "answer": 92,
+    "reveal": "63 plus 29 is 92."
+  },
+  {
+    "id": "arith_l2_09",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "What times 9 makes 81?",
+    "answer": 9,
+    "reveal": "9 times 9 makes 81."
+  },
+  {
+    "id": "arith_l2_10",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "What is half of 86?",
+    "answer": 43,
+    "reveal": "Half of 86 is 43."
+  },
+  {
+    "id": "arith_l2_11",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "What is 54 plus 28?",
+    "answer": 82,
+    "reveal": "54 plus 28 is 82."
+  },
+  {
+    "id": "arith_l2_12",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "What is 83 minus 46?",
+    "answer": 37,
+    "reveal": "83 minus 46 is 37."
+  },
+  {
+    "id": "arith_l2_13",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "What is 6 times 7?",
+    "answer": 42,
+    "reveal": "6 times 7 is 42."
+  },
+  {
+    "id": "arith_l2_14",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "What is 7 times 9?",
+    "answer": 63,
+    "reveal": "7 times 9 is 63."
+  },
+  {
+    "id": "arith_l2_15",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "What is 8 times 9?",
+    "answer": 72,
+    "reveal": "8 times 9 is 72."
+  },
+  {
+    "id": "arith_l2_16",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "What is 6 times 6?",
+    "answer": 36,
+    "reveal": "6 times 6 is 36."
+  },
+  {
+    "id": "arith_l2_17",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "What is 7 times 7?",
+    "answer": 49,
+    "reveal": "7 times 7 is 49."
+  },
+  {
+    "id": "arith_l2_18",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "What is 6 times 8?",
+    "answer": 48,
+    "reveal": "6 times 8 is 48."
+  },
+  {
+    "id": "arith_l2_19",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "What is 9 times 5?",
+    "answer": 45,
+    "reveal": "9 times 5 is 45."
+  },
+  {
+    "id": "arith_l2_20",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "What is 9 times 4?",
+    "answer": 36,
+    "reveal": "9 times 4 is 36."
+  },
+  {
+    "id": "arith_l2_21",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "What times 8 makes 56?",
+    "answer": 7,
+    "reveal": "7 times 8 makes 56."
+  },
+  {
+    "id": "arith_l2_22",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "What times 6 makes 54?",
+    "answer": 9,
+    "reveal": "9 times 6 makes 54."
+  },
+  {
+    "id": "arith_l2_23",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "What times 9 makes 63?",
+    "answer": 7,
+    "reveal": "7 times 9 makes 63."
+  },
+  {
+    "id": "arith_l2_24",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "What times 8 makes 72?",
+    "answer": 9,
+    "reveal": "9 times 8 makes 72."
+  },
+  {
+    "id": "arith_l2_25",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "What times 7 makes 49?",
+    "answer": 7,
+    "reveal": "7 times 7 makes 49."
+  },
+  {
+    "id": "arith_l2_26",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "What is half of 68?",
+    "answer": 34,
+    "reveal": "Half of 68 is 34."
+  },
+  {
+    "id": "arith_l2_27",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "What is half of 92?",
+    "answer": 46,
+    "reveal": "Half of 92 is 46."
+  },
+  {
+    "id": "arith_l2_28",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "What is half of 58?",
+    "answer": 29,
+    "reveal": "Half of 58 is 29."
+  },
+  {
+    "id": "arith_l2_29",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "What is half of 96?",
+    "answer": 48,
+    "reveal": "Half of 96 is 48."
+  },
+  {
+    "id": "arith_l2_30",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "What is half of 78?",
+    "answer": 39,
+    "reveal": "Half of 78 is 39."
+  },
+  {
+    "id": "arith_l2_31",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "What is 39 plus 45?",
+    "answer": 84,
+    "reveal": "39 plus 45 is 84."
+  },
+  {
+    "id": "arith_l2_32",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "What is 72 minus 28?",
+    "answer": 44,
+    "reveal": "72 minus 28 is 44."
+  },
+  {
+    "id": "arith_l2_33",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "What is 47 plus 36?",
+    "answer": 83,
+    "reveal": "47 plus 36 is 83."
+  },
+  {
+    "id": "arith_l2_34",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "What is 95 minus 38?",
+    "answer": 57,
+    "reveal": "95 minus 38 is 57."
+  },
+  {
+    "id": "arith_l2_35",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "What is 29 plus 57?",
+    "answer": 86,
+    "reveal": "29 plus 57 is 86."
+  },
+  {
+    "id": "arith_l2_36",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "What is 86 minus 49?",
+    "answer": 37,
+    "reveal": "86 minus 49 is 37."
+  },
+  {
+    "id": "arith_l2_37",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "What is 61 plus 38?",
+    "answer": 99,
+    "reveal": "61 plus 38 is 99."
+  },
+  {
+    "id": "arith_l2_38",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "What is 74 minus 29?",
+    "answer": 45,
+    "reveal": "74 minus 29 is 45."
+  },
+  {
+    "id": "arith_l2_39",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "What is 58 plus 26?",
+    "answer": 84,
+    "reveal": "58 plus 26 is 84."
+  },
+  {
+    "id": "arith_l2_40",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "What is 90 minus 43?",
+    "answer": 47,
+    "reveal": "90 minus 43 is 47."
+  },
+  {
+    "id": "arith_l2_41",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "What is 34 plus 49?",
+    "answer": 83,
+    "reveal": "34 plus 49 is 83."
+  },
+  {
+    "id": "arith_l2_42",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "What is 67 minus 28?",
+    "answer": 39,
+    "reveal": "67 minus 28 is 39."
+  },
+  {
+    "id": "arith_l2_43",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "What is 45 plus 48?",
+    "answer": 93,
+    "reveal": "45 plus 48 is 93."
+  },
+  {
+    "id": "arith_l2_44",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "What is 81 minus 35?",
+    "answer": 46,
+    "reveal": "81 minus 35 is 46."
+  },
+  {
+    "id": "arith_l2_45",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "What is half of 82?",
+    "answer": 41,
+    "reveal": "Half of 82 is 41."
+  },
+  {
+    "id": "arith_l2_46",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "What is half of 94?",
+    "answer": 47,
+    "reveal": "Half of 94 is 47."
+  },
+  {
+    "id": "arith_l2_47",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "What times 6 makes 48?",
+    "answer": 8,
+    "reveal": "8 times 6 makes 48."
+  },
+  {
+    "id": "arith_l2_48",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "What times 8 makes 64?",
+    "answer": 8,
+    "reveal": "8 times 8 makes 64."
+  },
+  {
+    "id": "arith_l2_49",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "What times 7 makes 63?",
+    "answer": 9,
+    "reveal": "9 times 7 makes 63."
+  },
+  {
+    "id": "arith_l2_50",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 2,
+    "kind": "NUMBER",
+    "prompt": "What is 8 times 6?",
+    "answer": 48,
+    "reveal": "8 times 6 is 48."
+  },
+  {
+    "id": "arith_l3_01",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 146 plus 78?",
+    "answer": 224,
+    "reveal": "146 plus 78 is 224."
+  },
+  {
+    "id": "arith_l3_02",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 210 minus 67?",
+    "answer": 143,
+    "reveal": "210 minus 67 is 143."
+  },
+  {
+    "id": "arith_l3_03",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 12 times 9?",
+    "answer": 108,
+    "reveal": "12 times 9 is 108."
+  },
+  {
+    "id": "arith_l3_04",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 11 times 12?",
+    "answer": 132,
+    "reveal": "11 times 12 is 132."
+  },
+  {
+    "id": "arith_l3_05",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 96 divided by 8?",
+    "answer": 12,
+    "reveal": "96 divided by 8 is 12."
+  },
+  {
+    "id": "arith_l3_06",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is double 68?",
+    "answer": 136,
+    "reveal": "Double 68 is 136."
+  },
+  {
+    "id": "arith_l3_07",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 132 divided by 11?",
+    "answer": 12,
+    "reveal": "132 divided by 11 is 12."
+  },
+  {
+    "id": "arith_l3_08",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 185 minus 98?",
+    "answer": 87,
+    "reveal": "185 minus 98 is 87."
+  },
+  {
+    "id": "arith_l3_09",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 12 times 7?",
+    "answer": 84,
+    "reveal": "12 times 7 is 84."
+  },
+  {
+    "id": "arith_l3_10",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is double 74?",
+    "answer": 148,
+    "reveal": "Double 74 is 148."
+  },
+  {
+    "id": "arith_l3_11",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 12 times 12?",
+    "answer": 144,
+    "reveal": "12 times 12 is 144."
+  },
+  {
+    "id": "arith_l3_12",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 11 times 11?",
+    "answer": 121,
+    "reveal": "11 times 11 is 121."
+  },
+  {
+    "id": "arith_l3_13",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 12 times 8?",
+    "answer": 96,
+    "reveal": "12 times 8 is 96."
+  },
+  {
+    "id": "arith_l3_14",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 12 times 6?",
+    "answer": 72,
+    "reveal": "12 times 6 is 72."
+  },
+  {
+    "id": "arith_l3_15",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 12 times 5?",
+    "answer": 60,
+    "reveal": "12 times 5 is 60."
+  },
+  {
+    "id": "arith_l3_16",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 11 times 9?",
+    "answer": 99,
+    "reveal": "11 times 9 is 99."
+  },
+  {
+    "id": "arith_l3_17",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 11 times 8?",
+    "answer": 88,
+    "reveal": "11 times 8 is 88."
+  },
+  {
+    "id": "arith_l3_18",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 11 times 7?",
+    "answer": 77,
+    "reveal": "11 times 7 is 77."
+  },
+  {
+    "id": "arith_l3_19",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 12 times 4?",
+    "answer": 48,
+    "reveal": "12 times 4 is 48."
+  },
+  {
+    "id": "arith_l3_20",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 12 times 10?",
+    "answer": 120,
+    "reveal": "12 times 10 is 120."
+  },
+  {
+    "id": "arith_l3_21",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 144 divided by 12?",
+    "answer": 12,
+    "reveal": "144 divided by 12 is 12."
+  },
+  {
+    "id": "arith_l3_22",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 121 divided by 11?",
+    "answer": 11,
+    "reveal": "121 divided by 11 is 11."
+  },
+  {
+    "id": "arith_l3_23",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 108 divided by 9?",
+    "answer": 12,
+    "reveal": "108 divided by 9 is 12."
+  },
+  {
+    "id": "arith_l3_24",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 84 divided by 7?",
+    "answer": 12,
+    "reveal": "84 divided by 7 is 12."
+  },
+  {
+    "id": "arith_l3_25",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 72 divided by 8?",
+    "answer": 9,
+    "reveal": "72 divided by 8 is 9."
+  },
+  {
+    "id": "arith_l3_26",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 63 divided by 9?",
+    "answer": 7,
+    "reveal": "63 divided by 9 is 7."
+  },
+  {
+    "id": "arith_l3_27",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 56 divided by 7?",
+    "answer": 8,
+    "reveal": "56 divided by 7 is 8."
+  },
+  {
+    "id": "arith_l3_28",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 81 divided by 9?",
+    "answer": 9,
+    "reveal": "81 divided by 9 is 9."
+  },
+  {
+    "id": "arith_l3_29",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 64 divided by 8?",
+    "answer": 8,
+    "reveal": "64 divided by 8 is 8."
+  },
+  {
+    "id": "arith_l3_30",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 54 divided by 6?",
+    "answer": 9,
+    "reveal": "54 divided by 6 is 9."
+  },
+  {
+    "id": "arith_l3_31",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 49 divided by 7?",
+    "answer": 7,
+    "reveal": "49 divided by 7 is 7."
+  },
+  {
+    "id": "arith_l3_32",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 48 divided by 6?",
+    "answer": 8,
+    "reveal": "48 divided by 6 is 8."
+  },
+  {
+    "id": "arith_l3_33",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 90 divided by 6?",
+    "answer": 15,
+    "reveal": "90 divided by 6 is 15."
+  },
+  {
+    "id": "arith_l3_34",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 75 divided by 5?",
+    "answer": 15,
+    "reveal": "75 divided by 5 is 15."
+  },
+  {
+    "id": "arith_l3_35",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 100 divided by 4?",
+    "answer": 25,
+    "reveal": "100 divided by 4 is 25."
+  },
+  {
+    "id": "arith_l3_36",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 120 divided by 8?",
+    "answer": 15,
+    "reveal": "120 divided by 8 is 15."
+  },
+  {
+    "id": "arith_l3_37",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 98 divided by 7?",
+    "answer": 14,
+    "reveal": "98 divided by 7 is 14."
+  },
+  {
+    "id": "arith_l3_38",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 112 divided by 8?",
+    "answer": 14,
+    "reveal": "112 divided by 8 is 14."
+  },
+  {
+    "id": "arith_l3_39",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 135 divided by 9?",
+    "answer": 15,
+    "reveal": "135 divided by 9 is 15."
+  },
+  {
+    "id": "arith_l3_40",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 126 divided by 9?",
+    "answer": 14,
+    "reveal": "126 divided by 9 is 14."
+  },
+  {
+    "id": "arith_l3_41",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is double 56?",
+    "answer": 112,
+    "reveal": "Double 56 is 112."
+  },
+  {
+    "id": "arith_l3_42",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is double 63?",
+    "answer": 126,
+    "reveal": "Double 63 is 126."
+  },
+  {
+    "id": "arith_l3_43",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is double 59?",
+    "answer": 118,
+    "reveal": "Double 59 is 118."
+  },
+  {
+    "id": "arith_l3_44",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is double 67?",
+    "answer": 134,
+    "reveal": "Double 67 is 134."
+  },
+  {
+    "id": "arith_l3_45",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is double 72?",
+    "answer": 144,
+    "reveal": "Double 72 is 144."
+  },
+  {
+    "id": "arith_l3_46",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is double 49?",
+    "answer": 98,
+    "reveal": "Double 49 is 98."
+  },
+  {
+    "id": "arith_l3_47",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is double 75?",
+    "answer": 150,
+    "reveal": "Double 75 is 150."
+  },
+  {
+    "id": "arith_l3_48",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is double 64?",
+    "answer": 128,
+    "reveal": "Double 64 is 128."
+  },
+  {
+    "id": "arith_l3_49",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is double 58?",
+    "answer": 116,
+    "reveal": "Double 58 is 116."
+  },
+  {
+    "id": "arith_l3_50",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is double 69?",
+    "answer": 138,
+    "reveal": "Double 69 is 138."
+  },
+  {
+    "id": "arith_l3_51",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 125 plus 89?",
+    "answer": 214,
+    "reveal": "125 plus 89 is 214."
+  },
+  {
+    "id": "arith_l3_52",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 234 minus 78?",
+    "answer": 156,
+    "reveal": "234 minus 78 is 156."
+  },
+  {
+    "id": "arith_l3_53",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 158 plus 67?",
+    "answer": 225,
+    "reveal": "158 plus 67 is 225."
+  },
+  {
+    "id": "arith_l3_54",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 240 minus 85?",
+    "answer": 155,
+    "reveal": "240 minus 85 is 155."
+  },
+  {
+    "id": "arith_l3_55",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 139 plus 74?",
+    "answer": 213,
+    "reveal": "139 plus 74 is 213."
+  },
+  {
+    "id": "arith_l3_56",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 196 minus 59?",
+    "answer": 137,
+    "reveal": "196 minus 59 is 137."
+  },
+  {
+    "id": "arith_l3_57",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 118 plus 95?",
+    "answer": 213,
+    "reveal": "118 plus 95 is 213."
+  },
+  {
+    "id": "arith_l3_58",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 225 minus 88?",
+    "answer": 137,
+    "reveal": "225 minus 88 is 137."
+  },
+  {
+    "id": "arith_l3_59",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 167 plus 49?",
+    "answer": 216,
+    "reveal": "167 plus 49 is 216."
+  },
+  {
+    "id": "arith_l3_60",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 204 minus 76?",
+    "answer": 128,
+    "reveal": "204 minus 76 is 128."
+  },
+  {
+    "id": "arith_l3_61",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 144 plus 68?",
+    "answer": 212,
+    "reveal": "144 plus 68 is 212."
+  },
+  {
+    "id": "arith_l3_62",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 218 minus 94?",
+    "answer": 124,
+    "reveal": "218 minus 94 is 124."
+  },
+  {
+    "id": "arith_l3_63",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 175 plus 58?",
+    "answer": 233,
+    "reveal": "175 plus 58 is 233."
+  },
+  {
+    "id": "arith_l3_64",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 250 minus 113?",
+    "answer": 137,
+    "reveal": "250 minus 113 is 137."
+  },
+  {
+    "id": "arith_l3_65",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 134 plus 97?",
+    "answer": 231,
+    "reveal": "134 plus 97 is 231."
+  },
+  {
+    "id": "arith_l3_66",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 190 minus 64?",
+    "answer": 126,
+    "reveal": "190 minus 64 is 126."
+  },
+  {
+    "id": "arith_l3_67",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 128 plus 86?",
+    "answer": 214,
+    "reveal": "128 plus 86 is 214."
+  },
+  {
+    "id": "arith_l3_68",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 245 minus 79?",
+    "answer": 166,
+    "reveal": "245 minus 79 is 166."
+  },
+  {
+    "id": "arith_l3_69",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 153 plus 88?",
+    "answer": 241,
+    "reveal": "153 plus 88 is 241."
+  },
+  {
+    "id": "arith_l3_70",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 232 minus 65?",
+    "answer": 167,
+    "reveal": "232 minus 65 is 167."
+  },
+  {
+    "id": "arith_l3_71",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 15 times 4?",
+    "answer": 60,
+    "reveal": "15 times 4 is 60."
+  },
+  {
+    "id": "arith_l3_72",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 15 times 6?",
+    "answer": 90,
+    "reveal": "15 times 6 is 90."
+  },
+  {
+    "id": "arith_l3_73",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 25 times 5?",
+    "answer": 125,
+    "reveal": "25 times 5 is 125."
+  },
+  {
+    "id": "arith_l3_74",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 25 times 6?",
+    "answer": 150,
+    "reveal": "25 times 6 is 150."
+  },
+  {
+    "id": "arith_l3_75",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 25 times 8?",
+    "answer": 200,
+    "reveal": "25 times 8 is 200."
+  },
+  {
+    "id": "arith_l3_76",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 14 times 5?",
+    "answer": 70,
+    "reveal": "14 times 5 is 70."
+  },
+  {
+    "id": "arith_l3_77",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 16 times 4?",
+    "answer": 64,
+    "reveal": "16 times 4 is 64."
+  },
+  {
+    "id": "arith_l3_78",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 18 times 5?",
+    "answer": 90,
+    "reveal": "18 times 5 is 90."
+  },
+  {
+    "id": "arith_l3_79",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 20 times 9?",
+    "answer": 180,
+    "reveal": "20 times 9 is 180."
+  },
+  {
+    "id": "arith_l3_80",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 3,
+    "kind": "NUMBER",
+    "prompt": "What is 15 times 8?",
+    "answer": 120,
+    "reveal": "15 times 8 is 120."
+  },
+  {
+    "id": "arith_l4_01",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 245 plus 138?",
+    "answer": 383,
+    "reveal": "245 plus 138 is 383."
+  },
+  {
+    "id": "arith_l4_02",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 412 minus 167?",
+    "answer": 245,
+    "reveal": "412 minus 167 is 245."
+  },
+  {
+    "id": "arith_l4_03",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 358 plus 174?",
+    "answer": 532,
+    "reveal": "358 plus 174 is 532."
+  },
+  {
+    "id": "arith_l4_04",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 500 minus 236?",
+    "answer": 264,
+    "reveal": "500 minus 236 is 264."
+  },
+  {
+    "id": "arith_l4_05",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 289 plus 195?",
+    "answer": 484,
+    "reveal": "289 plus 195 is 484."
+  },
+  {
+    "id": "arith_l4_06",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 640 minus 285?",
+    "answer": 355,
+    "reveal": "640 minus 285 is 355."
+  },
+  {
+    "id": "arith_l4_07",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 467 plus 256?",
+    "answer": 723,
+    "reveal": "467 plus 256 is 723."
+  },
+  {
+    "id": "arith_l4_08",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 725 minus 348?",
+    "answer": 377,
+    "reveal": "725 minus 348 is 377."
+  },
+  {
+    "id": "arith_l4_09",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 394 plus 219?",
+    "answer": 613,
+    "reveal": "394 plus 219 is 613."
+  },
+  {
+    "id": "arith_l4_10",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 800 minus 347?",
+    "answer": 453,
+    "reveal": "800 minus 347 is 453."
+  },
+  {
+    "id": "arith_l4_11",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 516 plus 287?",
+    "answer": 803,
+    "reveal": "516 plus 287 is 803."
+  },
+  {
+    "id": "arith_l4_12",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 615 minus 249?",
+    "answer": 366,
+    "reveal": "615 minus 249 is 366."
+  },
+  {
+    "id": "arith_l4_13",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 278 plus 346?",
+    "answer": 624,
+    "reveal": "278 plus 346 is 624."
+  },
+  {
+    "id": "arith_l4_14",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 910 minus 455?",
+    "answer": 455,
+    "reveal": "910 minus 455 is 455."
+  },
+  {
+    "id": "arith_l4_15",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 435 plus 298?",
+    "answer": 733,
+    "reveal": "435 plus 298 is 733."
+  },
+  {
+    "id": "arith_l4_16",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 750 minus 389?",
+    "answer": 361,
+    "reveal": "750 minus 389 is 361."
+  },
+  {
+    "id": "arith_l4_17",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 624 plus 189?",
+    "answer": 813,
+    "reveal": "624 plus 189 is 813."
+  },
+  {
+    "id": "arith_l4_18",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 832 minus 276?",
+    "answer": 556,
+    "reveal": "832 minus 276 is 556."
+  },
+  {
+    "id": "arith_l4_19",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 349 plus 465?",
+    "answer": 814,
+    "reveal": "349 plus 465 is 814."
+  },
+  {
+    "id": "arith_l4_20",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 1000 minus 365?",
+    "answer": 635,
+    "reveal": "1000 minus 365 is 635."
+  },
+  {
+    "id": "arith_l4_21",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 187 plus 429?",
+    "answer": 616,
+    "reveal": "187 plus 429 is 616."
+  },
+  {
+    "id": "arith_l4_22",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 543 minus 198?",
+    "answer": 345,
+    "reveal": "543 minus 198 is 345."
+  },
+  {
+    "id": "arith_l4_23",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 576 plus 239?",
+    "answer": 815,
+    "reveal": "576 plus 239 is 815."
+  },
+  {
+    "id": "arith_l4_24",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 900 minus 428?",
+    "answer": 472,
+    "reveal": "900 minus 428 is 472."
+  },
+  {
+    "id": "arith_l4_25",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 488 plus 377?",
+    "answer": 865,
+    "reveal": "488 plus 377 is 865."
+  },
+  {
+    "id": "arith_l4_26",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 671 minus 294?",
+    "answer": 377,
+    "reveal": "671 minus 294 is 377."
+  },
+  {
+    "id": "arith_l4_27",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 319 plus 586?",
+    "answer": 905,
+    "reveal": "319 plus 586 is 905."
+  },
+  {
+    "id": "arith_l4_28",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 784 minus 396?",
+    "answer": 388,
+    "reveal": "784 minus 396 is 388."
+  },
+  {
+    "id": "arith_l4_29",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 645 plus 278?",
+    "answer": 923,
+    "reveal": "645 plus 278 is 923."
+  },
+  {
+    "id": "arith_l4_30",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 1000 minus 542?",
+    "answer": 458,
+    "reveal": "1000 minus 542 is 458."
+  },
+  {
+    "id": "arith_l4_31",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 13 times 6?",
+    "answer": 78,
+    "reveal": "13 times 6 is 78."
+  },
+  {
+    "id": "arith_l4_32",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 13 times 7?",
+    "answer": 91,
+    "reveal": "13 times 7 is 91."
+  },
+  {
+    "id": "arith_l4_33",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 13 times 8?",
+    "answer": 104,
+    "reveal": "13 times 8 is 104."
+  },
+  {
+    "id": "arith_l4_34",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 13 times 9?",
+    "answer": 117,
+    "reveal": "13 times 9 is 117."
+  },
+  {
+    "id": "arith_l4_35",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 14 times 6?",
+    "answer": 84,
+    "reveal": "14 times 6 is 84."
+  },
+  {
+    "id": "arith_l4_36",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 14 times 7?",
+    "answer": 98,
+    "reveal": "14 times 7 is 98."
+  },
+  {
+    "id": "arith_l4_37",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 14 times 8?",
+    "answer": 112,
+    "reveal": "14 times 8 is 112."
+  },
+  {
+    "id": "arith_l4_38",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 14 times 9?",
+    "answer": 126,
+    "reveal": "14 times 9 is 126."
+  },
+  {
+    "id": "arith_l4_39",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 15 times 7?",
+    "answer": 105,
+    "reveal": "15 times 7 is 105."
+  },
+  {
+    "id": "arith_l4_40",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 15 times 9?",
+    "answer": 135,
+    "reveal": "15 times 9 is 135."
+  },
+  {
+    "id": "arith_l4_41",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 15 times 12?",
+    "answer": 180,
+    "reveal": "15 times 12 is 180."
+  },
+  {
+    "id": "arith_l4_42",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 16 times 6?",
+    "answer": 96,
+    "reveal": "16 times 6 is 96."
+  },
+  {
+    "id": "arith_l4_43",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 16 times 7?",
+    "answer": 112,
+    "reveal": "16 times 7 is 112."
+  },
+  {
+    "id": "arith_l4_44",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 16 times 8?",
+    "answer": 128,
+    "reveal": "16 times 8 is 128."
+  },
+  {
+    "id": "arith_l4_45",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 17 times 5?",
+    "answer": 85,
+    "reveal": "17 times 5 is 85."
+  },
+  {
+    "id": "arith_l4_46",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 17 times 6?",
+    "answer": 102,
+    "reveal": "17 times 6 is 102."
+  },
+  {
+    "id": "arith_l4_47",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 17 times 4?",
+    "answer": 68,
+    "reveal": "17 times 4 is 68."
+  },
+  {
+    "id": "arith_l4_48",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 18 times 6?",
+    "answer": 108,
+    "reveal": "18 times 6 is 108."
+  },
+  {
+    "id": "arith_l4_49",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 18 times 7?",
+    "answer": 126,
+    "reveal": "18 times 7 is 126."
+  },
+  {
+    "id": "arith_l4_50",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 19 times 5?",
+    "answer": 95,
+    "reveal": "19 times 5 is 95."
+  },
+  {
+    "id": "arith_l4_51",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 19 times 4?",
+    "answer": 76,
+    "reveal": "19 times 4 is 76."
+  },
+  {
+    "id": "arith_l4_52",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 19 times 6?",
+    "answer": 114,
+    "reveal": "19 times 6 is 114."
+  },
+  {
+    "id": "arith_l4_53",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 25 times 7?",
+    "answer": 175,
+    "reveal": "25 times 7 is 175."
+  },
+  {
+    "id": "arith_l4_54",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 25 times 9?",
+    "answer": 225,
+    "reveal": "25 times 9 is 225."
+  },
+  {
+    "id": "arith_l4_55",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 25 times 12?",
+    "answer": 300,
+    "reveal": "25 times 12 is 300."
+  },
+  {
+    "id": "arith_l4_56",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 35 times 4?",
+    "answer": 140,
+    "reveal": "35 times 4 is 140."
+  },
+  {
+    "id": "arith_l4_57",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 45 times 4?",
+    "answer": 180,
+    "reveal": "45 times 4 is 180."
+  },
+  {
+    "id": "arith_l4_58",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 24 times 5?",
+    "answer": 120,
+    "reveal": "24 times 5 is 120."
+  },
+  {
+    "id": "arith_l4_59",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 32 times 4?",
+    "answer": 128,
+    "reveal": "32 times 4 is 128."
+  },
+  {
+    "id": "arith_l4_60",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 23 times 6?",
+    "answer": 138,
+    "reveal": "23 times 6 is 138."
+  },
+  {
+    "id": "arith_l4_61",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 156 divided by 12?",
+    "answer": 13,
+    "reveal": "156 divided by 12 is 13."
+  },
+  {
+    "id": "arith_l4_62",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 168 divided by 12?",
+    "answer": 14,
+    "reveal": "168 divided by 12 is 14."
+  },
+  {
+    "id": "arith_l4_63",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 180 divided by 12?",
+    "answer": 15,
+    "reveal": "180 divided by 12 is 15."
+  },
+  {
+    "id": "arith_l4_64",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 225 divided by 15?",
+    "answer": 15,
+    "reveal": "225 divided by 15 is 15."
+  },
+  {
+    "id": "arith_l4_65",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 195 divided by 15?",
+    "answer": 13,
+    "reveal": "195 divided by 15 is 13."
+  },
+  {
+    "id": "arith_l4_66",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 210 divided by 15?",
+    "answer": 14,
+    "reveal": "210 divided by 15 is 14."
+  },
+  {
+    "id": "arith_l4_67",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 300 divided by 25?",
+    "answer": 12,
+    "reveal": "300 divided by 25 is 12."
+  },
+  {
+    "id": "arith_l4_68",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 275 divided by 25?",
+    "answer": 11,
+    "reveal": "275 divided by 25 is 11."
+  },
+  {
+    "id": "arith_l4_69",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 350 divided by 25?",
+    "answer": 14,
+    "reveal": "350 divided by 25 is 14."
+  },
+  {
+    "id": "arith_l4_70",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 400 divided by 25?",
+    "answer": 16,
+    "reveal": "400 divided by 25 is 16."
+  },
+  {
+    "id": "arith_l4_71",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 144 divided by 8?",
+    "answer": 18,
+    "reveal": "144 divided by 8 is 18."
+  },
+  {
+    "id": "arith_l4_72",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 162 divided by 9?",
+    "answer": 18,
+    "reveal": "162 divided by 9 is 18."
+  },
+  {
+    "id": "arith_l4_73",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 144 divided by 9?",
+    "answer": 16,
+    "reveal": "144 divided by 9 is 16."
+  },
+  {
+    "id": "arith_l4_74",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 133 divided by 7?",
+    "answer": 19,
+    "reveal": "133 divided by 7 is 19."
+  },
+  {
+    "id": "arith_l4_75",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 128 divided by 8?",
+    "answer": 16,
+    "reveal": "128 divided by 8 is 16."
+  },
+  {
+    "id": "arith_l4_76",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 153 divided by 9?",
+    "answer": 17,
+    "reveal": "153 divided by 9 is 17."
+  },
+  {
+    "id": "arith_l4_77",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 119 divided by 7?",
+    "answer": 17,
+    "reveal": "119 divided by 7 is 17."
+  },
+  {
+    "id": "arith_l4_78",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 136 divided by 8?",
+    "answer": 17,
+    "reveal": "136 divided by 8 is 17."
+  },
+  {
+    "id": "arith_l4_79",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 114 divided by 6?",
+    "answer": 19,
+    "reveal": "114 divided by 6 is 19."
+  },
+  {
+    "id": "arith_l4_80",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 108 divided by 6?",
+    "answer": 18,
+    "reveal": "108 divided by 6 is 18."
+  },
+  {
+    "id": "arith_l4_81",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 165 divided by 5?",
+    "answer": 33,
+    "reveal": "165 divided by 5 is 33."
+  },
+  {
+    "id": "arith_l4_82",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 240 divided by 6?",
+    "answer": 40,
+    "reveal": "240 divided by 6 is 40."
+  },
+  {
+    "id": "arith_l4_83",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 320 divided by 8?",
+    "answer": 40,
+    "reveal": "320 divided by 8 is 40."
+  },
+  {
+    "id": "arith_l4_84",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 270 divided by 9?",
+    "answer": 30,
+    "reveal": "270 divided by 9 is 30."
+  },
+  {
+    "id": "arith_l4_85",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 184 divided by 8?",
+    "answer": 23,
+    "reveal": "184 divided by 8 is 23."
+  },
+  {
+    "id": "arith_l4_86",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 13 squared?",
+    "answer": 169,
+    "reveal": "13 times 13 is 169."
+  },
+  {
+    "id": "arith_l4_87",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 14 squared?",
+    "answer": 196,
+    "reveal": "14 times 14 is 196."
+  },
+  {
+    "id": "arith_l4_88",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 15 squared?",
+    "answer": 225,
+    "reveal": "15 times 15 is 225."
+  },
+  {
+    "id": "arith_l4_89",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 16 squared?",
+    "answer": 256,
+    "reveal": "16 times 16 is 256."
+  },
+  {
+    "id": "arith_l4_90",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 17 squared?",
+    "answer": 289,
+    "reveal": "17 times 17 is 289."
+  },
+  {
+    "id": "arith_l4_91",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 18 squared?",
+    "answer": 324,
+    "reveal": "18 times 18 is 324."
+  },
+  {
+    "id": "arith_l4_92",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 19 squared?",
+    "answer": 361,
+    "reveal": "19 times 19 is 361."
+  },
+  {
+    "id": "arith_l4_93",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 20 squared?",
+    "answer": 400,
+    "reveal": "20 times 20 is 400."
+  },
+  {
+    "id": "arith_l4_94",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is double 125?",
+    "answer": 250,
+    "reveal": "Double 125 is 250."
+  },
+  {
+    "id": "arith_l4_95",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is double 145?",
+    "answer": 290,
+    "reveal": "Double 145 is 290."
+  },
+  {
+    "id": "arith_l4_96",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is double 165?",
+    "answer": 330,
+    "reveal": "Double 165 is 330."
+  },
+  {
+    "id": "arith_l4_97",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is double 185?",
+    "answer": 370,
+    "reveal": "Double 185 is 370."
+  },
+  {
+    "id": "arith_l4_98",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is double 235?",
+    "answer": 470,
+    "reveal": "Double 235 is 470."
+  },
+  {
+    "id": "arith_l4_99",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is double 248?",
+    "answer": 496,
+    "reveal": "Double 248 is 496."
+  },
+  {
+    "id": "arith_l4_100",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is double 275?",
+    "answer": 550,
+    "reveal": "Double 275 is 550."
+  },
+  {
+    "id": "arith_l4_101",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is double 315?",
+    "answer": 630,
+    "reveal": "Double 315 is 630."
+  },
+  {
+    "id": "arith_l4_102",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is double 360?",
+    "answer": 720,
+    "reveal": "Double 360 is 720."
+  },
+  {
+    "id": "arith_l4_103",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is double 425?",
+    "answer": 850,
+    "reveal": "Double 425 is 850."
+  },
+  {
+    "id": "arith_l4_104",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is half of 250?",
+    "answer": 125,
+    "reveal": "Half of 250 is 125."
+  },
+  {
+    "id": "arith_l4_105",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is half of 310?",
+    "answer": 155,
+    "reveal": "Half of 310 is 155."
+  },
+  {
+    "id": "arith_l4_106",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is half of 370?",
+    "answer": 185,
+    "reveal": "Half of 370 is 185."
+  },
+  {
+    "id": "arith_l4_107",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is half of 430?",
+    "answer": 215,
+    "reveal": "Half of 430 is 215."
+  },
+  {
+    "id": "arith_l4_108",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is half of 490?",
+    "answer": 245,
+    "reveal": "Half of 490 is 245."
+  },
+  {
+    "id": "arith_l4_109",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is half of 540?",
+    "answer": 270,
+    "reveal": "Half of 540 is 270."
+  },
+  {
+    "id": "arith_l4_110",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is half of 650?",
+    "answer": 325,
+    "reveal": "Half of 650 is 325."
+  },
+  {
+    "id": "arith_l4_111",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is half of 780?",
+    "answer": 390,
+    "reveal": "Half of 780 is 390."
+  },
+  {
+    "id": "arith_l4_112",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is half of 850?",
+    "answer": 425,
+    "reveal": "Half of 850 is 425."
+  },
+  {
+    "id": "arith_l4_113",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is half of 920?",
+    "answer": 460,
+    "reveal": "Half of 920 is 460."
+  },
+  {
+    "id": "arith_l4_114",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 21 squared?",
+    "answer": 441,
+    "reveal": "21 times 21 is 441."
+  },
+  {
+    "id": "arith_l4_115",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 22 squared?",
+    "answer": 484,
+    "reveal": "22 times 22 is 484."
+  },
+  {
+    "id": "arith_l4_116",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 25 squared?",
+    "answer": 625,
+    "reveal": "25 times 25 is 625."
+  },
+  {
+    "id": "arith_l4_117",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 15 times 11?",
+    "answer": 165,
+    "reveal": "15 times 11 is 165."
+  },
+  {
+    "id": "arith_l4_118",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 16 times 9?",
+    "answer": 144,
+    "reveal": "16 times 9 is 144."
+  },
+  {
+    "id": "arith_l4_119",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 17 times 7?",
+    "answer": 119,
+    "reveal": "17 times 7 is 119."
+  },
+  {
+    "id": "arith_l4_120",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 17 times 8?",
+    "answer": 136,
+    "reveal": "17 times 8 is 136."
+  },
+  {
+    "id": "arith_l4_121",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 18 times 8?",
+    "answer": 144,
+    "reveal": "18 times 8 is 144."
+  },
+  {
+    "id": "arith_l4_122",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 18 times 9?",
+    "answer": 162,
+    "reveal": "18 times 9 is 162."
+  },
+  {
+    "id": "arith_l4_123",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 19 times 7?",
+    "answer": 133,
+    "reveal": "19 times 7 is 133."
+  },
+  {
+    "id": "arith_l4_124",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 19 times 8?",
+    "answer": 152,
+    "reveal": "19 times 8 is 152."
+  },
+  {
+    "id": "arith_l4_125",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 24 times 6?",
+    "answer": 144,
+    "reveal": "24 times 6 is 144."
+  },
+  {
+    "id": "arith_l4_126",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 25 times 11?",
+    "answer": 275,
+    "reveal": "25 times 11 is 275."
+  },
+  {
+    "id": "arith_l4_127",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 32 times 5?",
+    "answer": 160,
+    "reveal": "32 times 5 is 160."
+  },
+  {
+    "id": "arith_l4_128",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 36 times 4?",
+    "answer": 144,
+    "reveal": "36 times 4 is 144."
+  },
+  {
+    "id": "arith_l4_129",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 45 times 6?",
+    "answer": 270,
+    "reveal": "45 times 6 is 270."
+  },
+  {
+    "id": "arith_l4_130",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 48 times 5?",
+    "answer": 240,
+    "reveal": "48 times 5 is 240."
+  },
+  {
+    "id": "arith_l4_131",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 192 divided by 12?",
+    "answer": 16,
+    "reveal": "192 divided by 12 is 16."
+  },
+  {
+    "id": "arith_l4_132",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 204 divided by 12?",
+    "answer": 17,
+    "reveal": "204 divided by 12 is 17."
+  },
+  {
+    "id": "arith_l4_133",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 216 divided by 12?",
+    "answer": 18,
+    "reveal": "216 divided by 12 is 18."
+  },
+  {
+    "id": "arith_l4_134",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 240 divided by 15?",
+    "answer": 16,
+    "reveal": "240 divided by 15 is 16."
+  },
+  {
+    "id": "arith_l4_135",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 270 divided by 15?",
+    "answer": 18,
+    "reveal": "270 divided by 15 is 18."
+  },
+  {
+    "id": "arith_l4_136",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 325 divided by 25?",
+    "answer": 13,
+    "reveal": "325 divided by 25 is 13."
+  },
+  {
+    "id": "arith_l4_137",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 375 divided by 25?",
+    "answer": 15,
+    "reveal": "375 divided by 25 is 15."
+  },
+  {
+    "id": "arith_l4_138",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 450 divided by 25?",
+    "answer": 18,
+    "reveal": "450 divided by 25 is 18."
+  },
+  {
+    "id": "arith_l4_139",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 500 divided by 25?",
+    "answer": 20,
+    "reveal": "500 divided by 25 is 20."
+  },
+  {
+    "id": "arith_l4_140",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 312 plus 289?",
+    "answer": 601,
+    "reveal": "312 plus 289 is 601."
+  },
+  {
+    "id": "arith_l4_141",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 476 plus 348?",
+    "answer": 824,
+    "reveal": "476 plus 348 is 824."
+  },
+  {
+    "id": "arith_l4_142",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 589 plus 246?",
+    "answer": 835,
+    "reveal": "589 plus 246 is 835."
+  },
+  {
+    "id": "arith_l4_143",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 637 plus 275?",
+    "answer": 912,
+    "reveal": "637 plus 275 is 912."
+  },
+  {
+    "id": "arith_l4_144",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 742 minus 268?",
+    "answer": 474,
+    "reveal": "742 minus 268 is 474."
+  },
+  {
+    "id": "arith_l4_145",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 865 minus 379?",
+    "answer": 486,
+    "reveal": "865 minus 379 is 486."
+  },
+  {
+    "id": "arith_l4_146",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 940 minus 485?",
+    "answer": 455,
+    "reveal": "940 minus 485 is 455."
+  },
+  {
+    "id": "arith_l4_147",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 1000 minus 275?",
+    "answer": 725,
+    "reveal": "1000 minus 275 is 725."
+  },
+  {
+    "id": "arith_l4_148",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 19 times 9?",
+    "answer": 171,
+    "reveal": "19 times 9 is 171."
+  },
+  {
+    "id": "arith_l4_149",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 23 times 7?",
+    "answer": 161,
+    "reveal": "23 times 7 is 161."
+  },
+  {
+    "id": "arith_l4_150",
+    "mode": "SPEED_ARITHMETIC",
+    "level": 4,
+    "kind": "NUMBER",
+    "prompt": "What is 27 times 6?",
+    "answer": 162,
+    "reveal": "27 times 6 is 162."
+  }
+]

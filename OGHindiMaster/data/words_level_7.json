@@ -1,0 +1,1607 @@
+[
+  {
+    "num": 721,
+    "id": "cheenti",
+    "level": 7,
+    "transliteration": "cheenti",
+    "devanagari": "चींटी",
+    "meaning": "ant",
+    "accepted_phonetics": [
+      "cheenti",
+      "chinti",
+      "चींटी"
+    ],
+    "hint": "Starts with ch..."
+  },
+  {
+    "num": 722,
+    "id": "makkhi",
+    "level": 7,
+    "transliteration": "makkhi",
+    "devanagari": "मक्खी",
+    "meaning": "housefly",
+    "accepted_phonetics": [
+      "makkhi",
+      "मक्खी"
+    ],
+    "hint": "Starts with ma..."
+  },
+  {
+    "num": 723,
+    "id": "machhar",
+    "level": 7,
+    "transliteration": "machhar",
+    "devanagari": "मच्छर",
+    "meaning": "mosquito",
+    "accepted_phonetics": [
+      "machhar",
+      "मच्छर"
+    ],
+    "hint": "Starts with ma..."
+  },
+  {
+    "num": 724,
+    "id": "madhumakkhi",
+    "level": 7,
+    "transliteration": "madhumakkhi",
+    "devanagari": "मधुमक्खी",
+    "meaning": "honeybee",
+    "accepted_phonetics": [
+      "madhumakkhi",
+      "मधुमक्खी"
+    ],
+    "hint": "Starts with ma..."
+  },
+  {
+    "num": 725,
+    "id": "titli",
+    "level": 7,
+    "transliteration": "titli",
+    "devanagari": "तितली",
+    "meaning": "butterfly",
+    "accepted_phonetics": [
+      "titli",
+      "तितली"
+    ],
+    "hint": "Starts with ti..."
+  },
+  {
+    "num": 726,
+    "id": "makdi",
+    "level": 7,
+    "transliteration": "makdi",
+    "devanagari": "मकड़ी",
+    "meaning": "spider",
+    "accepted_phonetics": [
+      "makdi",
+      "मकड़ी"
+    ],
+    "hint": "Starts with ma..."
+  },
+  {
+    "num": 727,
+    "id": "tidda",
+    "level": 7,
+    "transliteration": "tidda",
+    "devanagari": "टिड्डा",
+    "meaning": "grasshopper",
+    "accepted_phonetics": [
+      "tidda",
+      "टिड्डा"
+    ],
+    "hint": "Starts with ti..."
+  },
+  {
+    "num": 728,
+    "id": "keeda",
+    "level": 7,
+    "transliteration": "keeda",
+    "devanagari": "कीड़ा",
+    "meaning": "insect / worm",
+    "accepted_phonetics": [
+      "keeda",
+      "kida",
+      "कीड़ा"
+    ],
+    "hint": "Starts with ke..."
+  },
+  {
+    "num": 729,
+    "id": "mendhak",
+    "level": 7,
+    "transliteration": "mendhak",
+    "devanagari": "मेंढक",
+    "meaning": "frog",
+    "accepted_phonetics": [
+      "mendhak",
+      "मेंढक"
+    ],
+    "hint": "Starts with me..."
+  },
+  {
+    "num": 730,
+    "id": "kachhua",
+    "level": 7,
+    "transliteration": "kachhua",
+    "devanagari": "कछुआ",
+    "meaning": "tortoise / turtle",
+    "accepted_phonetics": [
+      "kachhua",
+      "कछुआ"
+    ],
+    "hint": "Starts with ka..."
+  },
+  {
+    "num": 731,
+    "id": "magarmachh",
+    "level": 7,
+    "transliteration": "magarmachh",
+    "devanagari": "मगरमच्छ",
+    "meaning": "crocodile",
+    "accepted_phonetics": [
+      "magarmachh",
+      "मगरमच्छ"
+    ],
+    "hint": "Starts with ma..."
+  },
+  {
+    "num": 732,
+    "id": "chhipkali",
+    "level": 7,
+    "transliteration": "chhipkali",
+    "devanagari": "छिपकली",
+    "meaning": "lizard",
+    "accepted_phonetics": [
+      "chhipkali",
+      "छिपकली"
+    ],
+    "hint": "Starts with ch..."
+  },
+  {
+    "num": 733,
+    "id": "kekda",
+    "level": 7,
+    "transliteration": "kekda",
+    "devanagari": "केकड़ा",
+    "meaning": "crab",
+    "accepted_phonetics": [
+      "kekda",
+      "केकड़ा"
+    ],
+    "hint": "Starts with ke..."
+  },
+  {
+    "num": 734,
+    "id": "ghongha",
+    "level": 7,
+    "transliteration": "ghongha",
+    "devanagari": "घोंघा",
+    "meaning": "snail",
+    "accepted_phonetics": [
+      "ghongha",
+      "घोंघा"
+    ],
+    "hint": "Starts with gh..."
+  },
+  {
+    "num": 735,
+    "id": "jhinga",
+    "level": 7,
+    "transliteration": "jhinga",
+    "devanagari": "झींगा",
+    "meaning": "prawn / shrimp",
+    "accepted_phonetics": [
+      "jhinga",
+      "झींगा"
+    ],
+    "hint": "Starts with jh..."
+  },
+  {
+    "num": 736,
+    "id": "whale",
+    "level": 7,
+    "transliteration": "whale",
+    "devanagari": "व्हेल",
+    "meaning": "whale",
+    "accepted_phonetics": [
+      "whale",
+      "व्हेल"
+    ],
+    "hint": "Starts with wh..."
+  },
+  {
+    "num": 737,
+    "id": "shaaark",
+    "level": 7,
+    "transliteration": "shaaark",
+    "devanagari": "शार्क",
+    "meaning": "shark",
+    "accepted_phonetics": [
+      "shaaark",
+      "shaark",
+      "शार्क"
+    ],
+    "hint": "Starts with sh..."
+  },
+  {
+    "num": 738,
+    "id": "samundri_ghoda",
+    "level": 7,
+    "transliteration": "samundri ghoda",
+    "devanagari": "समुद्री घोड़ा",
+    "meaning": "seahorse",
+    "accepted_phonetics": [
+      "samundri ghoda",
+      "समुद्री घोड़ा"
+    ],
+    "hint": "Starts with sa..."
+  },
+  {
+    "num": 739,
+    "id": "jugnu",
+    "level": 7,
+    "transliteration": "jugnu",
+    "devanagari": "जुगनू",
+    "meaning": "firefly",
+    "accepted_phonetics": [
+      "jugnu",
+      "जुगनू"
+    ],
+    "hint": "Starts with ju..."
+  },
+  {
+    "num": 740,
+    "id": "bichchhoo",
+    "level": 7,
+    "transliteration": "bichchhoo",
+    "devanagari": "बिच्छू",
+    "meaning": "scorpion",
+    "accepted_phonetics": [
+      "bichchhoo",
+      "bichchhu",
+      "बिच्छू"
+    ],
+    "hint": "Starts with bi..."
+  },
+  {
+    "num": 741,
+    "id": "kauwa",
+    "level": 7,
+    "transliteration": "kauwa",
+    "devanagari": "कौवा",
+    "meaning": "crow",
+    "accepted_phonetics": [
+      "kauwa",
+      "कौवा"
+    ],
+    "hint": "Starts with ka..."
+  },
+  {
+    "num": 742,
+    "id": "kabootar",
+    "level": 7,
+    "transliteration": "kabootar",
+    "devanagari": "कबूतर",
+    "meaning": "pigeon",
+    "accepted_phonetics": [
+      "kabootar",
+      "kabutar",
+      "कबूतर"
+    ],
+    "hint": "Starts with ka..."
+  },
+  {
+    "num": 743,
+    "id": "chidiya",
+    "level": 7,
+    "transliteration": "chidiya",
+    "devanagari": "चिड़िया",
+    "meaning": "sparrow / small bird",
+    "accepted_phonetics": [
+      "chidiya",
+      "चिड़िया"
+    ],
+    "hint": "Starts with ch..."
+  },
+  {
+    "num": 744,
+    "id": "ullu",
+    "level": 7,
+    "transliteration": "ullu",
+    "devanagari": "उल्लू",
+    "meaning": "owl",
+    "accepted_phonetics": [
+      "ullu",
+      "उल्लू"
+    ],
+    "hint": "Starts with ul..."
+  },
+  {
+    "num": 745,
+    "id": "baaz",
+    "level": 7,
+    "transliteration": "baaz",
+    "devanagari": "बाज़",
+    "meaning": "hawk / eagle",
+    "accepted_phonetics": [
+      "baaz",
+      "baz",
+      "बाज़"
+    ],
+    "hint": "Starts with ba..."
+  },
+  {
+    "num": 746,
+    "id": "koyal",
+    "level": 7,
+    "transliteration": "koyal",
+    "devanagari": "कोयल",
+    "meaning": "cuckoo",
+    "accepted_phonetics": [
+      "koyal",
+      "कोयल"
+    ],
+    "hint": "Starts with ko..."
+  },
+  {
+    "num": 747,
+    "id": "battakh",
+    "level": 7,
+    "transliteration": "battakh",
+    "devanagari": "बतख",
+    "meaning": "duck",
+    "accepted_phonetics": [
+      "battakh",
+      "बतख"
+    ],
+    "hint": "Starts with ba..."
+  },
+  {
+    "num": 748,
+    "id": "hans",
+    "level": 7,
+    "transliteration": "hans",
+    "devanagari": "हंस",
+    "meaning": "swan",
+    "accepted_phonetics": [
+      "hans",
+      "हंस"
+    ],
+    "hint": "Starts with ha..."
+  },
+  {
+    "num": 749,
+    "id": "murga",
+    "level": 7,
+    "transliteration": "murga",
+    "devanagari": "मुर्गा",
+    "meaning": "rooster",
+    "accepted_phonetics": [
+      "murga",
+      "मुर्गा"
+    ],
+    "hint": "Starts with mu..."
+  },
+  {
+    "num": 750,
+    "id": "murgi",
+    "level": 7,
+    "transliteration": "murgi",
+    "devanagari": "मुर्गी",
+    "meaning": "hen",
+    "accepted_phonetics": [
+      "murgi",
+      "मुर्गी"
+    ],
+    "hint": "Starts with mu..."
+  },
+  {
+    "num": 751,
+    "id": "lomdi",
+    "level": 7,
+    "transliteration": "lomdi",
+    "devanagari": "लोमड़ी",
+    "meaning": "fox",
+    "accepted_phonetics": [
+      "lomdi",
+      "लोमड़ी"
+    ],
+    "hint": "Starts with lo..."
+  },
+  {
+    "num": 752,
+    "id": "bhediya",
+    "level": 7,
+    "transliteration": "bhediya",
+    "devanagari": "भेड़िया",
+    "meaning": "wolf",
+    "accepted_phonetics": [
+      "bhediya",
+      "भेड़िया"
+    ],
+    "hint": "Starts with bh..."
+  },
+  {
+    "num": 753,
+    "id": "tendua",
+    "level": 7,
+    "transliteration": "tendua",
+    "devanagari": "तेंदुआ",
+    "meaning": "leopard",
+    "accepted_phonetics": [
+      "tendua",
+      "तेंदुआ"
+    ],
+    "hint": "Starts with te..."
+  },
+  {
+    "num": 754,
+    "id": "cheetah",
+    "level": 7,
+    "transliteration": "cheetah",
+    "devanagari": "चीता",
+    "meaning": "cheetah",
+    "accepted_phonetics": [
+      "cheetah",
+      "chitah",
+      "चीता"
+    ],
+    "hint": "Starts with ch..."
+  },
+  {
+    "num": 755,
+    "id": "oont",
+    "level": 7,
+    "transliteration": "oont",
+    "devanagari": "ऊँट",
+    "meaning": "camel",
+    "accepted_phonetics": [
+      "oont",
+      "unt",
+      "ऊँट"
+    ],
+    "hint": "Starts with oo..."
+  },
+  {
+    "num": 756,
+    "id": "gadha",
+    "level": 7,
+    "transliteration": "gadha",
+    "devanagari": "गधा",
+    "meaning": "donkey",
+    "accepted_phonetics": [
+      "gadha",
+      "गधा"
+    ],
+    "hint": "Starts with ga..."
+  },
+  {
+    "num": 757,
+    "id": "gilhari",
+    "level": 7,
+    "transliteration": "gilhari",
+    "devanagari": "गिलहरी",
+    "meaning": "squirrel",
+    "accepted_phonetics": [
+      "gilhari",
+      "गिलहरी"
+    ],
+    "hint": "Starts with gi..."
+  },
+  {
+    "num": 758,
+    "id": "chamgaadad",
+    "level": 7,
+    "transliteration": "chamgaadad",
+    "devanagari": "चमगादड़",
+    "meaning": "bat",
+    "accepted_phonetics": [
+      "chamgaadad",
+      "chamgadad",
+      "चमगादड़"
+    ],
+    "hint": "Starts with ch..."
+  },
+  {
+    "num": 759,
+    "id": "genda",
+    "level": 7,
+    "transliteration": "genda",
+    "devanagari": "गैंडा",
+    "meaning": "rhinoceros",
+    "accepted_phonetics": [
+      "genda",
+      "गैंडा"
+    ],
+    "hint": "Starts with ge..."
+  },
+  {
+    "num": 760,
+    "id": "daryaai_ghoda",
+    "level": 7,
+    "transliteration": "daryaai ghoda",
+    "devanagari": "दरियाई घोड़ा",
+    "meaning": "hippopotamus",
+    "accepted_phonetics": [
+      "daryaai ghoda",
+      "daryai ghoda",
+      "दरियाई घोड़ा"
+    ],
+    "hint": "Starts with da..."
+  },
+  {
+    "num": 761,
+    "id": "paudha",
+    "level": 7,
+    "transliteration": "paudha",
+    "devanagari": "पौधा",
+    "meaning": "plant",
+    "accepted_phonetics": [
+      "paudha",
+      "पौधा"
+    ],
+    "hint": "Starts with pa..."
+  },
+  {
+    "num": 762,
+    "id": "jad",
+    "level": 7,
+    "transliteration": "jad",
+    "devanagari": "जड़",
+    "meaning": "root",
+    "accepted_phonetics": [
+      "jad",
+      "जड़"
+    ],
+    "hint": "Starts with ja..."
+  },
+  {
+    "num": 763,
+    "id": "tana",
+    "level": 7,
+    "transliteration": "tana",
+    "devanagari": "तना",
+    "meaning": "stem / trunk",
+    "accepted_phonetics": [
+      "tana",
+      "तना"
+    ],
+    "hint": "Starts with ta..."
+  },
+  {
+    "num": 764,
+    "id": "patti",
+    "level": 7,
+    "transliteration": "patti",
+    "devanagari": "पत्ती",
+    "meaning": "leaf",
+    "accepted_phonetics": [
+      "patti",
+      "पत्ती"
+    ],
+    "hint": "Starts with pa..."
+  },
+  {
+    "num": 765,
+    "id": "daali",
+    "level": 7,
+    "transliteration": "daali",
+    "devanagari": "डाली",
+    "meaning": "branch",
+    "accepted_phonetics": [
+      "daali",
+      "dali",
+      "डाली"
+    ],
+    "hint": "Starts with da..."
+  },
+  {
+    "num": 766,
+    "id": "beej",
+    "level": 7,
+    "transliteration": "beej",
+    "devanagari": "बीज",
+    "meaning": "seed",
+    "accepted_phonetics": [
+      "beej",
+      "bij",
+      "बीज"
+    ],
+    "hint": "Starts with be..."
+  },
+  {
+    "num": 767,
+    "id": "kaanta",
+    "level": 7,
+    "transliteration": "kaanta",
+    "devanagari": "काँटा",
+    "meaning": "thorn",
+    "accepted_phonetics": [
+      "kaanta",
+      "kanta",
+      "काँटा"
+    ],
+    "hint": "Starts with ka..."
+  },
+  {
+    "num": 768,
+    "id": "ghaas",
+    "level": 7,
+    "transliteration": "ghaas",
+    "devanagari": "घास",
+    "meaning": "grass",
+    "accepted_phonetics": [
+      "ghaas",
+      "ghas",
+      "घास"
+    ],
+    "hint": "Starts with gh..."
+  },
+  {
+    "num": 769,
+    "id": "jhaadi",
+    "level": 7,
+    "transliteration": "jhaadi",
+    "devanagari": "झाड़ी",
+    "meaning": "bush",
+    "accepted_phonetics": [
+      "jhaadi",
+      "jhadi",
+      "झाड़ी"
+    ],
+    "hint": "Starts with jh..."
+  },
+  {
+    "num": 770,
+    "id": "bel",
+    "level": 7,
+    "transliteration": "bel",
+    "devanagari": "बेल",
+    "meaning": "creeper / vine",
+    "accepted_phonetics": [
+      "bel",
+      "बेल"
+    ],
+    "hint": "Starts with be..."
+  },
+  {
+    "num": 771,
+    "id": "jungle",
+    "level": 7,
+    "transliteration": "jungle",
+    "devanagari": "जंगल",
+    "meaning": "forest",
+    "accepted_phonetics": [
+      "jungle",
+      "जंगल"
+    ],
+    "hint": "Starts with ju..."
+  },
+  {
+    "num": 772,
+    "id": "registan",
+    "level": 7,
+    "transliteration": "registan",
+    "devanagari": "रेगिस्तान",
+    "meaning": "desert",
+    "accepted_phonetics": [
+      "registan",
+      "रेगिस्तान"
+    ],
+    "hint": "Starts with re..."
+  },
+  {
+    "num": 773,
+    "id": "ghaati",
+    "level": 7,
+    "transliteration": "ghaati",
+    "devanagari": "घाटी",
+    "meaning": "valley",
+    "accepted_phonetics": [
+      "ghaati",
+      "ghati",
+      "घाटी"
+    ],
+    "hint": "Starts with gh..."
+  },
+  {
+    "num": 774,
+    "id": "maidaan",
+    "level": 7,
+    "transliteration": "maidaan",
+    "devanagari": "मैदान",
+    "meaning": "plain / open field",
+    "accepted_phonetics": [
+      "maidaan",
+      "maidan",
+      "मैदान"
+    ],
+    "hint": "Starts with ma..."
+  },
+  {
+    "num": 775,
+    "id": "dweep",
+    "level": 7,
+    "transliteration": "dweep",
+    "devanagari": "द्वीप",
+    "meaning": "island",
+    "accepted_phonetics": [
+      "dweep",
+      "dwip",
+      "द्वीप"
+    ],
+    "hint": "Starts with dw..."
+  },
+  {
+    "num": 776,
+    "id": "jheel",
+    "level": 7,
+    "transliteration": "jheel",
+    "devanagari": "झील",
+    "meaning": "lake",
+    "accepted_phonetics": [
+      "jheel",
+      "jhil",
+      "झील"
+    ],
+    "hint": "Starts with jh..."
+  },
+  {
+    "num": 777,
+    "id": "talaab",
+    "level": 7,
+    "transliteration": "talaab",
+    "devanagari": "तालाब",
+    "meaning": "pond",
+    "accepted_phonetics": [
+      "talaab",
+      "talab",
+      "तालाब"
+    ],
+    "hint": "Starts with ta..."
+  },
+  {
+    "num": 778,
+    "id": "jharna",
+    "level": 7,
+    "transliteration": "jharna",
+    "devanagari": "झरना",
+    "meaning": "waterfall",
+    "accepted_phonetics": [
+      "jharna",
+      "झरना"
+    ],
+    "hint": "Starts with jh..."
+  },
+  {
+    "num": 779,
+    "id": "khet",
+    "level": 7,
+    "transliteration": "khet",
+    "devanagari": "खेत",
+    "meaning": "farm / field",
+    "accepted_phonetics": [
+      "khet",
+      "खेत"
+    ],
+    "hint": "Starts with kh..."
+  },
+  {
+    "num": 780,
+    "id": "fasal",
+    "level": 7,
+    "transliteration": "fasal",
+    "devanagari": "फ़सल",
+    "meaning": "crop",
+    "accepted_phonetics": [
+      "fasal",
+      "फ़सल"
+    ],
+    "hint": "Starts with fa..."
+  },
+  {
+    "num": 781,
+    "id": "mausam",
+    "level": 7,
+    "transliteration": "mausam",
+    "devanagari": "मौसम",
+    "meaning": "weather",
+    "accepted_phonetics": [
+      "mausam",
+      "मौसम"
+    ],
+    "hint": "Starts with ma..."
+  },
+  {
+    "num": 782,
+    "id": "ritu",
+    "level": 7,
+    "transliteration": "ritu",
+    "devanagari": "ऋतु",
+    "meaning": "season",
+    "accepted_phonetics": [
+      "ritu",
+      "ऋतु"
+    ],
+    "hint": "Starts with ri..."
+  },
+  {
+    "num": 783,
+    "id": "vasant",
+    "level": 7,
+    "transliteration": "vasant",
+    "devanagari": "वसंत",
+    "meaning": "spring",
+    "accepted_phonetics": [
+      "vasant",
+      "वसंत"
+    ],
+    "hint": "Starts with va..."
+  },
+  {
+    "num": 784,
+    "id": "varsha",
+    "level": 7,
+    "transliteration": "varsha",
+    "devanagari": "वर्षा",
+    "meaning": "monsoon / rainfall",
+    "accepted_phonetics": [
+      "varsha",
+      "वर्षा"
+    ],
+    "hint": "Starts with va..."
+  },
+  {
+    "num": 785,
+    "id": "sharad",
+    "level": 7,
+    "transliteration": "sharad",
+    "devanagari": "शरद",
+    "meaning": "autumn",
+    "accepted_phonetics": [
+      "sharad",
+      "शरद"
+    ],
+    "hint": "Starts with sh..."
+  },
+  {
+    "num": 786,
+    "id": "kohra",
+    "level": 7,
+    "transliteration": "kohra",
+    "devanagari": "कोहरा",
+    "meaning": "fog",
+    "accepted_phonetics": [
+      "kohra",
+      "कोहरा"
+    ],
+    "hint": "Starts with ko..."
+  },
+  {
+    "num": 787,
+    "id": "oola",
+    "level": 7,
+    "transliteration": "oola",
+    "devanagari": "ओला",
+    "meaning": "hailstone",
+    "accepted_phonetics": [
+      "oola",
+      "ula",
+      "ओला"
+    ],
+    "hint": "Starts with oo..."
+  },
+  {
+    "num": 788,
+    "id": "toofaan",
+    "level": 7,
+    "transliteration": "toofaan",
+    "devanagari": "तूफ़ान",
+    "meaning": "storm",
+    "accepted_phonetics": [
+      "toofaan",
+      "toofan",
+      "tufaan",
+      "तूफ़ान"
+    ],
+    "hint": "Starts with to..."
+  },
+  {
+    "num": 789,
+    "id": "aandhi",
+    "level": 7,
+    "transliteration": "aandhi",
+    "devanagari": "आँधी",
+    "meaning": "dust storm",
+    "accepted_phonetics": [
+      "aandhi",
+      "andhi",
+      "आँधी"
+    ],
+    "hint": "Starts with aa..."
+  },
+  {
+    "num": 790,
+    "id": "bhookamp",
+    "level": 7,
+    "transliteration": "bhookamp",
+    "devanagari": "भूकंप",
+    "meaning": "earthquake",
+    "accepted_phonetics": [
+      "bhookamp",
+      "bhukamp",
+      "भूकंप"
+    ],
+    "hint": "Starts with bh..."
+  },
+  {
+    "num": 791,
+    "id": "baadh",
+    "level": 7,
+    "transliteration": "baadh",
+    "devanagari": "बाढ़",
+    "meaning": "flood",
+    "accepted_phonetics": [
+      "baadh",
+      "badh",
+      "बाढ़"
+    ],
+    "hint": "Starts with ba..."
+  },
+  {
+    "num": 792,
+    "id": "sookha",
+    "level": 7,
+    "transliteration": "sookha",
+    "devanagari": "सूखा",
+    "meaning": "drought",
+    "accepted_phonetics": [
+      "sookha",
+      "sukha",
+      "सूखा"
+    ],
+    "hint": "Starts with so..."
+  },
+  {
+    "num": 793,
+    "id": "indradhanush",
+    "level": 7,
+    "transliteration": "indradhanush",
+    "devanagari": "इंद्रधनुष",
+    "meaning": "rainbow",
+    "accepted_phonetics": [
+      "indradhanush",
+      "इंद्रधनुष"
+    ],
+    "hint": "Starts with in..."
+  },
+  {
+    "num": 794,
+    "id": "parchhaai",
+    "level": 7,
+    "transliteration": "parchhaai",
+    "devanagari": "परछाई",
+    "meaning": "shadow",
+    "accepted_phonetics": [
+      "parchhaai",
+      "parchhai",
+      "परछाई"
+    ],
+    "hint": "Starts with pa..."
+  },
+  {
+    "num": 795,
+    "id": "kiranein",
+    "level": 7,
+    "transliteration": "kiranein",
+    "devanagari": "किरणें",
+    "meaning": "rays (light)",
+    "accepted_phonetics": [
+      "kiranein",
+      "किरणें"
+    ],
+    "hint": "Starts with ki..."
+  },
+  {
+    "num": 796,
+    "id": "prithvi",
+    "level": 7,
+    "transliteration": "prithvi",
+    "devanagari": "पृथ्वी",
+    "meaning": "Earth",
+    "accepted_phonetics": [
+      "prithvi",
+      "पृथ्वी"
+    ],
+    "hint": "Starts with pr..."
+  },
+  {
+    "num": 797,
+    "id": "grah",
+    "level": 7,
+    "transliteration": "grah",
+    "devanagari": "ग्रह",
+    "meaning": "planet",
+    "accepted_phonetics": [
+      "grah",
+      "ग्रह"
+    ],
+    "hint": "Starts with gr..."
+  },
+  {
+    "num": 798,
+    "id": "antariksh",
+    "level": 7,
+    "transliteration": "antariksh",
+    "devanagari": "अंतरिक्ष",
+    "meaning": "space (outer)",
+    "accepted_phonetics": [
+      "antariksh",
+      "अंतरिक्ष"
+    ],
+    "hint": "Starts with an..."
+  },
+  {
+    "num": 799,
+    "id": "upagrah",
+    "level": 7,
+    "transliteration": "upagrah",
+    "devanagari": "उपग्रह",
+    "meaning": "satellite",
+    "accepted_phonetics": [
+      "upagrah",
+      "उपग्रह"
+    ],
+    "hint": "Starts with up..."
+  },
+  {
+    "num": 800,
+    "id": "brahmaand",
+    "level": 7,
+    "transliteration": "brahmaand",
+    "devanagari": "ब्रह्मांड",
+    "meaning": "universe",
+    "accepted_phonetics": [
+      "brahmaand",
+      "brahmand",
+      "ब्रह्मांड"
+    ],
+    "hint": "Starts with br..."
+  },
+  {
+    "num": 801,
+    "id": "aakaar",
+    "level": 7,
+    "transliteration": "aakaar",
+    "devanagari": "आकार",
+    "meaning": "shape / size",
+    "accepted_phonetics": [
+      "aakaar",
+      "akar",
+      "आकार"
+    ],
+    "hint": "Starts with aa..."
+  },
+  {
+    "num": 802,
+    "id": "gol",
+    "level": 7,
+    "transliteration": "gol",
+    "devanagari": "गोल",
+    "meaning": "round / circle",
+    "accepted_phonetics": [
+      "gol",
+      "गोल"
+    ],
+    "hint": "Starts with go..."
+  },
+  {
+    "num": 803,
+    "id": "chaukour",
+    "level": 7,
+    "transliteration": "chaukour",
+    "devanagari": "चौकोर",
+    "meaning": "square",
+    "accepted_phonetics": [
+      "chaukour",
+      "चौकोर"
+    ],
+    "hint": "Starts with ch..."
+  },
+  {
+    "num": 804,
+    "id": "trikon",
+    "level": 7,
+    "transliteration": "trikon",
+    "devanagari": "त्रिकोण",
+    "meaning": "triangle",
+    "accepted_phonetics": [
+      "trikon",
+      "त्रिकोण"
+    ],
+    "hint": "Starts with tr..."
+  },
+  {
+    "num": 805,
+    "id": "aayat",
+    "level": 7,
+    "transliteration": "aayat",
+    "devanagari": "आयत",
+    "meaning": "rectangle",
+    "accepted_phonetics": [
+      "aayat",
+      "ayat",
+      "आयत"
+    ],
+    "hint": "Starts with aa..."
+  },
+  {
+    "num": 806,
+    "id": "andakaar",
+    "level": 7,
+    "transliteration": "andakaar",
+    "devanagari": "अंडाकार",
+    "meaning": "oval",
+    "accepted_phonetics": [
+      "andakaar",
+      "andakar",
+      "अंडाकार"
+    ],
+    "hint": "Starts with an..."
+  },
+  {
+    "num": 807,
+    "id": "rekha",
+    "level": 7,
+    "transliteration": "rekha",
+    "devanagari": "रेखा",
+    "meaning": "line",
+    "accepted_phonetics": [
+      "rekha",
+      "रेखा"
+    ],
+    "hint": "Starts with re..."
+  },
+  {
+    "num": 808,
+    "id": "bindu",
+    "level": 7,
+    "transliteration": "bindu",
+    "devanagari": "बिंदु",
+    "meaning": "dot / point",
+    "accepted_phonetics": [
+      "bindu",
+      "बिंदु"
+    ],
+    "hint": "Starts with bi..."
+  },
+  {
+    "num": 809,
+    "id": "kon",
+    "level": 7,
+    "transliteration": "kon",
+    "devanagari": "कोण",
+    "meaning": "angle",
+    "accepted_phonetics": [
+      "kon",
+      "कोण"
+    ],
+    "hint": "Starts with ko..."
+  },
+  {
+    "num": 810,
+    "id": "lambai",
+    "level": 7,
+    "transliteration": "lambai",
+    "devanagari": "लंबाई",
+    "meaning": "length",
+    "accepted_phonetics": [
+      "lambai",
+      "लंबाई"
+    ],
+    "hint": "Starts with la..."
+  },
+  {
+    "num": 811,
+    "id": "chaudai",
+    "level": 7,
+    "transliteration": "chaudai",
+    "devanagari": "चौड़ाई",
+    "meaning": "width",
+    "accepted_phonetics": [
+      "chaudai",
+      "चौड़ाई"
+    ],
+    "hint": "Starts with ch..."
+  },
+  {
+    "num": 812,
+    "id": "oonchai",
+    "level": 7,
+    "transliteration": "oonchai",
+    "devanagari": "ऊँचाई",
+    "meaning": "height",
+    "accepted_phonetics": [
+      "oonchai",
+      "unchai",
+      "ऊँचाई"
+    ],
+    "hint": "Starts with oo..."
+  },
+  {
+    "num": 813,
+    "id": "gehrai",
+    "level": 7,
+    "transliteration": "gehrai",
+    "devanagari": "गहराई",
+    "meaning": "depth",
+    "accepted_phonetics": [
+      "gehrai",
+      "गहराई"
+    ],
+    "hint": "Starts with ge..."
+  },
+  {
+    "num": 814,
+    "id": "vajan",
+    "level": 7,
+    "transliteration": "vajan",
+    "devanagari": "वज़न",
+    "meaning": "weight",
+    "accepted_phonetics": [
+      "vajan",
+      "वज़न"
+    ],
+    "hint": "Starts with va..."
+  },
+  {
+    "num": 815,
+    "id": "doori",
+    "level": 7,
+    "transliteration": "doori",
+    "devanagari": "दूरी",
+    "meaning": "distance",
+    "accepted_phonetics": [
+      "doori",
+      "duri",
+      "दूरी"
+    ],
+    "hint": "Starts with do..."
+  },
+  {
+    "num": 816,
+    "id": "gati",
+    "level": 7,
+    "transliteration": "gati",
+    "devanagari": "गति",
+    "meaning": "speed",
+    "accepted_phonetics": [
+      "gati",
+      "गति"
+    ],
+    "hint": "Starts with ga..."
+  },
+  {
+    "num": 817,
+    "id": "taapmaan",
+    "level": 7,
+    "transliteration": "taapmaan",
+    "devanagari": "तापमान",
+    "meaning": "temperature",
+    "accepted_phonetics": [
+      "taapmaan",
+      "tapman",
+      "तापमान"
+    ],
+    "hint": "Starts with ta..."
+  },
+  {
+    "num": 818,
+    "id": "maatra",
+    "level": 7,
+    "transliteration": "maatra",
+    "devanagari": "मात्रा",
+    "meaning": "quantity",
+    "accepted_phonetics": [
+      "maatra",
+      "matra",
+      "मात्रा"
+    ],
+    "hint": "Starts with ma..."
+  },
+  {
+    "num": 819,
+    "id": "bhaag",
+    "level": 7,
+    "transliteration": "bhaag",
+    "devanagari": "भाग",
+    "meaning": "part / division",
+    "accepted_phonetics": [
+      "bhaag",
+      "bhag",
+      "भाग"
+    ],
+    "hint": "Starts with bh..."
+  },
+  {
+    "num": 820,
+    "id": "guna",
+    "level": 7,
+    "transliteration": "guna",
+    "devanagari": "गुणा",
+    "meaning": "multiplication",
+    "accepted_phonetics": [
+      "guna",
+      "गुणा"
+    ],
+    "hint": "Starts with gu..."
+  },
+  {
+    "num": 821,
+    "id": "prakriti",
+    "level": 7,
+    "transliteration": "prakriti",
+    "devanagari": "प्रकृति",
+    "meaning": "nature",
+    "accepted_phonetics": [
+      "prakriti",
+      "प्रकृति"
+    ],
+    "hint": "Starts with pr..."
+  },
+  {
+    "num": 822,
+    "id": "paryaavaran",
+    "level": 7,
+    "transliteration": "paryaavaran",
+    "devanagari": "पर्यावरण",
+    "meaning": "environment",
+    "accepted_phonetics": [
+      "paryaavaran",
+      "paryavaran",
+      "पर्यावरण"
+    ],
+    "hint": "Starts with pa..."
+  },
+  {
+    "num": 823,
+    "id": "pradooshan",
+    "level": 7,
+    "transliteration": "pradooshan",
+    "devanagari": "प्रदूषण",
+    "meaning": "pollution",
+    "accepted_phonetics": [
+      "pradooshan",
+      "pradushan",
+      "प्रदूषण"
+    ],
+    "hint": "Starts with pr..."
+  },
+  {
+    "num": 824,
+    "id": "oorja",
+    "level": 7,
+    "transliteration": "oorja",
+    "devanagari": "ऊर्जा",
+    "meaning": "energy",
+    "accepted_phonetics": [
+      "oorja",
+      "urja",
+      "ऊर्जा"
+    ],
+    "hint": "Starts with oo..."
+  },
+  {
+    "num": 825,
+    "id": "chumbak",
+    "level": 7,
+    "transliteration": "chumbak",
+    "devanagari": "चुंबक",
+    "meaning": "magnet",
+    "accepted_phonetics": [
+      "chumbak",
+      "चुंबक"
+    ],
+    "hint": "Starts with ch..."
+  },
+  {
+    "num": 826,
+    "id": "taar",
+    "level": 7,
+    "transliteration": "taar",
+    "devanagari": "तार",
+    "meaning": "wire",
+    "accepted_phonetics": [
+      "taar",
+      "tar",
+      "तार"
+    ],
+    "hint": "Starts with ta..."
+  },
+  {
+    "num": 827,
+    "id": "swaas",
+    "level": 7,
+    "transliteration": "swaas",
+    "devanagari": "श्वास",
+    "meaning": "breath",
+    "accepted_phonetics": [
+      "swaas",
+      "swas",
+      "श्वास"
+    ],
+    "hint": "Starts with sw..."
+  },
+  {
+    "num": 828,
+    "id": "oxygen",
+    "level": 7,
+    "transliteration": "oxygen",
+    "devanagari": "ऑक्सीजन",
+    "meaning": "oxygen",
+    "accepted_phonetics": [
+      "oxygen",
+      "ऑक्सीजन"
+    ],
+    "hint": "Starts with ox..."
+  },
+  {
+    "num": 829,
+    "id": "gas",
+    "level": 7,
+    "transliteration": "gas",
+    "devanagari": "गैस",
+    "meaning": "gas",
+    "accepted_phonetics": [
+      "gas",
+      "गैस"
+    ],
+    "hint": "Starts with ga..."
+  },
+  {
+    "num": 830,
+    "id": "taral",
+    "level": 7,
+    "transliteration": "taral",
+    "devanagari": "तरल",
+    "meaning": "liquid",
+    "accepted_phonetics": [
+      "taral",
+      "तरल"
+    ],
+    "hint": "Starts with ta..."
+  },
+  {
+    "num": 831,
+    "id": "thos",
+    "level": 7,
+    "transliteration": "thos",
+    "devanagari": "ठोस",
+    "meaning": "solid",
+    "accepted_phonetics": [
+      "thos",
+      "ठोस"
+    ],
+    "hint": "Starts with th..."
+  },
+  {
+    "num": 832,
+    "id": "dhaatu",
+    "level": 7,
+    "transliteration": "dhaatu",
+    "devanagari": "धातु",
+    "meaning": "metal",
+    "accepted_phonetics": [
+      "dhaatu",
+      "dhatu",
+      "धातु"
+    ],
+    "hint": "Starts with dh..."
+  },
+  {
+    "num": 833,
+    "id": "pighalna",
+    "level": 7,
+    "transliteration": "pighalna",
+    "devanagari": "पिघलना",
+    "meaning": "to melt",
+    "accepted_phonetics": [
+      "pighalna",
+      "पिघलना"
+    ],
+    "hint": "Starts with pi..."
+  },
+  {
+    "num": 834,
+    "id": "jamna",
+    "level": 7,
+    "transliteration": "jamna",
+    "devanagari": "जमना",
+    "meaning": "to freeze",
+    "accepted_phonetics": [
+      "jamna",
+      "जमना"
+    ],
+    "hint": "Starts with ja..."
+  },
+  {
+    "num": 835,
+    "id": "jalna",
+    "level": 7,
+    "transliteration": "jalna",
+    "devanagari": "जलना",
+    "meaning": "to burn",
+    "accepted_phonetics": [
+      "jalna",
+      "जलना"
+    ],
+    "hint": "Starts with ja..."
+  },
+  {
+    "num": 836,
+    "id": "chamakna",
+    "level": 7,
+    "transliteration": "chamakna",
+    "devanagari": "चमकना",
+    "meaning": "to shine",
+    "accepted_phonetics": [
+      "chamakna",
+      "चमकना"
+    ],
+    "hint": "Starts with ch..."
+  },
+  {
+    "num": 837,
+    "id": "ghoomna_firna",
+    "level": 7,
+    "transliteration": "ghoomna-firna",
+    "devanagari": "चक्कर लगाना",
+    "meaning": "to revolve / orbit",
+    "accepted_phonetics": [
+      "ghoomna-firna",
+      "ghumna-firna",
+      "चक्कर लगाना"
+    ],
+    "hint": "Starts with gh..."
+  },
+  {
+    "num": 838,
+    "id": "prayog",
+    "level": 7,
+    "transliteration": "prayog",
+    "devanagari": "प्रयोग",
+    "meaning": "experiment",
+    "accepted_phonetics": [
+      "prayog",
+      "प्रयोग"
+    ],
+    "hint": "Starts with pr..."
+  },
+  {
+    "num": 839,
+    "id": "khoj",
+    "level": 7,
+    "transliteration": "khoj",
+    "devanagari": "खोज",
+    "meaning": "discovery",
+    "accepted_phonetics": [
+      "khoj",
+      "खोज"
+    ],
+    "hint": "Starts with kh..."
+  },
+  {
+    "num": 840,
+    "id": "aavishkaar",
+    "level": 7,
+    "transliteration": "aavishkaar",
+    "devanagari": "आविष्कार",
+    "meaning": "invention",
+    "accepted_phonetics": [
+      "aavishkaar",
+      "avishkar",
+      "आविष्कार"
+    ],
+    "hint": "Starts with aa..."
+  }
+]

@@ -1,0 +1,126 @@
+{
+  "short_id": "l4_s01",
+  "mode": "magic_doors",
+  "level": 4,
+  "title": "The Shape-Shifting Bridge",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "mota",
+      "is_review": false,
+      "prompt_ssml": "A giant chubby log blocks the jungle trail! Your parrot whispers: Fat or thick in Hindi is <lang xml:lang='hi-IN'>मोटा</lang>. <break time='300ms'/>. Say mota to roll it aside!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "patla",
+      "is_review": false,
+      "prompt_ssml": "A super skinny rope sways across the gap! Your parrot whispers: Thin in Hindi is <lang xml:lang='hi-IN'>पतला</lang>. <break time='300ms'/>. Say patla to balance across!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "bhaari",
+      "is_review": false,
+      "prompt_ssml": "A boulder sits stubbornly on the treasure chest! Your parrot whispers: Heavy in Hindi is <lang xml:lang='hi-IN'>भारी</lang>. <break time='300ms'/>. Say bhaari to summon a crane!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "halka",
+      "is_review": false,
+      "prompt_ssml": "A fluffy feather floats up to the skylight! Your parrot whispers: Light weight in Hindi is <lang xml:lang='hi-IN'>हल्का</lang>. <break time='300ms'/>. Say halka to catch it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "ooncha",
+      "is_review": false,
+      "prompt_ssml": "A towering treehouse glows above the clouds! Your parrot whispers: High or tall in Hindi is <lang xml:lang='hi-IN'>ऊँचा</lang>. <break time='300ms'/>. Say ooncha to drop the ladder!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "neecha",
+      "is_review": false,
+      "prompt_ssml": "A sneaky dwarf guards a tiny tunnel door! Your parrot whispers: Low in Hindi is <lang xml:lang='hi-IN'>नीचा</lang>. <break time='300ms'/>. Say neecha to duck right under!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "gehra",
+      "is_review": false,
+      "prompt_ssml": "A dark blue pool hides a glowing pearl! Your parrot whispers: Deep in Hindi is <lang xml:lang='hi-IN'>गहरा</lang>. <break time='300ms'/>. Say gehra to dive safely!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "khali",
+      "is_review": false,
+      "prompt_ssml": "A dry cookie jar rattles with nothing inside! Your parrot whispers: Empty in Hindi is <lang xml:lang='hi-IN'>खाली</lang>. <break time='300ms'/>. Say khali to refill it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "bhara",
+      "is_review": false,
+      "prompt_ssml": "A buzzing treasure sack bursts with coins! Your parrot whispers: Full in Hindi is <lang xml:lang='hi-IN'>भरा</lang>. <break time='300ms'/>. Say bhara to tie it shut!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "geela",
+      "is_review": false,
+      "prompt_ssml": "A splashing wave soaks your favorite hat! Your parrot whispers: Wet in Hindi is <lang xml:lang='hi-IN'>गीला</lang>. <break time='300ms'/>. Say geela to shake it dry!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "bhaari",
+      "prompt_ssml": "Recall Lock 1! Lift the giant boulder with a crane—what is heavy in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with bh...",
+      "choice_hint_ssml": "Try saying bhaari!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>भारी</lang>, bhaari! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "ooncha",
+      "prompt_ssml": "Recall Lock 2! Reach the glowing treehouse—say high in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with oo...",
+      "choice_hint_ssml": "Try saying ooncha!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>ऊँचा</lang>, ooncha! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "khali",
+      "prompt_ssml": "Recall Lock 3! Oops, no cookies left in the jar—what is empty in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with kh...",
+      "choice_hint_ssml": "Try saying khali!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>खाली</lang>, khali! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "geela",
+      "prompt_ssml": "Recall Lock 4! Shake off the splashing wave—say wet in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ge...",
+      "choice_hint_ssml": "Try saying geela!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>गीला</lang>, geela! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

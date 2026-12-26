@@ -1,0 +1,126 @@
+{
+  "short_id": "l7_s03",
+  "mode": "magic_doors",
+  "level": 7,
+  "title": "The Feathered Canopy Express",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "kauwa",
+      "is_review": false,
+      "prompt_ssml": "Caw-caw! A clever black bird drops a shiny coin! Your parrot whispers: Crow in Hindi is <lang xml:lang='hi-IN'>कौवा</lang>. <break time='300ms'/>. Say kauwa to grab it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "kabootar",
+      "is_review": false,
+      "prompt_ssml": "A gentle gray messenger carries a rolled note! Your parrot whispers: Pigeon in Hindi is <lang xml:lang='hi-IN'>कबूतर</lang>. <break time='300ms'/>. Say kabootar to read the clue!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "chidiya",
+      "is_review": false,
+      "prompt_ssml": "A tiny brown hopper chirps on the windowsill! Your parrot whispers: Sparrow in Hindi is <lang xml:lang='hi-IN'>चिड़िया</lang>. <break time='300ms'/>. Say chidiya to share crumbs!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "ullu",
+      "is_review": false,
+      "prompt_ssml": "Hoot-hoot! Big round eyes blink from a hollow tree! Your parrot whispers: Owl in Hindi is <lang xml:lang='hi-IN'>उल्लू</lang>. <break time='300ms'/>. Say ullu to ask directions!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "baaz",
+      "is_review": false,
+      "prompt_ssml": "Sharp wide wings soar over the rocky peaks! Your parrot whispers: Hawk or eagle in Hindi is <lang xml:lang='hi-IN'>बाज़</lang>. <break time='300ms'/>. Say baaz to glide higher!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "koyal",
+      "is_review": false,
+      "prompt_ssml": "Sweet silver notes echo through mango branches! Your parrot whispers: Cuckoo in Hindi is <lang xml:lang='hi-IN'>कोयल</lang>. <break time='300ms'/>. Say koyal to sing along!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "battakh",
+      "is_review": false,
+      "prompt_ssml": "Quack-quack! Waddling webbed feet splash by the dock! Your parrot whispers: Duck in Hindi is <lang xml:lang='hi-IN'>बतख</lang>. <break time='300ms'/>. Say battakh to toss peas!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "hans",
+      "is_review": false,
+      "prompt_ssml": "A graceful white neck glides across the mirror lake! Your parrot whispers: Swan in Hindi is <lang xml:lang='hi-IN'>हंस</lang>. <break time='300ms'/>. Say hans to wave hello!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "murga",
+      "is_review": false,
+      "prompt_ssml": "Cock-a-doodle-doo! A proud red crest wakes the farm! Your parrot whispers: Rooster in Hindi is <lang xml:lang='hi-IN'>मुर्गा</lang>. <break time='300ms'/>. Say murga to start the race!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "murgi",
+      "is_review": false,
+      "prompt_ssml": "Cluck-cluck! A speckled feathered mom guards a golden egg! Your parrot whispers: Hen in Hindi is <lang xml:lang='hi-IN'>मुर्गी</lang>. <break time='300ms'/>. Say murgi to peek inside!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "kabootar",
+      "prompt_ssml": "Recall Lock 1! Take the rolled note from the gray messenger—what is pigeon in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ka...",
+      "choice_hint_ssml": "Try saying kabootar!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>कबूतर</lang>, kabootar! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "ullu",
+      "prompt_ssml": "Recall Lock 2! Ask directions from the night bird—say owl in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ul...",
+      "choice_hint_ssml": "Try saying ullu!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>उल्लू</lang>, ullu! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "koyal",
+      "prompt_ssml": "Recall Lock 3! Listen to the sweet notes in mango trees—what is cuckoo in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ko...",
+      "choice_hint_ssml": "Try saying koyal!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>कोयल</lang>, koyal! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "hans",
+      "prompt_ssml": "Recall Lock 4! Glide across the lake beside the graceful white bird—say swan in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ha...",
+      "choice_hint_ssml": "Try saying hans!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>हंस</lang>, hans! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

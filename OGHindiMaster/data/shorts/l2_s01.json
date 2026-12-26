@@ -1,0 +1,126 @@
+{
+  "short_id": "l2_s01",
+  "mode": "magic_doors",
+  "level": 2,
+  "title": "The Family Picnic Gate",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "maa",
+      "is_review": false,
+      "prompt_ssml": "A glowing family crest blocks the park entrance! Your parrot whispers: Mother in Hindi is <lang xml:lang='hi-IN'>माँ</lang>. <break time='300ms'/>. Say maa to light up the first heart!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "pita",
+      "is_review": false,
+      "prompt_ssml": "A tall stone statue holds a wooden lantern! Your parrot whispers: Father in Hindi is <lang xml:lang='hi-IN'>पिता</lang>. <break time='300ms'/>. Say pita to spark the flame!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "bhai",
+      "is_review": false,
+      "prompt_ssml": "A cheeky squirrel waves from a tree branch! Your parrot whispers: Brother in Hindi is <lang xml:lang='hi-IN'>भाई</lang>. <break time='300ms'/>. Say bhai to toss him a peanut!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "behen",
+      "is_review": false,
+      "prompt_ssml": "A skipping deer points toward the flowers! Your parrot whispers: Sister in Hindi is <lang xml:lang='hi-IN'>बहन</lang>. <break time='300ms'/>. Say behen to open the ribbon gate!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "dada",
+      "is_review": false,
+      "prompt_ssml": "A wise old turtle wears a tiny cap! Your parrot whispers: Paternal grandfather in Hindi is <lang xml:lang='hi-IN'>दादा</lang>. <break time='300ms'/>. Say dada to get a golden map!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "dadi",
+      "is_review": false,
+      "prompt_ssml": "A cozy owl knits a scarf by the bridge! Your parrot whispers: Paternal grandmother in Hindi is <lang xml:lang='hi-IN'>दादी</lang>. <break time='300ms'/>. Say dadi to cross safely!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "nana",
+      "is_review": false,
+      "prompt_ssml": "A smiling pelican holds a fishing pole! Your parrot whispers: Maternal grandfather in Hindi is <lang xml:lang='hi-IN'>नाना</lang>. <break time='300ms'/>. Say nana to borrow a boat!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "nani",
+      "is_review": false,
+      "prompt_ssml": "A gentle swan guards the sweet berry basket! Your parrot whispers: Maternal grandmother in Hindi is <lang xml:lang='hi-IN'>नानी</lang>. <break time='300ms'/>. Say nani to share the berries!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "chacha",
+      "is_review": false,
+      "prompt_ssml": "A laughing frog splashes in the pond! Your parrot whispers: Paternal uncle in Hindi is <lang xml:lang='hi-IN'>चाचा</lang>. <break time='300ms'/>. Say chacha to hop across!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "chachi",
+      "is_review": false,
+      "prompt_ssml": "A humming bee brings a pot of honey! Your parrot whispers: Paternal aunt in Hindi is <lang xml:lang='hi-IN'>चाची</lang>. <break time='300ms'/>. Say chachi to unlock the picnic gate!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "maa",
+      "prompt_ssml": "Recall Lock 1! The first heart on the crest glows—what is mother in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ma...",
+      "choice_hint_ssml": "Try saying maa!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>माँ</lang>, maa! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "pita",
+      "prompt_ssml": "Recall Lock 2! A lantern needs its keeper—say father in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with pi...",
+      "choice_hint_ssml": "Try saying pita!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>पिता</lang>, pita! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "bhai",
+      "prompt_ssml": "Recall Lock 3! A little teammate waves to you—what is brother in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with bh...",
+      "choice_hint_ssml": "Try saying bhai!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>भाई</lang>, bhai! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "dadi",
+      "prompt_ssml": "Recall Lock 4! The cozy owl waits by the bridge—say paternal grandmother in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with da...",
+      "choice_hint_ssml": "Try saying dadi!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>दादी</lang>, dadi! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

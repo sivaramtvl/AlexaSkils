@@ -1,0 +1,126 @@
+{
+  "short_id": "l8_s13",
+  "mode": "magic_doors",
+  "level": 8,
+  "title": "The Health & Helper Relay (Review)",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "bukhaar",
+      "is_review": true,
+      "prompt_ssml": "Check the glowing teddy-bear meter! Your parrot whispers: Fever in Hindi is <lang xml:lang='hi-IN'>बुखार</lang>. <break time='300ms'/> . Say bukhaar to scan!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "aaraam",
+      "is_review": true,
+      "prompt_ssml": "Stretch out in the sunny hammock! Your parrot whispers: Rest in Hindi is <lang xml:lang='hi-IN'>आराम</lang>. <break time='300ms'/> . Say aaraam to relax!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "patti",
+      "is_review": true,
+      "prompt_ssml": "Wrap the scratch neatly in white! Your parrot whispers: Bandage in Hindi is <lang xml:lang='hi-IN'>पट्टी</lang>. <break time='300ms'/> . Say patti to patch!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "chikitsak",
+      "is_review": true,
+      "prompt_ssml": "Greet the healer with a stethoscope! Your parrot whispers: Doctor in Hindi is <lang xml:lang='hi-IN'>चिकित्सक</lang>. <break time='300ms'/> . Say chikitsak to salute!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "vaigyanik",
+      "is_review": true,
+      "prompt_ssml": "Watch the fizzing beaker experiment! Your parrot whispers: Scientist in Hindi is <lang xml:lang='hi-IN'>वैज्ञानिक</lang>. <break time='300ms'/> . Say vaigyanik to cheer!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "kisaan",
+      "is_review": true,
+      "prompt_ssml": "Wave to the grower on the tractor! Your parrot whispers: Farmer in Hindi is <lang xml:lang='hi-IN'>किसान</lang>. <break time='300ms'/> . Say kisaan to smile!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "khiladi",
+      "is_review": true,
+      "prompt_ssml": "High-five the speedy track star! Your parrot whispers: Player in Hindi is <lang xml:lang='hi-IN'>खिलाड़ी</lang>. <break time='300ms'/> . Say khiladi to race!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "maali",
+      "is_review": true,
+      "prompt_ssml": "Water bright roses at the gate! Your parrot whispers: Gardener in Hindi is <lang xml:lang='hi-IN'>माली</lang>. <break time='300ms'/> . Say maali to help!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "kasrat",
+      "is_review": true,
+      "prompt_ssml": "Finish ten quick jumping jacks! Your parrot whispers: Exercise in Hindi is <lang xml:lang='hi-IN'>कसरत</lang>. <break time='300ms'/> . Say kasrat to power up!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "theek_hona",
+      "is_review": true,
+      "prompt_ssml": "Hop up feeling bright and strong! Your parrot whispers: To get well in Hindi is <lang xml:lang='hi-IN'>ठीक होना</lang>. <break time='300ms'/> . Say theek hona to win!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "bukhaar",
+      "prompt_ssml": "Recall Lock 1! Check the red thermometer—what is fever in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with bu...",
+      "choice_hint_ssml": "Try saying bukhaar!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>बुखार</lang>, bukhaar! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "patti",
+      "prompt_ssml": "Recall Lock 2! Patch a scratch neatly—say bandage in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with pa...",
+      "choice_hint_ssml": "Try saying patti!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>पट्टी</lang>, patti! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "chikitsak",
+      "prompt_ssml": "Recall Lock 3! Salute the healer with a stethoscope—what is doctor in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ch...",
+      "choice_hint_ssml": "Try saying chikitsak!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>चिकित्सक</lang>, chikitsak! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "kasrat",
+      "prompt_ssml": "Recall Lock 4! Do ten quick jumping jacks—say exercise in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ka...",
+      "choice_hint_ssml": "Try saying kasrat!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>कसरत</lang>, kasrat! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

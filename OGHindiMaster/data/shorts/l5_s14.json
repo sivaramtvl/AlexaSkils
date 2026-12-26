@@ -1,0 +1,126 @@
+{
+  "short_id": "l5_s14",
+  "mode": "magic_doors",
+  "level": 5,
+  "title": "The Daily Detective Challenge (Review)",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "suljhana",
+      "is_review": true,
+      "prompt_ssml": "A tricky knot needs untying fast! Your parrot whispers: To solve in Hindi is <lang xml:lang='hi-IN'>सुलझाना</lang>. <break time='300ms'/> . Say suljhana to open it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "savdhaan",
+      "is_review": true,
+      "prompt_ssml": "Step carefully over the slippery tile! Your parrot whispers: Careful in Hindi is <lang xml:lang='hi-IN'>सावधान</lang>. <break time='300ms'/> . Say savdhaan to balance!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "sach",
+      "is_review": true,
+      "prompt_ssml": "The glowing scale waits for honesty! Your parrot whispers: Truth in Hindi is <lang xml:lang='hi-IN'>सच</lang>. <break time='300ms'/> . Say sach to unlock!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "paisa",
+      "is_review": true,
+      "prompt_ssml": "Count the shiny coins in your pocket! Your parrot whispers: Money in Hindi is <lang xml:lang='hi-IN'>पैसा</lang>. <break time='300ms'/> . Say paisa to pay!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "swaadisht",
+      "is_review": true,
+      "prompt_ssml": "A delicious warm snack waits at the stall! Your parrot whispers: Delicious in Hindi is <lang xml:lang='hi-IN'>स्वादिष्ट</lang>. <break time='300ms'/> . Say swaadisht to munch!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "gubbara",
+      "is_review": true,
+      "prompt_ssml": "A sparkling balloon floats past your hat! Your parrot whispers: Balloon in Hindi is <lang xml:lang='hi-IN'>गुब्बारा</lang>. <break time='300ms'/> . Say gubbara to grab it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "tasveer",
+      "is_review": true,
+      "prompt_ssml": "A clear snapshot saves your clue! Your parrot whispers: Photo in Hindi is <lang xml:lang='hi-IN'>तस्वीर</lang>. <break time='300ms'/> . Say tasveer to inspect!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "sangeet",
+      "is_review": true,
+      "prompt_ssml": "Music drifts from the festival stage! Your parrot whispers: Music in Hindi is <lang xml:lang='hi-IN'>संगीत</lang>. <break time='300ms'/> . Say sangeet to groove!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "vigyan",
+      "is_review": true,
+      "prompt_ssml": "A bubbling lab beaker glows bright green! Your parrot whispers: Science in Hindi is <lang xml:lang='hi-IN'>विज्ञान</lang>. <break time='300ms'/> . Say vigyan to unlock!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "khatam",
+      "is_review": true,
+      "prompt_ssml": "The final clock hits zero! Your parrot whispers: Finish in Hindi is <lang xml:lang='hi-IN'>खत्म</lang>. <break time='300ms'/> . Say khatam to ring the bell!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "suljhana",
+      "prompt_ssml": "Recall Lock 1! Untie the tricky puzzle knot—what is to solve in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with su...",
+      "choice_hint_ssml": "Try saying suljhana!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>सुलझाना</lang>, suljhana! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "savdhaan",
+      "prompt_ssml": "Recall Lock 2! Tiptoe over the slick floor—say careful in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with sa...",
+      "choice_hint_ssml": "Try saying savdhaan!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>सावधान</lang>, savdhaan! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "tasveer",
+      "prompt_ssml": "Recall Lock 3! Save your clue with a snapshot—what is photo in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ta...",
+      "choice_hint_ssml": "Try saying tasveer!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>तस्वीर</lang>, tasveer! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "vigyan",
+      "prompt_ssml": "Recall Lock 4! Light up the bubbling discovery lab—say science in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with vi...",
+      "choice_hint_ssml": "Try saying vigyan!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>विज्ञान</lang>, vigyan! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

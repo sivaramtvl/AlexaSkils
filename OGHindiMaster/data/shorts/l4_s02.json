@@ -1,0 +1,126 @@
+{
+  "short_id": "l4_s02",
+  "mode": "magic_doors",
+  "level": 4,
+  "title": "The Opposites Canyon",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "sookha",
+      "is_review": false,
+      "prompt_ssml": "A desert breeze blows warm sandy air! Your parrot whispers: Dry in Hindi is <lang xml:lang='hi-IN'>सूखा</lang>. <break time='300ms'/>. Say sookha to find the oasis!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "sakht",
+      "is_review": false,
+      "prompt_ssml": "A stubborn walnut refuses to crack open! Your parrot whispers: Hard in Hindi is <lang xml:lang='hi-IN'>सख्त</lang>. <break time='300ms'/>. Say sakht to tap it gently!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "naram",
+      "is_review": false,
+      "prompt_ssml": "A marshmallow pillow bounces beneath your boots! Your parrot whispers: Soft in Hindi is <lang xml:lang='hi-IN'>नरम</lang>. <break time='300ms'/>. Say naram to hop safely!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "chauda",
+      "is_review": false,
+      "prompt_ssml": "A huge highway opens for your race car! Your parrot whispers: Wide in Hindi is <lang xml:lang='hi-IN'>चौड़ा</lang>. <break time='300ms'/>. Say chauda to zoom through!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "sakra",
+      "is_review": false,
+      "prompt_ssml": "A tiny alleyway squeezes between two towers! Your parrot whispers: Narrow in Hindi is <lang xml:lang='hi-IN'>सकरा</lang>. <break time='300ms'/>. Say sakra to tiptoe past!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "seedha",
+      "is_review": false,
+      "prompt_ssml": "An arrow points ahead with zero bends! Your parrot whispers: Straight in Hindi is <lang xml:lang='hi-IN'>सीधा</lang>. <break time='300ms'/>. Say seedha to dash forward!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "tedha",
+      "is_review": false,
+      "prompt_ssml": "A wiggly slide twists down like a snake! Your parrot whispers: Crooked in Hindi is <lang xml:lang='hi-IN'>टेढ़ा</lang>. <break time='300ms'/>. Say tedha to glide down!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "kam",
+      "is_review": false,
+      "prompt_ssml": "Only two berries remain in the basket! Your parrot whispers: Less or few in Hindi is <lang xml:lang='hi-IN'>कम</lang>. <break time='300ms'/>. Say kam to spot the bush!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "zyada",
+      "is_review": false,
+      "prompt_ssml": "A waterfall of candies pours into the bowl! Your parrot whispers: More or much in Hindi is <lang xml:lang='hi-IN'>ज़्यादा</lang>. <break time='300ms'/>. Say zyada to share them!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "poora",
+      "is_review": false,
+      "prompt_ssml": "The final puzzle piece clicks into the frame! Your parrot whispers: Whole or complete in Hindi is <lang xml:lang='hi-IN'>पूरा</lang>. <break time='300ms'/>. Say poora to open the canyon!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "naram",
+      "prompt_ssml": "Recall Lock 1! Bounce on the fluffy marshmallow pillow—what is soft in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with na...",
+      "choice_hint_ssml": "Try saying naram!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>नरम</lang>, naram! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "seedha",
+      "prompt_ssml": "Recall Lock 2! Follow the arrow with no bends—say straight in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with se...",
+      "choice_hint_ssml": "Try saying seedha!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>सीधा</lang>, seedha! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "zyada",
+      "prompt_ssml": "Recall Lock 3! A giant waterfall of candies pours in—what is more in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with zy...",
+      "choice_hint_ssml": "Try saying zyada!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>ज़्यादा</lang>, zyada! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "poora",
+      "prompt_ssml": "Recall Lock 4! Click in the final puzzle piece—say complete in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with po...",
+      "choice_hint_ssml": "Try saying poora!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>पूरा</lang>, poora! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

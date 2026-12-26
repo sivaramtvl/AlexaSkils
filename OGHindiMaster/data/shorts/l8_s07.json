@@ -1,0 +1,126 @@
+{
+  "short_id": "l8_s07",
+  "mode": "magic_doors",
+  "level": 8,
+  "title": "The Scholar's Secret Library",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "ganit",
+      "is_review": false,
+      "prompt_ssml": "Numbers dance across a glowing puzzle gate! Your parrot whispers: Mathematics in Hindi is <lang xml:lang='hi-IN'>गणित</lang>. <break time='300ms'/>. Say ganit to solve!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "bhasha",
+      "is_review": false,
+      "prompt_ssml": "A bridge of words links travelers together! Your parrot whispers: Language in Hindi is <lang xml:lang='hi-IN'>भाषा</lang>. <break time='300ms'/>. Say bhasha to speak!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "vyaakaran",
+      "is_review": false,
+      "prompt_ssml": "Rulebooks line up cleanly on the top shelf! Your parrot whispers: Grammar in Hindi is <lang xml:lang='hi-IN'>व्याकरण</lang>. <break time='300ms'/>. Say vyaakaran to check!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "itihaas",
+      "is_review": false,
+      "prompt_ssml": "Ancient scrolls whisper tales of kings! Your parrot whispers: History in Hindi is <lang xml:lang='hi-IN'>इतिहास</lang>. <break time='300ms'/>. Say itihaas to peek!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "bhoogol",
+      "is_review": false,
+      "prompt_ssml": "Spinning globes reveal rivers and peaks! Your parrot whispers: Geography in Hindi is <lang xml:lang='hi-IN'>भूगोल</lang>. <break time='300ms'/>. Say bhoogol to spin!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "saahitya",
+      "is_review": false,
+      "prompt_ssml": "Thick volumes glow with classic stories! Your parrot whispers: Literature in Hindi is <lang xml:lang='hi-IN'>साहित्य</lang>. <break time='300ms'/>. Say saahitya to read!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "nibandh",
+      "is_review": false,
+      "prompt_ssml": "Neat thoughts flow across a lined page! Your parrot whispers: Essay in Hindi is <lang xml:lang='hi-IN'>निबंध</lang>. <break time='300ms'/>. Say nibandh to finish!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "vaakya",
+      "is_review": false,
+      "prompt_ssml": "Five words join neatly to make meaning! Your parrot whispers: Sentence in Hindi is <lang xml:lang='hi-IN'>वाक्य</lang>. <break time='300ms'/>. Say vaakya to read aloud!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "anuchchhed",
+      "is_review": false,
+      "prompt_ssml": "Four crisp lines stack into a neat block! Your parrot whispers: Paragraph in Hindi is <lang xml:lang='hi-IN'>अनुच्छेद</lang>. <break time='300ms'/>. Say anuchchhed to highlight!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "shabdakosh",
+      "is_review": false,
+      "prompt_ssml": "A giant finder defines every tricky word! Your parrot whispers: Dictionary in Hindi is <lang xml:lang='hi-IN'>शब्दकोश</lang>. <break time='300ms'/>. Say shabdakosh to open it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "ganit",
+      "prompt_ssml": "Recall Lock 1! Solve the dancing number gate—what is mathematics in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ga...",
+      "choice_hint_ssml": "Try saying ganit!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>गणित</lang>, ganit! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "bhasha",
+      "prompt_ssml": "Recall Lock 2! Link travelers with spoken words—say language in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with bh...",
+      "choice_hint_ssml": "Try saying bhasha!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>भाषा</lang>, bhasha! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "itihaas",
+      "prompt_ssml": "Recall Lock 3! Read ancient scrolls of kings—what is history in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with it...",
+      "choice_hint_ssml": "Try saying itihaas!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>इतिहास</lang>, itihaas! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "shabdakosh",
+      "prompt_ssml": "Recall Lock 4! Look up a tricky word's meaning—say dictionary in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with sh...",
+      "choice_hint_ssml": "Try saying shabdakosh!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>शब्दकोश</lang>, shabdakosh! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

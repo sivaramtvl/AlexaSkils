@@ -1,0 +1,2081 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="graphite" data-mode="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0B0B0C" id="metaThemeColor" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <link rel="icon" type="image/svg+xml" href="spv-logo.svg" />
+  <link rel="manifest" href="manifest.json" />
+  <title>SPV Alexa</title>
+  <style>
+    /* Kaapu Design Tokens */
+    :root,
+    [data-theme="graphite"][data-mode="light"] {
+      --bg: #F5F5F7; --surface: #FEFEFE; --raised: #F9F9FA;
+      --border: #E2E2E4; --border-strong: #CDCDD0;
+      --text: #18181B; --muted: #515157; --faint: #646468;
+      --primary: #047857; --on-primary: #FFFFFF;
+      --inflow: #15803D; --warn: #B45309; --danger: #B91C1C; --focus: #1D4ED8; --review: #6D28D9;
+    }
+    [data-theme="graphite"][data-mode="dark"] {
+      --bg: #0B0B0C; --surface: #121214; --raised: #1A1A1C;
+      --border: #28282A; --border-strong: #3E3E42;
+      --text: #F4F4F5; --muted: #AEAEB2; --faint: #929296;
+      --primary: #34D399; --on-primary: #0B0B0C;
+      --inflow: #4ADE80; --warn: #FBBF24; --danger: #F87171; --focus: #93C5FD; --review: #C4B5FD;
+    }
+    [data-theme="tulsi"][data-mode="light"] {
+      --bg: #F4F8F6; --surface: #FEFEFE; --raised: #F9FBFA;
+      --border: #DFE6E2; --border-strong: #CAD3CE;
+      --text: #151E19; --muted: #4D5B53; --faint: #606C65;
+      --primary: #15803D; --on-primary: #FFFFFF;
+      --inflow: #15803D; --warn: #B45309; --danger: #B91C1C; --focus: #1D4ED8; --review: #6D28D9;
+    }
+    [data-theme="tulsi"][data-mode="dark"] {
+      --bg: #0A0D0B; --surface: #111513; --raised: #181D1A;
+      --border: #252C28; --border-strong: #3B443F;
+      --text: #F4F6F5; --muted: #ABB5AF; --faint: #8E9A93;
+      --primary: #86EFAC; --on-primary: #0A0D0B;
+      --inflow: #4ADE80; --warn: #FBBF24; --danger: #F87171; --focus: #93C5FD; --review: #C4B5FD;
+    }
+    [data-theme="neel"][data-mode="light"] {
+      --bg: #F4F5F8; --surface: #FEFEFE; --raised: #F9F9FB;
+      --border: #DFE2E7; --border-strong: #C9CDD4;
+      --text: #15181E; --muted: #4D525C; --faint: #5F646D;
+      --primary: #1D4ED8; --on-primary: #FFFFFF;
+      --inflow: #15803D; --warn: #B45309; --danger: #B91C1C; --focus: #1D4ED8; --review: #6D28D9;
+    }
+    [data-theme="neel"][data-mode="dark"] {
+      --bg: #0A0B0D; --surface: #111215; --raised: #181A1D;
+      --border: #25282C; --border-strong: #3B3E45;
+      --text: #F4F4F6; --muted: #AAAEB5; --faint: #8D929A;
+      --primary: #93C5FD; --on-primary: #0A0B0D;
+      --inflow: #4ADE80; --warn: #FBBF24; --danger: #F87171; --focus: #93C5FD; --review: #C4B5FD;
+    }
+    [data-theme="jamun"][data-mode="light"] {
+      --bg: #F6F4F8; --surface: #FEFEFE; --raised: #FAF9FB;
+      --border: #E2DFE7; --border-strong: #CEC9D4;
+      --text: #19151E; --muted: #534D5C; --faint: #655F6D;
+      --primary: #6D28D9; --on-primary: #FFFFFF;
+      --inflow: #15803D; --warn: #B45309; --danger: #B91C1C; --focus: #1D4ED8; --review: #6D28D9;
+    }
+    [data-theme="jamun"][data-mode="dark"] {
+      --bg: #0B0A0D; --surface: #131115; --raised: #1A181D;
+      --border: #28252C; --border-strong: #3F3B45;
+      --text: #F5F4F6; --muted: #AFAAB5; --faint: #938D9A;
+      --primary: #C4B5FD; --on-primary: #0B0A0D;
+      --inflow: #4ADE80; --warn: #FBBF24; --danger: #F87171; --focus: #93C5FD; --review: #C4B5FD;
+    }
+    [data-theme="kesar"][data-mode="light"] {
+      --bg: #F8F6F4; --surface: #FEFEFE; --raised: #FBFAF9;
+      --border: #E7E3DF; --border-strong: #D4CEC9;
+      --text: #1E1915; --muted: #5C544D; --faint: #6D665F;
+      --primary: #C2410C; --on-primary: #FFFFFF;
+      --inflow: #15803D; --warn: #B45309; --danger: #B91C1C; --focus: #1D4ED8; --review: #6D28D9;
+    }
+    [data-theme="kesar"][data-mode="dark"] {
+      --bg: #0D0B0A; --surface: #151311; --raised: #1D1B18;
+      --border: #2C2925; --border-strong: #453F3B;
+      --text: #F6F5F4; --muted: #B5B0AA; --faint: #9A938D;
+      --primary: #FDBA74; --on-primary: #0D0B0A;
+      --inflow: #4ADE80; --warn: #FBBF24; --danger: #F87171; --focus: #93C5FD; --review: #C4B5FD;
+    }
+    [data-theme="samudra"][data-mode="light"] {
+      --bg: #F4F8F8; --surface: #FEFEFE; --raised: #F9FBFB;
+      --border: #DFE6E6; --border-strong: #CAD3D3;
+      --text: #151E1E; --muted: #4D5B5B; --faint: #5F6D6D;
+      --primary: #0F766E; --on-primary: #FFFFFF;
+      --inflow: #15803D; --warn: #B45309; --danger: #B91C1C; --focus: #1D4ED8; --review: #6D28D9;
+    }
+    [data-theme="samudra"][data-mode="dark"] {
+      --bg: #0A0D0D; --surface: #111515; --raised: #181D1D;
+      --border: #252C2C; --border-strong: #3B4444;
+      --text: #F4F6F6; --muted: #ABB5B5; --faint: #8E9A99;
+      --primary: #5EEAD4; --on-primary: #0A0D0D;
+      --inflow: #4ADE80; --warn: #FBBF24; --danger: #F87171; --focus: #93C5FD; --review: #C4B5FD;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      -webkit-font-smoothing: antialiased;
+    }
+    button, input { font-family: inherit; }
+    .tabular { font-variant-numeric: tabular-nums; }
+
+    /* App Shell */
+    .app-shell {
+      max-width: 440px;
+      min-height: 100vh;
+      margin: 0 auto;
+      background: var(--bg);
+      border-left: 1px solid var(--border);
+      border-right: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      position: relative;
+    }
+
+    /* Top Bar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 17px;
+      letter-spacing: -0.02em;
+      user-select: none;
+    }
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: var(--bg);
+      border: 1.5px solid color-mix(in srgb, var(--primary) 55%, var(--border));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+    .brand-mark svg { width: 100%; height: 100%; display: block; }
+    .controls {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .chip-btn {
+      background: var(--raised);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 5px 10px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      user-select: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      transition: transform 0.1s ease, border-color 0.15s ease;
+    }
+    .chip-btn:active { transform: scale(0.96); }
+    .chip-btn.active {
+      background: var(--primary);
+      color: var(--on-primary);
+      border-color: var(--primary);
+    }
+    .chip-btn.live {
+      border-color: color-mix(in srgb, var(--primary) 45%, var(--border));
+      color: var(--primary);
+    }
+    .chip-btn.err {
+      border-color: var(--danger);
+      color: var(--danger);
+      background: color-mix(in srgb, var(--danger) 12%, var(--raised));
+    }
+    .icon-btn {
+      width: 30px;
+      height: 30px;
+      border-radius: 999px;
+      background: var(--raised);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      padding: 0;
+      transition: transform 0.1s ease;
+    }
+    .icon-btn:active { transform: scale(0.92); }
+    .icon-btn svg { width: 15px; height: 15px; }
+
+    /* Content */
+    .content {
+      flex: 1;
+      padding: 14px 16px 96px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .screen { display: flex; flex-direction: column; gap: 12px; }
+    .screen.hidden { display: none; }
+
+    .section-hdr {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--faint);
+      padding: 4px 2px 0;
+    }
+
+    /* Cards */
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 16px;
+    }
+    .card.interactive {
+      cursor: pointer;
+      user-select: none;
+      transition: transform 0.1s ease, border-color 0.15s ease;
+    }
+    .card.interactive:active { transform: scale(0.985); }
+    .card.hero {
+      border-color: color-mix(in srgb, var(--primary) 55%, var(--border));
+      background: color-mix(in srgb, var(--primary) 7%, var(--surface));
+    }
+    .card.err-banner {
+      border-color: var(--danger);
+      background: color-mix(in srgb, var(--danger) 10%, var(--surface));
+      color: var(--danger);
+      font-size: 13px;
+      display: none;
+      padding: 10px 14px;
+    }
+    .card.err-banner.open { display: block; }
+
+    .lbl-upper {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--primary);
+    }
+    .hero-amount {
+      font-size: 32px;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+      margin: 4px 0 2px;
+    }
+    .muted { color: var(--muted); font-size: 13px; }
+    .faint { color: var(--faint); font-size: 12px; }
+    .row-between {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--raised);
+      color: var(--text);
+      white-space: nowrap;
+    }
+    .pill.primary {
+      background: color-mix(in srgb, var(--primary) 14%, var(--raised));
+      color: var(--primary);
+      border-color: color-mix(in srgb, var(--primary) 35%, var(--border));
+    }
+    .pill.warn { color: var(--warn); border-color: color-mix(in srgb, var(--warn) 45%, var(--border)); }
+    .pill.danger { color: var(--danger); border-color: color-mix(in srgb, var(--danger) 45%, var(--border)); }
+
+    /* Skill Rows */
+    .tx-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 12px 14px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      cursor: pointer;
+      user-select: none;
+      transition: transform 0.1s ease, border-color 0.15s ease;
+    }
+    .tx-row:active { transform: scale(0.985); }
+    .skill-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .skill-icon svg { width: 18px; height: 18px; }
+    .tx-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      display: inline-block;
+      flex-shrink: 0;
+    }
+    .progress-track {
+      width: 100%;
+      height: 5px;
+      background: var(--raised);
+      border-radius: 999px;
+      overflow: hidden;
+      margin-top: 8px;
+      border: 1px solid var(--border);
+    }
+    .progress-fill {
+      height: 100%;
+      border-radius: 999px;
+      transition: width 0.3s ease;
+    }
+
+    /* Buttons & Inputs */
+    .btn-primary {
+      width: 100%;
+      background: var(--primary);
+      color: var(--on-primary);
+      border: none;
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+      user-select: none;
+      transition: transform 0.1s ease, opacity 0.15s ease;
+    }
+    .btn-primary:active { transform: scale(0.98); }
+    .btn-outline {
+      width: 100%;
+      background: var(--raised);
+      color: var(--text);
+      border: 1px solid var(--border-strong);
+      border-radius: 12px;
+      padding: 11px 14px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      user-select: none;
+      transition: transform 0.1s ease;
+    }
+    .btn-outline:active { transform: scale(0.98); }
+    .btn-danger {
+      width: 100%;
+      background: var(--danger);
+      color: #FFFFFF;
+      border: none;
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+      user-select: none;
+    }
+    .btn-danger:active { transform: scale(0.98); }
+
+    .tabs { display: flex; gap: 6px; margin-bottom: 10px; }
+    .tab {
+      flex: 1;
+      padding: 9px 10px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      font-weight: 600;
+      cursor: pointer;
+      background: var(--raised);
+      color: var(--muted);
+      font-size: 13px;
+      user-select: none;
+      transition: transform 0.1s ease;
+    }
+    .tab:active { transform: scale(0.97); }
+    .tab.active {
+      background: var(--primary);
+      color: var(--on-primary);
+      border-color: var(--primary);
+    }
+    .date-input {
+      max-width: 128px;
+      padding: 8px 8px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--raised);
+      color: var(--text);
+      font-size: 12px;
+      font-weight: 600;
+      color-scheme: dark;
+    }
+    [data-mode="light"] .date-input { color-scheme: light; }
+
+    .grid4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+    .qbtn {
+      padding: 13px 0;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--raised);
+      color: var(--text);
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      user-select: none;
+      transition: transform 0.1s ease, border-color 0.15s ease;
+    }
+    .qbtn:active { transform: scale(0.95); }
+    .qbtn.selected {
+      border: 2px solid var(--primary);
+      background: color-mix(in srgb, var(--primary) 15%, var(--raised));
+      color: var(--primary);
+    }
+
+    /* Calendar */
+    .nav-btn {
+      background: var(--raised);
+      border: 1px solid var(--border);
+      color: var(--text);
+      width: 32px;
+      height: 32px;
+      border-radius: 999px;
+      cursor: pointer;
+      font-size: 17px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      user-select: none;
+    }
+    .nav-btn:active { transform: scale(0.92); }
+    .cal-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; margin-top: 4px; }
+    .cal-hdr {
+      text-align: center;
+      font-size: 11px;
+      color: var(--faint);
+      font-weight: 700;
+      padding-bottom: 4px;
+    }
+    .cal-cell {
+      border-radius: 11px;
+      padding: 6px 2px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      gap: 4px;
+      cursor: pointer;
+      border: 1px solid var(--border);
+      background: var(--raised);
+      color: var(--text);
+      min-height: 52px;
+      user-select: none;
+      transition: transform 0.1s ease;
+    }
+    .cal-cell:active { transform: scale(0.94); }
+    .cal-cell.today { box-shadow: 0 0 0 2px var(--primary); border-color: var(--primary); }
+    .cal-day { font-size: 12px; font-weight: 700; }
+    .cal-badge {
+      font-size: 10px;
+      font-weight: 800;
+      padding: 2px 7px;
+      border-radius: 999px;
+      line-height: 1.3;
+    }
+    .cal-badge.p0 { background: var(--border); color: var(--muted); }
+    .cal-badge.p1 { background: color-mix(in srgb, var(--primary) 20%, var(--surface)); color: var(--primary); }
+    .cal-badge.p2 { background: color-mix(in srgb, var(--focus) 20%, var(--surface)); color: var(--focus); }
+    .cal-badge.p3 { background: color-mix(in srgb, var(--review) 20%, var(--surface)); color: var(--review); }
+    .cal-badge.unlogged { border: 1px dashed var(--warn); color: var(--warn); }
+
+    /* More / Settings list */
+    .list-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 13px 2px;
+      border-bottom: 1px solid var(--border);
+      gap: 10px;
+      cursor: pointer;
+      user-select: none;
+    }
+    .list-row:last-child { border-bottom: none; padding-bottom: 2px; }
+    .list-row:first-child { padding-top: 2px; }
+    .chip-rail {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      padding-bottom: 2px;
+    }
+    .chip-rail::-webkit-scrollbar { display: none; }
+
+    /* Bottom Navigation */
+    .bottom-nav {
+      position: fixed;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 100%;
+      max-width: 440px;
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      border-left: 1px solid var(--border);
+      border-right: 1px solid var(--border);
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      align-items: center;
+      padding: 8px 6px calc(8px + env(safe-area-inset-bottom, 0px));
+      z-index: 30;
+    }
+    .nav-item {
+      background: none;
+      border: none;
+      color: var(--faint);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 3px;
+      font-size: 11px;
+      font-weight: 600;
+      cursor: pointer;
+      padding: 2px 0;
+      user-select: none;
+      transition: color 0.15s ease, transform 0.1s ease;
+    }
+    .nav-item:active { transform: scale(0.92); }
+    .nav-item svg { width: 20px; height: 20px; }
+    .nav-item.active { color: var(--primary); }
+    .nav-plus {
+      width: 42px;
+      height: 36px;
+      padding: 0;
+      border-radius: 11px;
+      background: var(--primary);
+      color: var(--on-primary);
+      border: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto;
+      cursor: pointer;
+      user-select: none;
+      transition: transform 0.1s ease;
+    }
+    .nav-plus:active { transform: scale(0.92); }
+    .nav-plus svg { width: 20px; height: 20px; }
+
+    /* Bottom Sheets */
+    .modal-bg {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.72);
+      display: none;
+      align-items: flex-end;
+      justify-content: center;
+      z-index: 50;
+    }
+    .modal-bg.open { display: flex; }
+    .modal {
+      width: 100%;
+      max-width: 440px;
+      background: var(--surface);
+      border-top: 1px solid var(--border-strong);
+      border-left: 1px solid var(--border);
+      border-right: 1px solid var(--border);
+      border-radius: 20px 20px 0 0;
+      padding: 10px 18px calc(20px + env(safe-area-inset-bottom, 0px));
+    }
+    .sheet-handle {
+      width: 36px;
+      height: 4px;
+      border-radius: 999px;
+      background: var(--border-strong);
+      margin: 0 auto 12px;
+    }
+    .sheet-hdr {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+    }
+    .sheet-title { font-size: 16px; font-weight: 700; }
+    .text-input {
+      width: 100%;
+      padding: 11px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border-strong);
+      background: var(--raised);
+      color: var(--text);
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 78px;
+      transform: translateX(-50%) translateY(16px);
+      background: var(--raised);
+      color: var(--text);
+      border: 1px solid var(--border-strong);
+      padding: 10px 16px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 60;
+      white-space: nowrap;
+      max-width: calc(100% - 32px);
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+  </style>
+</head>
+<body>
+  <div class="app-shell">
+    <!-- TOP BAR -->
+    <header class="topbar">
+      <div class="brand" onclick="switchTab('home')" style="cursor:pointer">
+        <div class="brand-mark" aria-label="SPV">
+          <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+            <rect width="120" height="120" fill="var(--bg)" />
+            <g font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="900" font-size="66" letter-spacing="-6">
+              <text x="13" y="80" fill="var(--primary)" fill-opacity="0.88">S</text>
+              <text x="64" y="92" fill="var(--text)" stroke="var(--bg)" stroke-width="8" stroke-linejoin="round" style="paint-order: stroke fill">V</text>
+              <text x="38" y="76" fill="var(--primary)" stroke="var(--bg)" stroke-width="9" stroke-linejoin="round" style="paint-order: stroke fill">P</text>
+            </g>
+          </svg>
+        </div>
+        <span>SPV Alexa</span>
+      </div>
+      <div class="controls">
+        <button class="chip-btn" id="authStatus" onclick="onStatusClick()">● Sign In</button>
+        <button class="icon-btn" title="Voice Commands & Help" onclick="openHelp()">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10" />
+            <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3" />
+            <line x1="12" y1="17" x2="12.01" y2="17" />
+          </svg>
+        </button>
+        <button class="icon-btn" title="Refresh from AWS" onclick="syncFromAWS()">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12a9 9 0 1 1-2.64-6.36" />
+            <polyline points="21 3 21 9 15 9" />
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <main class="content">
+      <div id="errBanner" class="card err-banner"></div>
+
+      <!-- TAB 1: HOME -->
+      <section id="tab-home" class="screen">
+        <div id="homeGreeting" style="font-size:20px;font-weight:800;letter-spacing:-0.02em;padding:2px 2px 0">Welcome</div>
+        <div class="section-hdr">Household</div>
+        <div class="card hero interactive" onclick="switchTab('milk')">
+          <div class="row-between">
+            <span class="lbl-upper">Milk Tracker</span>
+            <span class="pill primary" id="heroTodayPill">Today: ?</span>
+          </div>
+          <div class="row-between" style="align-items:flex-end;margin-top:6px">
+            <div>
+              <div class="hero-amount tabular" id="hubMilkAmt">₹0</div>
+              <div class="muted tabular" id="hubMilkSub">0 pkts · ₹22/pkt</div>
+            </div>
+            <span class="chip-btn" style="pointer-events:none">Open ›</span>
+          </div>
+        </div>
+
+        <div class="section-hdr" style="margin-top:4px">Learning Skills</div>
+
+        <div class="tx-row" onclick="openSkill('hindi')">
+          <div class="skill-icon" style="background:color-mix(in srgb,var(--warn) 16%,var(--raised));color:var(--warn)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+              <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+            </svg>
+          </div>
+          <div style="flex:1;min-width:0">
+            <div class="row-between">
+              <div style="font-size:15px;font-weight:700">OG HindiMaster</div>
+              <span class="pill tabular" id="hubHindiPill">L1 · S1</span>
+            </div>
+            <div class="faint tabular" style="margin-top:2px" id="hubHindiSub">0 learned · 0 mastered</div>
+            <div class="progress-track"><div class="progress-fill" id="hubHindiBar" style="width:0%;background:var(--warn)"></div></div>
+          </div>
+        </div>
+
+        <div class="tx-row" onclick="openSkill('geo')">
+          <div class="skill-icon" style="background:color-mix(in srgb,var(--focus) 16%,var(--raised));color:var(--focus)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10" />
+              <path d="M2 12h20" />
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+            </svg>
+          </div>
+          <div style="flex:1;min-width:0">
+            <div class="row-between">
+              <div style="font-size:15px;font-weight:700">World Explorer</div>
+              <span class="pill tabular" id="hubGeoPill">0 / 195</span>
+            </div>
+            <div class="faint tabular" style="margin-top:2px" id="hubGeoSub">0 Passport Stamps · Streak 0</div>
+            <div class="progress-track"><div class="progress-fill" id="hubGeoBar" style="width:0%;background:var(--focus)"></div></div>
+          </div>
+        </div>
+
+        <div class="tx-row" onclick="openSkill('maths')">
+          <div class="skill-icon" style="background:color-mix(in srgb,var(--review) 16%,var(--raised));color:var(--review)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+            </svg>
+          </div>
+          <div style="flex:1;min-width:0">
+            <div class="row-between">
+              <div style="font-size:15px;font-weight:700">OG MathsMaster</div>
+              <span class="pill tabular" id="hubMathsPill">Rookie</span>
+            </div>
+            <div class="faint tabular" style="margin-top:2px" id="hubMathsSub">0 XP · Level 1 · 0 Sprints</div>
+            <div class="progress-track"><div class="progress-fill" id="hubMathsBar" style="width:0%;background:var(--review)"></div></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 2: MILK TRACKER -->
+      <section id="tab-milk" class="screen hidden">
+        <div class="card hero">
+          <div class="row-between">
+            <div style="display:flex;align-items:center;gap:8px">
+              <button class="nav-btn" onclick="changeMonth(-1)">‹</button>
+              <div>
+                <div style="font-size:15px;font-weight:700" id="monthTitle">December 2026</div>
+                <div style="display:flex;gap:6px;margin-top:4px;align-items:center">
+                  <button class="chip-btn tabular" style="padding:3px 8px;font-size:11px" id="rateBtn" onclick="openRateSheet()">₹22/pkt ✎</button>
+                  <span id="paidBadge" class="pill primary" style="display:none">PAID ✓</span>
+                </div>
+              </div>
+              <button class="nav-btn" onclick="changeMonth(1)">›</button>
+            </div>
+            <div style="text-align:right">
+              <div style="font-size:22px;font-weight:800;color:var(--primary)" class="tabular" id="totalPkts">0 pkts</div>
+              <div class="muted tabular" style="font-weight:600" id="totalAmt">₹0</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="tabs">
+            <button class="tab active" id="tabToday" onclick="setTargetDate(today)">Today</button>
+            <button class="tab" id="tabYest" onclick="setTargetDate(yest)">Yesterday</button>
+            <input type="date" id="customDateInput" class="date-input" onchange="setTargetDate(this.value)" />
+          </div>
+          <div class="grid4">
+            <button class="qbtn" onclick="logPkt(0)" id="b0">0 · None</button>
+            <button class="qbtn" onclick="logPkt(1)" id="b1">1</button>
+            <button class="qbtn" onclick="logPkt(2)" id="b2">2</button>
+            <button class="qbtn" onclick="logPkt(3)" id="b3">3</button>
+          </div>
+        </div>
+
+        <div class="card" style="padding:12px">
+          <div class="cal-grid" id="calGrid"></div>
+        </div>
+
+        <div style="display:flex;gap:8px">
+          <button class="btn-primary" style="flex:1" onclick="shareBill()">Share WhatsApp</button>
+          <button class="btn-outline" style="flex:1" id="payMonthBtn" onclick="onPayMonthClick()">Mark Month PAID</button>
+        </div>
+      </section>
+
+      <!-- TAB 3: SKILLS -->
+      <section id="tab-skills" class="screen hidden">
+        <div class="section-hdr">Alexa Skills</div>
+        <div id="skillsList" style="display:flex;flex-direction:column;gap:12px"></div>
+      </section>
+
+      <!-- SKILL DETAIL SUB-SCREEN -->
+      <section id="tab-skill-detail" class="screen hidden">
+        <button class="chip-btn" style="align-self:flex-start" onclick="switchTab(prevTab)">← Back</button>
+        <div id="skillContent" style="display:flex;flex-direction:column;gap:12px"></div>
+      </section>
+
+      <!-- VOICE COMMANDS & HELP FULL PAGE -->
+      <section id="tab-help" class="screen hidden">
+        <button class="chip-btn" style="align-self:flex-start" onclick="switchTab(prevTab || 'home')">← Back</button>
+        <div style="padding:2px 2px 0">
+          <div style="font-size:20px;font-weight:800;letter-spacing:-0.02em">Voice Commands &amp; Help</div>
+          <div class="faint" style="margin-top:2px">Echo Plus (en-IN) quick reference for all SPV Alexa skills</div>
+        </div>
+        <div class="card" style="padding:12px 14px">
+          <div class="section-hdr" style="padding:0 0 8px">Jump to Skill</div>
+          <div id="helpToc" style="display:flex;flex-direction:column"></div>
+        </div>
+        <div id="helpSections" style="display:flex;flex-direction:column;gap:12px"></div>
+      </section>
+
+      <!-- TAB 4: MORE -->
+      <section id="tab-more" class="screen hidden">
+        <div class="section-hdr">Preferences</div>
+        <div class="card">
+          <div class="row-between" style="margin-bottom:10px">
+            <div>
+              <div style="font-size:14px;font-weight:700">Appearance</div>
+              <div class="faint">Dark or light surface</div>
+            </div>
+            <div style="display:flex;gap:6px">
+              <button class="chip-btn" id="modeDarkBtn" onclick="setMode('dark')">Dark</button>
+              <button class="chip-btn" id="modeLightBtn" onclick="setMode('light')">Light</button>
+            </div>
+          </div>
+          <div class="faint" style="margin-bottom:6px">Accent theme</div>
+          <div class="chip-rail" id="themeRail"></div>
+        </div>
+
+        <div class="section-hdr">Milk Tracker</div>
+        <div class="card">
+          <div class="list-row" onclick="openRateSheet()">
+            <div>
+              <div style="font-size:14px;font-weight:600">Default Packet Rate</div>
+              <div class="faint">Applies to newly logged days</div>
+            </div>
+            <span class="pill primary tabular" id="moreRatePill">₹22/pkt ›</span>
+          </div>
+        </div>
+
+        <div class="section-hdr">Help</div>
+        <div class="card">
+          <div class="list-row" onclick="openHelp()">
+            <div>
+              <div style="font-size:14px;font-weight:600">Voice Commands &amp; Help</div>
+              <div class="faint">Guide for Milk, Hindi, World &amp; Maths skills</div>
+            </div>
+            <span class="faint">›</span>
+          </div>
+        </div>
+
+        <div class="section-hdr">Account</div>
+        <div class="card">
+          <div class="list-row" style="cursor:default">
+            <div>
+              <div style="font-size:14px;font-weight:600">Household User</div>
+              <div class="faint" id="moreUserLabel">Not signed in</div>
+            </div>
+            <span class="pill" id="moreStatusPill">Offline</span>
+          </div>
+          <div class="list-row" onclick="syncFromAWS()">
+            <div>
+              <div style="font-size:14px;font-weight:600">Sync with AWS</div>
+              <div class="faint">Refresh Milk & all skill summaries</div>
+            </div>
+            <span class="faint">›</span>
+          </div>
+          <div class="list-row" onclick="onAccountAction()">
+            <div style="font-size:14px;font-weight:600;color:var(--danger)" id="moreAuthAction">Sign In</div>
+            <span class="faint">›</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FIXED BOTTOM NAV -->
+    <nav class="bottom-nav">
+      <button class="nav-item active" id="nav-home" onclick="switchTab('home')">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M3 10.5 12 3l9 7.5" />
+          <path d="M5 9.5V20h14V9.5" />
+        </svg>
+        <span>Home</span>
+      </button>
+      <button class="nav-item" id="nav-milk" onclick="switchTab('milk')">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3" y="4" width="18" height="18" rx="2" />
+          <line x1="16" y1="2" x2="16" y2="6" />
+          <line x1="8" y1="2" x2="8" y2="6" />
+          <line x1="3" y1="10" x2="21" y2="10" />
+        </svg>
+        <span>Milk</span>
+      </button>
+      <button class="nav-plus" title="Quick Log Milk" onclick="openQuickLog()">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round">
+          <line x1="12" y1="5" x2="12" y2="19" />
+          <line x1="5" y1="12" x2="19" y2="12" />
+        </svg>
+      </button>
+      <button class="nav-item" id="nav-skills" onclick="switchTab('skills')">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3" y="3" width="7" height="7" rx="1.5" />
+          <rect x="14" y="3" width="7" height="7" rx="1.5" />
+          <rect x="3" y="14" width="7" height="7" rx="1.5" />
+          <rect x="14" y="14" width="7" height="7" rx="1.5" />
+        </svg>
+        <span>Skills</span>
+      </button>
+      <button class="nav-item" id="nav-more" onclick="switchTab('more')">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="5" cy="12" r="1.5" fill="currentColor" />
+          <circle cx="12" cy="12" r="1.5" fill="currentColor" />
+          <circle cx="19" cy="12" r="1.5" fill="currentColor" />
+        </svg>
+        <span>More</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- TOAST -->
+  <div id="toast" class="toast"></div>
+
+  <!-- SHEET: COGNITO SIGN IN -->
+  <div class="modal-bg" id="loginSheet" onclick="if(event.target===this)closeSheet('loginSheet')">
+    <div class="modal">
+      <div class="sheet-handle"></div>
+      <div class="sheet-hdr">
+        <div class="sheet-title">Sign In to SPV Alexa</div>
+        <button class="chip-btn" onclick="closeSheet('loginSheet')">Close</button>
+      </div>
+      <input id="loginUser" class="text-input" placeholder="Username" value="Sivaram" />
+      <input id="loginPass" class="text-input" type="password" placeholder="Password" onkeydown="if(event.key==='Enter')doLogin()" />
+      <button class="btn-primary" onclick="doLogin()">Sign In</button>
+    </div>
+  </div>
+
+  <!-- SHEET: QUICK LOG (FAB) -->
+  <div class="modal-bg" id="quickLogSheet" onclick="if(event.target===this)closeSheet('quickLogSheet')">
+    <div class="modal">
+      <div class="sheet-handle"></div>
+      <div class="sheet-hdr">
+        <div class="sheet-title">Quick Log Milk</div>
+        <button class="chip-btn" onclick="closeSheet('quickLogSheet')">Close</button>
+      </div>
+      <div class="tabs">
+        <button class="tab active" id="qlToday" onclick="setQuickLogDate(today)">Today</button>
+        <button class="tab" id="qlYest" onclick="setQuickLogDate(yest)">Yesterday</button>
+      </div>
+      <div class="grid4">
+        <button class="qbtn" id="q0" onclick="submitQuickLog(0)">0 · None</button>
+        <button class="qbtn" id="q1" onclick="submitQuickLog(1)">1</button>
+        <button class="qbtn" id="q2" onclick="submitQuickLog(2)">2</button>
+        <button class="qbtn" id="q3" onclick="submitQuickLog(3)">3</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- SHEET: DAY EDITOR -->
+  <div class="modal-bg" id="daySheet" onclick="if(event.target===this)closeSheet('daySheet')">
+    <div class="modal">
+      <div class="sheet-handle"></div>
+      <div class="sheet-hdr">
+        <div>
+          <div class="sheet-title" id="modalDate">Edit Date</div>
+          <div class="faint" id="modalMeta">Tap packet count</div>
+        </div>
+        <button class="chip-btn" onclick="closeSheet('daySheet')">Close</button>
+      </div>
+      <div class="grid4">
+        <button class="qbtn" id="m0" onclick="setModalPkt(0)">0</button>
+        <button class="qbtn" id="m1" onclick="setModalPkt(1)">1</button>
+        <button class="qbtn" id="m2" onclick="setModalPkt(2)">2</button>
+        <button class="qbtn" id="m3" onclick="setModalPkt(3)">3</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- SHEET: RATE EDITOR -->
+  <div class="modal-bg" id="rateSheet" onclick="if(event.target===this)closeSheet('rateSheet')">
+    <div class="modal">
+      <div class="sheet-handle"></div>
+      <div class="sheet-hdr">
+        <div>
+          <div class="sheet-title">Milk Packet Rate</div>
+          <div class="faint">Applies to future entries only</div>
+        </div>
+        <button class="chip-btn" onclick="closeSheet('rateSheet')">Close</button>
+      </div>
+      <div class="chip-rail" style="margin-bottom:12px">
+        <button class="chip-btn tabular" onclick="saveRate(20)">₹20</button>
+        <button class="chip-btn tabular" onclick="saveRate(22)">₹22</button>
+        <button class="chip-btn tabular" onclick="saveRate(24)">₹24</button>
+        <button class="chip-btn tabular" onclick="saveRate(26)">₹26</button>
+        <button class="chip-btn tabular" onclick="saveRate(30)">₹30</button>
+      </div>
+      <input id="rateInput" class="text-input tabular" type="number" min="1" step="1" placeholder="Custom rate (₹)" />
+      <button class="btn-primary" onclick="saveRate(Number(document.getElementById('rateInput').value))">Save Rate</button>
+    </div>
+  </div>
+
+  <!-- SHEET: CONFIRM UNPAY -->
+  <div class="modal-bg" id="confirmUnpaySheet" onclick="if(event.target===this)closeSheet('confirmUnpaySheet')">
+    <div class="modal">
+      <div class="sheet-handle"></div>
+      <div class="sheet-hdr">
+        <div class="sheet-title" id="unpayTitle">Unmark Month PAID?</div>
+        <button class="chip-btn" onclick="closeSheet('confirmUnpaySheet')">Close</button>
+      </div>
+      <div class="muted" style="margin-bottom:14px">This removes the PAID record in DynamoDB for this month. Your logged entries will stay intact.</div>
+      <div style="display:flex;gap:8px">
+        <button class="btn-outline" style="flex:1" onclick="closeSheet('confirmUnpaySheet')">Cancel</button>
+        <button class="btn-danger" style="flex:1" onclick="confirmUnpayMonth()">Unmark PAID</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const API_URL = 'https://mwms9rxcea.execute-api.us-east-1.amazonaws.com';
+    const CLIENT_ID = '2ej9i0ub66o9698mgq9j4pap8t';
+    const THEMES = ['graphite', 'tulsi', 'neel', 'jamun', 'kesar', 'samudra'];
+
+    let token = localStorage.getItem('myalexa_token') || '';
+    let userName = localStorage.getItem('myalexa_user') || 'Sivaram';
+    let RATE = 22;
+    const today = new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Kolkata' });
+    const yest = new Date(Date.now() - 86400000).toLocaleDateString('en-CA', { timeZone: 'Asia/Kolkata' });
+    let activeDate = today;
+    let quickLogDate = today;
+    let viewYear = parseInt(today.slice(0, 4), 10);
+    let viewMonth = parseInt(today.slice(5, 7), 10);
+    let modalTargetDate = null;
+    let currentTab = 'home';
+    let prevTab = 'home';
+    let toastTimer = null;
+
+    const entries = {};
+    const paidMonths = {};
+    let liveSkills = { hindi: null, geo: null, maths: null };
+    let syncState = 'signed_out';
+
+    document.getElementById('customDateInput').value = today;
+
+    // Theme & Mode
+    function applyTheme(theme, mode) {
+      const t = THEMES.includes(theme) ? theme : 'graphite';
+      const m = mode === 'light' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', t);
+      document.documentElement.setAttribute('data-mode', m);
+      localStorage.setItem('myalexa_theme', t);
+      localStorage.setItem('myalexa_mode', m);
+      const bg = getComputedStyle(document.documentElement).getPropertyValue('--bg').trim();
+      document.getElementById('metaThemeColor').setAttribute('content', bg);
+      document.getElementById('modeDarkBtn').className = 'chip-btn' + (m === 'dark' ? ' active' : '');
+      document.getElementById('modeLightBtn').className = 'chip-btn' + (m === 'light' ? ' active' : '');
+      renderThemeRail(t);
+    }
+    function setMode(m) {
+      applyTheme(localStorage.getItem('myalexa_theme') || 'graphite', m);
+    }
+    function setTheme(t) {
+      applyTheme(t, localStorage.getItem('myalexa_mode') || 'dark');
+    }
+    function renderThemeRail(active) {
+      const rail = document.getElementById('themeRail');
+      rail.innerHTML = THEMES.map((t) => {
+        const label = t.charAt(0).toUpperCase() + t.slice(1);
+        return `<button class="chip-btn${t === active ? ' active' : ''}" onclick="setTheme('${t}')">${label}</button>`;
+      }).join('');
+    }
+    applyTheme(localStorage.getItem('myalexa_theme') || 'graphite', localStorage.getItem('myalexa_mode') || 'dark');
+
+    // UI Helpers
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove('show'), 2400);
+    }
+    function showError(msg) {
+      const el = document.getElementById('errBanner');
+      el.textContent = `⚠ ${msg}`;
+      el.classList.add('open');
+    }
+    function clearError() {
+      const el = document.getElementById('errBanner');
+      el.textContent = '';
+      el.classList.remove('open');
+    }
+    function openSheet(id) { document.getElementById(id).classList.add('open'); }
+    function closeSheet(id) { document.getElementById(id).classList.remove('open'); }
+
+    function updateStatusPill() {
+      const pill = document.getElementById('authStatus');
+      const moreStatus = document.getElementById('moreStatusPill');
+      const moreUser = document.getElementById('moreUserLabel');
+      const moreAction = document.getElementById('moreAuthAction');
+      const homeGreeting = document.getElementById('homeGreeting');
+      if (homeGreeting) homeGreeting.textContent = token ? `Hello, ${userName}` : 'Welcome';
+      pill.className = 'chip-btn';
+      moreStatus.className = 'pill';
+      if (!token || syncState === 'signed_out') {
+        pill.textContent = '● Sign In';
+        moreStatus.textContent = 'Offline';
+        moreUser.textContent = 'Not signed in';
+        moreAction.textContent = 'Sign In';
+        moreAction.style.color = 'var(--primary)';
+      } else if (syncState === 'syncing') {
+        pill.textContent = '● Syncing…';
+        moreStatus.textContent = 'Syncing';
+        moreUser.textContent = userName;
+        moreAction.textContent = 'Sign Out';
+        moreAction.style.color = 'var(--danger)';
+      } else if (syncState === 'error') {
+        pill.textContent = '● Sync Error';
+        pill.classList.add('err');
+        moreStatus.textContent = 'Error';
+        moreStatus.classList.add('danger');
+        moreUser.textContent = userName;
+        moreAction.textContent = 'Sign Out';
+        moreAction.style.color = 'var(--danger)';
+      } else {
+        pill.textContent = '● Live';
+        pill.classList.add('live');
+        moreStatus.textContent = 'Live';
+        moreStatus.classList.add('primary');
+        moreUser.textContent = userName;
+        moreAction.textContent = 'Sign Out';
+        moreAction.style.color = 'var(--danger)';
+      }
+    }
+
+    function onStatusClick() {
+      if (!token) openSheet('loginSheet');
+      else syncFromAWS();
+    }
+    function onAccountAction() {
+      if (!token) { openSheet('loginSheet'); return; }
+      token = '';
+      localStorage.removeItem('myalexa_token');
+      syncState = 'signed_out';
+      updateStatusPill();
+      showToast('Signed out');
+      openSheet('loginSheet');
+    }
+
+    // Navigation
+    function switchTab(tab) {
+      const isSub = tab === 'skill-detail' || tab === 'help';
+      if (!isSub) {
+        prevTab = (currentTab === 'skill-detail' || currentTab === 'help') ? prevTab : currentTab;
+        currentTab = tab;
+      } else {
+        if (currentTab !== 'skill-detail' && currentTab !== 'help') prevTab = currentTab;
+        currentTab = tab;
+      }
+      ['home', 'milk', 'skills', 'skill-detail', 'help', 'more'].forEach((id) => {
+        document.getElementById('tab-' + id).classList.toggle('hidden', id !== tab);
+      });
+      ['home', 'milk', 'skills', 'more'].forEach((id) => {
+        const nav = document.getElementById('nav-' + id);
+        if (nav) nav.classList.toggle('active', id === tab || (isSub && id === prevTab));
+      });
+      render();
+      window.scrollTo({ top: 0, behavior: 'instant' });
+    }
+
+    // Auth & API
+    async function doLogin() {
+      const u = document.getElementById('loginUser').value.trim();
+      const p = document.getElementById('loginPass').value;
+      try {
+        const res = await fetch('https://cognito-idp.us-east-1.amazonaws.com/', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/x-amz-json-1.1',
+            'X-Amz-Target': 'AWSCognitoIdentityProviderService.InitiateAuth'
+          },
+          body: JSON.stringify({
+            AuthFlow: 'USER_PASSWORD_AUTH',
+            ClientId: CLIENT_ID,
+            AuthParameters: { USERNAME: u, PASSWORD: p }
+          })
+        });
+        const data = await res.json();
+        if (data.AuthenticationResult?.AccessToken) {
+          token = data.AuthenticationResult.AccessToken;
+          userName = u || 'Sivaram';
+          localStorage.setItem('myalexa_token', token);
+          localStorage.setItem('myalexa_user', userName);
+          closeSheet('loginSheet');
+          showToast('Signed in');
+          await syncFromAWS();
+        } else {
+          showToast(data.message || 'Sign in failed');
+        }
+      } catch (err) {
+        showToast(err.message || 'Network error');
+      }
+    }
+
+    async function api(path, opts = {}) {
+      if (!token) return null;
+      const res = await fetch(`${API_URL}${path}`, {
+        ...opts,
+        headers: { 'Authorization': `Bearer ${token}`, 'Content-Type': 'application/json', ...(opts.headers || {}) }
+      });
+      if (res.status === 401) {
+        token = '';
+        localStorage.removeItem('myalexa_token');
+        syncState = 'signed_out';
+        updateStatusPill();
+        openSheet('loginSheet');
+        return null;
+      }
+      if (!res.ok) throw new Error(`HTTP ${res.status} on ${path}`);
+      return await res.json();
+    }
+
+    function monthBounds(ym) {
+      const [y, m] = ym.split('-').map(Number);
+      const lastDay = new Date(Date.UTC(y, m, 0)).getUTCDate();
+      return { from: `${ym}-01`, to: `${ym}-${String(lastDay).padStart(2, '0')}` };
+    }
+
+    async function syncMonth(ym) {
+      if (!token) return null;
+      const { from, to } = monthBounds(ym);
+      const milk = await api(`/v1/milk?from=${from}&to=${to}`);
+      if (!milk) return null;
+      if (milk.config?.default_price_per_packet) RATE = milk.config.default_price_per_packet;
+      Object.keys(entries).forEach((k) => { if (k.startsWith(ym)) delete entries[k]; });
+      (milk.entries || []).forEach((e) => {
+        entries[e.date] = { packets: e.packets, price: e.price_at_date, source: e.source };
+      });
+      if (milk.paid) paidMonths[ym] = milk.paid;
+      else delete paidMonths[ym];
+      render();
+      return milk;
+    }
+
+    async function syncFromAWS() {
+      if (!token) {
+        syncState = 'signed_out';
+        updateStatusPill();
+        return;
+      }
+      syncState = 'syncing';
+      updateStatusPill();
+      clearError();
+      const currentYm = `${viewYear}-${String(viewMonth).padStart(2, '0')}`;
+      try {
+        const [milk, hindi, geo, maths] = await Promise.all([
+          syncMonth(currentYm),
+          api('/v1/hindi/summary'),
+          api('/v1/geo/summary'),
+          api('/v1/maths/summary')
+        ]);
+        if (hindi) liveSkills.hindi = hindi;
+        if (geo) liveSkills.geo = geo;
+        if (maths) liveSkills.maths = maths;
+        if (!token) return;
+        if (milk || hindi || geo || maths) syncState = 'live';
+      } catch (err) {
+        syncState = 'error';
+        showError(err.message || 'Failed to sync with AWS API.');
+      }
+      updateStatusPill();
+      render();
+    }
+
+    // Milk Actions
+    function setTargetDate(d) {
+      if (!d) return;
+      activeDate = d;
+      document.getElementById('tabToday').className = 'tab' + (d === today ? ' active' : '');
+      document.getElementById('tabYest').className = 'tab' + (d === yest ? ' active' : '');
+      document.getElementById('customDateInput').value = d;
+      render();
+    }
+
+    function changeMonth(delta) {
+      viewMonth += delta;
+      if (viewMonth < 1) { viewMonth = 12; viewYear -= 1; }
+      if (viewMonth > 12) { viewMonth = 1; viewYear += 1; }
+      render();
+      if (token) {
+        const ym = `${viewYear}-${String(viewMonth).padStart(2, '0')}`;
+        syncMonth(ym).catch((err) => showError(err.message || 'Failed to load month'));
+      }
+    }
+
+    async function saveMilkEntry(target, n) {
+      const price = entries[target]?.price ?? RATE;
+      entries[target] = { packets: n, price, source: 'ui' };
+      render();
+      showToast(`Logged ${n} pkt${n === 1 ? '' : 's'} for ${target.slice(5)}`);
+      if (!token) return;
+      try {
+        clearError();
+        const saved = await api(`/v1/milk/${target}`, { method: 'PUT', body: JSON.stringify({ packets: n }) });
+        if (saved) {
+          entries[target] = { packets: saved.packets, price: saved.price_at_date, source: saved.source };
+          render();
+        }
+      } catch (err) {
+        showError(err.message || `Failed to save ${target}`);
+      }
+    }
+
+    function logPkt(n) { return saveMilkEntry(activeDate, n); }
+
+    // FAB Quick Log Sheet
+    function openQuickLog() {
+      quickLogDate = today;
+      updateQuickLogUI();
+      openSheet('quickLogSheet');
+    }
+    function setQuickLogDate(d) {
+      quickLogDate = d;
+      updateQuickLogUI();
+    }
+    function updateQuickLogUI() {
+      document.getElementById('qlToday').className = 'tab' + (quickLogDate === today ? ' active' : '');
+      document.getElementById('qlYest').className = 'tab' + (quickLogDate === yest ? ' active' : '');
+      const cur = entries[quickLogDate]?.packets;
+      [0, 1, 2, 3].forEach((n) => {
+        document.getElementById('q' + n).className = 'qbtn' + (cur === n ? ' selected' : '');
+      });
+    }
+    function submitQuickLog(n) {
+      closeSheet('quickLogSheet');
+      saveMilkEntry(quickLogDate, n);
+    }
+
+    // Day Sheet
+    function openModal(dateStr) {
+      modalTargetDate = dateStr;
+      const e = entries[dateStr];
+      document.getElementById('modalDate').textContent = dateStr;
+      document.getElementById('modalMeta').textContent = e
+        ? `${e.packets} pkt${e.packets === 1 ? '' : 's'} · ₹${e.price}/pkt · source: ${e.source}`
+        : `Unlogged · ₹${RATE}/pkt`;
+      [0, 1, 2, 3].forEach((n) => {
+        document.getElementById('m' + n).className = 'qbtn' + (e?.packets === n ? ' selected' : '');
+      });
+      openSheet('daySheet');
+    }
+    function setModalPkt(n) {
+      if (!modalTargetDate) return;
+      const target = modalTargetDate;
+      closeSheet('daySheet');
+      saveMilkEntry(target, n);
+    }
+
+    // Rate Sheet
+    function openRateSheet() {
+      document.getElementById('rateInput').value = RATE;
+      openSheet('rateSheet');
+    }
+    async function saveRate(num) {
+      if (!Number.isFinite(num) || num <= 0) {
+        showToast('Enter a valid rate');
+        return;
+      }
+      RATE = num;
+      closeSheet('rateSheet');
+      render();
+      showToast(`Default rate set to ₹${num}/pkt`);
+      if (!token) return;
+      try {
+        clearError();
+        await api('/v1/milk/config', { method: 'PUT', body: JSON.stringify({ default_price_per_packet: num }) });
+      } catch (err) {
+        showError(err.message || 'Failed to update milk rate');
+      }
+    }
+
+    // Pay Month
+    async function onPayMonthClick() {
+      const ym = `${viewYear}-${String(viewMonth).padStart(2, '0')}`;
+      if (paidMonths[ym]) {
+        document.getElementById('unpayTitle').textContent = `Unmark ${ym} PAID?`;
+        openSheet('confirmUnpaySheet');
+      } else {
+        paidMonths[ym] = { month: ym };
+        render();
+        showToast(`Marked ${ym} as PAID`);
+        if (!token) return;
+        try {
+          clearError();
+          const saved = await api('/v1/milk/pay-month', { method: 'POST', body: JSON.stringify({ month: ym }) });
+          if (saved) { paidMonths[ym] = saved; render(); }
+        } catch (err) {
+          showError(err.message || `Failed to mark ${ym} as paid`);
+        }
+      }
+    }
+    async function confirmUnpayMonth() {
+      const ym = `${viewYear}-${String(viewMonth).padStart(2, '0')}`;
+      closeSheet('confirmUnpaySheet');
+      delete paidMonths[ym];
+      render();
+      showToast(`Removed PAID status for ${ym}`);
+      if (!token) return;
+      try {
+        clearError();
+        await api(`/v1/milk/pay-month/${ym}`, { method: 'DELETE' });
+      } catch (err) {
+        showError(err.message || `Failed to unmark ${ym}`);
+      }
+    }
+
+    // WhatsApp Bill
+    function shareBill() {
+      const ym = `${viewYear}-${String(viewMonth).padStart(2, '0')}`;
+      const mEntries = Object.entries(entries).filter(([k]) => k.startsWith(ym));
+      const pkts = mEntries.reduce((a, [, e]) => a + e.packets, 0);
+      const amt = mEntries.reduce((a, [, e]) => a + e.packets * e.price, 0);
+      const skipped = mEntries.filter(([, e]) => e.packets === 0).map(([d]) => d.slice(8)).join(', ');
+      const extra = mEntries.filter(([, e]) => e.packets >= 2).map(([d, e]) => `${d.slice(8)}(${e.packets})`).join(', ');
+      let text = `Milk Bill (${ym})\nTotal: ${pkts} pkts · ₹${amt}`;
+      if (skipped) text += `\nSkipped: ${skipped}`;
+      if (extra) text += `\nExtra: ${extra}`;
+      if (navigator.clipboard?.writeText) {
+        navigator.clipboard.writeText(text).then(
+          () => showToast(`Copied bill: ${pkts} pkts · ₹${amt}`),
+          () => showToast(`${pkts} pkts · ₹${amt}`)
+        );
+      } else {
+        showToast(`${pkts} pkts · ₹${amt}`);
+      }
+    }
+
+    // Skill Detail
+    function openSkill(which) {
+      prevTab = currentTab === 'skill-detail' ? prevTab : currentTab;
+      const el = document.getElementById('skillContent');
+      const helpBtn = `<button class="btn-outline" onclick="openHelp('${which}')">Voice Commands &amp; Help</button>`;
+      if (which === 'maths') {
+        const m = liveSkills.maths || { rank: 'Rookie', xp: 0, current_level: 1, streak_days: 0, best_streak: 0, total_sprints: 0, badges: [], mode_stats: {}, last_mode_scores: {}, marathon_best: 0 };
+        const RANKS = [
+          { xp: 0, name: 'Rookie' },
+          { xp: 200, name: 'Spark' },
+          { xp: 500, name: 'Solver' },
+          { xp: 900, name: 'Strategist' },
+          { xp: 1400, name: 'Calculator' },
+          { xp: 2000, name: 'Math Wizard' },
+          { xp: 3000, name: 'Grandmaster' }
+        ];
+        const xp = m.xp || 0;
+        let curRank = RANKS[0];
+        let nextRank = null;
+        for (let i = 0; i < RANKS.length; i++) {
+          if (xp >= RANKS[i].xp) curRank = RANKS[i];
+          else { nextRank = RANKS[i]; break; }
+        }
+        const rankPct = nextRank
+          ? Math.min(100, Math.round(((xp - curRank.xp) / (nextRank.xp - curRank.xp)) * 100))
+          : 100;
+        const rankSub = nextRank
+          ? `${xp} / ${nextRank.xp} XP · ${nextRank.xp - xp} XP to ${nextRank.name}`
+          : 'Max Rank Achieved!';
+
+        const ms = m.mode_stats || {};
+        const ls = m.last_mode_scores || {};
+        const mc = m.mastered_counts || { SPEED_ARITHMETIC: 0, MONEY_CHANGE: 0, BLUFF_BUSTER: 0, total: 0, bank_total: 900, per_mode_total: 300, mode_totals: { SPEED_ARITHMETIC: 300, MONEY_CHANGE: 300, BLUFF_BUSTER: 300 } };
+        const bankTotal = mc.bank_total || 900;
+        const modeTotals = mc.mode_totals || { SPEED_ARITHMETIC: 300, MONEY_CHANGE: 300, BLUFF_BUSTER: 300 };
+        const modes = [
+          { key: 'SPEED_ARITHMETIC', label: 'Speed Math', color: 'var(--primary)' },
+          { key: 'MONEY_CHANGE', label: 'Money Mode', color: 'var(--warn)' },
+          { key: 'BLUFF_BUSTER', label: 'Bluff Buster', color: 'var(--focus)' }
+        ];
+        let totalCorrect = 0;
+        let totalAnswered = 0;
+        let displayBankTotal = 0;
+        modes.forEach((md) => {
+          const st = ms[md.key] || { correct: 0, answered: 0 };
+          const cor = st.correct || 0;
+          const modeTotal = modeTotals[md.key] || 300;
+          totalCorrect += cor;
+          totalAnswered += st.answered || 0;
+          displayBankTotal += Math.max(mc[md.key] || 0, Math.min(cor, modeTotal));
+        });
+        displayBankTotal = Math.min(bankTotal, displayBankTotal);
+        const overallAcc = totalAnswered > 0 ? Math.round((totalCorrect / totalAnswered) * 100) + '%' : '—';
+
+        const modeRowsHtml = modes.map((md, idx) => {
+          const st = ms[md.key] || { correct: 0, answered: 0 };
+          const ans = st.answered || 0;
+          const cor = st.correct || 0;
+          const pct = ans > 0 ? Math.round((cor / ans) * 100) : 0;
+          const barColor = ans === 0 ? 'var(--border)' : pct >= 80 ? 'var(--primary)' : pct >= 60 ? 'var(--warn)' : 'var(--danger)';
+          const lastScore = ls[md.key];
+          const pillText = lastScore !== null && lastScore !== undefined ? `Last: ${lastScore}/10` : 'Not played';
+          const pillCls = lastScore !== null && lastScore !== undefined ? 'pill primary tabular' : 'pill';
+          const modeTotal = modeTotals[md.key] || 300;
+          const modeBank = Math.max(mc[md.key] || 0, Math.min(cor, modeTotal));
+          const detailText = ans > 0 ? `${cor} / ${ans} correct (${pct}%) · Bank: ${modeBank} / ${modeTotal}` : `Not played yet · Bank: ${modeBank} / ${modeTotal}`;
+          const padTop = idx > 0 ? 'padding-top:12px;margin-top:12px;border-top:1px solid var(--border);' : '';
+          return `<div style="${padTop}">
+            <div class="row-between">
+              <div style="display:flex;align-items:center;gap:8px;font-size:14px;font-weight:700">
+                <span class="tx-dot" style="background:${md.color}"></span>
+                <span>${md.label}</span>
+              </div>
+              <span class="${pillCls}">${pillText}</span>
+            </div>
+            <div class="faint tabular" style="margin-top:4px">${detailText}</div>
+            <div class="progress-track"><div class="progress-fill" style="width:${pct}%;background:${barColor}"></div></div>
+          </div>`;
+        }).join('');
+
+        const unlockedSet = new Set((m.badges || []).map((b) => String(b)));
+        const moneyHits = (ms.MONEY_CHANGE?.correct || 0);
+        const bluffHits = (ms.BLUFF_BUSTER?.correct || 0);
+        const streakBest = Math.max(m.streak_days || 0, m.best_streak || 0);
+        const badgeDefs = [
+          { keys: ['first_gold', 'First Gold'], name: 'First Gold', hint: 'Score 9+/10 in a Sprint' },
+          { keys: ['shopkeeper', 'Shopkeeper'], name: 'Shopkeeper', hint: `${moneyHits} / 50 Money hits` },
+          { keys: ['lie_detector', 'Lie Detector'], name: 'Lie Detector', hint: `${bluffHits} / 50 Bluff hits` },
+          { keys: ['hat_trick', 'Hat Trick'], name: 'Hat Trick', hint: '3 Sprints ≥ 8/10' },
+          { keys: ['iron_streak_7', '7-Day Iron Streak'], name: '7-Day Streak', hint: `${streakBest} / 7 days` },
+          { keys: ['iron_streak_30', '30-Day Iron Streak'], name: '30-Day Streak', hint: `${streakBest} / 30 days` },
+          { keys: ['level_3_unlocked', 'Level 3 Unlocked'], name: 'Level 3', hint: `Currently Level ${m.current_level || 1}` }
+        ];
+        const badgesHtml = badgeDefs.map((b) => {
+          const isUnlocked = b.keys.some((k) => unlockedSet.has(k));
+          const cardStyle = isUnlocked
+            ? 'border-color:color-mix(in srgb,var(--primary) 50%,var(--border));background:color-mix(in srgb,var(--primary) 10%,var(--raised));'
+            : 'background:var(--raised);opacity:0.65;';
+          const statusText = isUnlocked ? '✓ Unlocked' : b.hint;
+          const statusColor = isUnlocked ? 'var(--primary)' : 'var(--faint)';
+          return `<div style="border:1px solid var(--border);border-radius:11px;padding:10px 11px;${cardStyle}">
+            <div style="font-size:13px;font-weight:700">${b.name}</div>
+            <div class="tabular" style="font-size:11px;margin-top:3px;color:${statusColor}">${statusText}</div>
+          </div>`;
+        }).join('');
+
+        el.innerHTML = `
+          <div class="card hero">
+            <div class="row-between">
+              <span class="lbl-upper">OG MathsMaster</span>
+              <span class="pill primary tabular">Level ${m.current_level || 1}</span>
+            </div>
+            <div class="hero-amount tabular">${xp} XP</div>
+            <div class="muted">${m.rank || curRank.name} · ${m.streak_days || 0}d streak (Best ${m.best_streak || 0}d)</div>
+            <div class="progress-track" style="height:6px;margin-top:10px"><div class="progress-fill" style="width:${rankPct}%;background:var(--primary)"></div></div>
+            <div class="faint tabular" style="margin-top:5px">${rankSub}</div>
+          </div>
+          <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px">
+            <div class="card" style="padding:11px 10px;text-align:center">
+              <div class="faint">Bank</div>
+              <div class="tabular" style="font-size:18px;font-weight:800;margin-top:2px">${displayBankTotal}/${bankTotal}</div>
+            </div>
+            <div class="card" style="padding:11px 10px;text-align:center">
+              <div class="faint">Accuracy</div>
+              <div class="tabular" style="font-size:20px;font-weight:800;color:var(--primary);margin-top:2px">${overallAcc}</div>
+            </div>
+            <div class="card" style="padding:11px 10px;text-align:center">
+              <div class="faint">Sprints</div>
+              <div class="tabular" style="font-size:20px;font-weight:800;margin-top:2px">${m.total_sprints || 0}</div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="section-hdr" style="padding:0 0 10px">Mode Progress</div>
+            ${modeRowsHtml}
+            <div style="padding-top:12px;margin-top:12px;border-top:1px solid var(--border)" class="row-between">
+              <div style="display:flex;align-items:center;gap:8px;font-size:14px;font-weight:700">
+                <span class="tx-dot" style="background:var(--review)"></span>
+                <span>Addition Marathon</span>
+              </div>
+              <span class="pill tabular">Best: ${m.marathon_best || 0} in a row</span>
+            </div>
+          </div>
+          <div class="card">
+            <div class="row-between" style="margin-bottom:10px">
+              <div class="section-hdr" style="padding:0">Trophy Room</div>
+              <span class="pill primary tabular">${unlockedSet.size} / ${badgeDefs.length}</span>
+            </div>
+            <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:8px">${badgesHtml}</div>
+          </div>${helpBtn}`;
+      } else if (which === 'geo') {
+        const g = liveSkills.geo || { stamped_count: 0, total_countries: 195, best_streak: 0, rapid_fire_best: 0, missed_count: 0, continents: null, review_list: [] };
+        const totalC = g.total_countries || 195;
+        const stampedC = g.stamped_count || 0;
+        const pct = Math.min(100, Math.round((stampedC / totalC) * 100));
+
+        const GEO_RANKS = [
+          { min: 0, name: 'Cadet' },
+          { min: 15, name: 'Navigator' },
+          { min: 40, name: 'Pilot' },
+          { min: 80, name: 'Captain' },
+          { min: 130, name: 'Globe Trotter' },
+          { min: 195, name: 'World Master' }
+        ];
+        let curRank = GEO_RANKS[0];
+        let nextRank = null;
+        for (let i = 0; i < GEO_RANKS.length; i++) {
+          if (stampedC >= GEO_RANKS[i].min) curRank = GEO_RANKS[i];
+          else { nextRank = GEO_RANKS[i]; break; }
+        }
+        const rankSub = nextRank
+          ? `${nextRank.min - stampedC} more stamps to ${nextRank.name}`
+          : 'All 195 countries stamped!';
+
+        const contData = g.continents || {
+          Asia: { stamped: 0, total: 48 },
+          Europe: { stamped: 0, total: 44 },
+          Africa: { stamped: 0, total: 54 },
+          'North America': { stamped: 0, total: 23 },
+          'South America': { stamped: 0, total: 12 },
+          Oceania: { stamped: 0, total: 14 }
+        };
+        const contColors = {
+          Asia: 'var(--warn)',
+          Europe: 'var(--focus)',
+          Africa: 'var(--primary)',
+          'North America': 'var(--review)',
+          'South America': 'var(--inflow)',
+          Oceania: 'var(--danger)'
+        };
+        const contRowsHtml = Object.entries(contData).map(([name, st], idx) => {
+          const cpct = st.total > 0 ? Math.round(((st.stamped || 0) / st.total) * 100) : 0;
+          const padTop = idx > 0 ? 'padding-top:10px;margin-top:10px;border-top:1px solid var(--border);' : '';
+          return `<div style="${padTop}">
+            <div class="row-between">
+              <div style="display:flex;align-items:center;gap:8px;font-size:13px;font-weight:700">
+                <span class="tx-dot" style="background:${contColors[name] || 'var(--focus)'}"></span>
+                <span>${name}</span>
+              </div>
+              <span class="faint tabular">${st.stamped || 0} / ${st.total} (${cpct}%)</span>
+            </div>
+            <div class="progress-track"><div class="progress-fill" style="width:${cpct}%;background:${contColors[name] || 'var(--focus)'}"></div></div>
+          </div>`;
+        }).join('');
+
+        const reviewItems = Array.isArray(g.review_list) ? g.review_list : [];
+        const reviewHtml = reviewItems.length > 0
+          ? reviewItems.map((r, idx) => {
+              const border = idx < reviewItems.length - 1 ? 'border-bottom:1px solid var(--border);' : '';
+              return `<div class="row-between" style="padding:8px 0;${border}">
+                <div>
+                  <div style="font-size:13px;font-weight:700">${r.country}</div>
+                  <div class="faint">${r.continent} · missed ${r.misses}×</div>
+                </div>
+                <span class="pill primary">${r.capital}</span>
+              </div>`;
+            }).join('')
+          : `<div class="faint">${g.missed_count > 0 ? `${g.missed_count} missed countries — deploy MyAlexaApi to view the list here.` : 'No missed countries yet — clean flight!'}</div>`;
+
+        const asiaDone = contData.Asia && contData.Asia.stamped >= contData.Asia.total;
+        const eurDone = contData.Europe && contData.Europe.stamped >= contData.Europe.total;
+        const afrDone = contData.Africa && contData.Africa.stamped >= contData.Africa.total;
+        const amOcStamped = (contData['North America']?.stamped || 0) + (contData['South America']?.stamped || 0) + (contData.Oceania?.stamped || 0);
+        const amOcTotal = (contData['North America']?.total || 23) + (contData['South America']?.total || 12) + (contData.Oceania?.total || 14);
+        const rfBest = g.rapid_fire_best || 0;
+        const geoBadges = [
+          { name: 'First Stamp', unlocked: stampedC >= 1, hint: 'Stamp 1 country' },
+          { name: 'Asia Master', unlocked: !!asiaDone, hint: `${contData.Asia?.stamped || 0} / ${contData.Asia?.total || 48}` },
+          { name: 'Europe Master', unlocked: !!eurDone, hint: `${contData.Europe?.stamped || 0} / ${contData.Europe?.total || 44}` },
+          { name: 'Africa Master', unlocked: !!afrDone, hint: `${contData.Africa?.stamped || 0} / ${contData.Africa?.total || 54}` },
+          { name: 'Americas & Oceania', unlocked: amOcStamped >= amOcTotal, hint: `${amOcStamped} / ${amOcTotal}` },
+          { name: 'Rapid Fire 10+', unlocked: rfBest >= 10, hint: `Best: ${rfBest} / 10` }
+        ];
+        const geoUnlocked = geoBadges.filter((b) => b.unlocked).length;
+        const geoBadgesHtml = geoBadges.map((b) => {
+          const cardStyle = b.unlocked
+            ? 'border-color:color-mix(in srgb,var(--primary) 50%,var(--border));background:color-mix(in srgb,var(--primary) 10%,var(--raised));'
+            : 'background:var(--raised);opacity:0.65;';
+          return `<div style="border:1px solid var(--border);border-radius:11px;padding:10px 11px;${cardStyle}">
+            <div style="font-size:13px;font-weight:700">${b.name}</div>
+            <div class="tabular" style="font-size:11px;margin-top:3px;color:${b.unlocked ? 'var(--primary)' : 'var(--faint)'}">${b.unlocked ? '✓ Unlocked' : b.hint}</div>
+          </div>`;
+        }).join('');
+
+        el.innerHTML = `
+          <div class="card hero">
+            <div class="row-between">
+              <span class="lbl-upper">World Explorer</span>
+              <span class="pill primary">${curRank.name}</span>
+            </div>
+            <div class="hero-amount tabular">${stampedC} / ${totalC}</div>
+            <div class="muted">Passport stamps collected (${pct}%) · Best streak: ${g.best_streak || 0}</div>
+            <div class="progress-track" style="height:6px;margin-top:10px"><div class="progress-fill" style="width:${pct}%;background:var(--focus)"></div></div>
+            <div class="faint tabular" style="margin-top:5px">${rankSub}</div>
+          </div>
+          <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px">
+            <div class="card" style="padding:11px 10px;text-align:center">
+              <div class="faint">Stamped</div>
+              <div class="tabular" style="font-size:18px;font-weight:800;margin-top:2px">${stampedC}/${totalC}</div>
+            </div>
+            <div class="card" style="padding:11px 10px;text-align:center">
+              <div class="faint">To Review</div>
+              <div class="tabular" style="font-size:20px;font-weight:800;color:var(--warn);margin-top:2px">${g.missed_count || 0}</div>
+            </div>
+            <div class="card" style="padding:11px 10px;text-align:center">
+              <div class="faint">Rapid Fire</div>
+              <div class="tabular" style="font-size:18px;font-weight:800;color:var(--focus);margin-top:2px">${rfBest}</div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="section-hdr" style="padding:0 0 10px">Continent Progress</div>
+            ${contRowsHtml}
+          </div>
+          <div class="card">
+            <div class="row-between" style="margin-bottom:6px">
+              <div class="section-hdr" style="padding:0">Countries to Review</div>
+              <span class="pill warn tabular">${g.missed_count || 0}</span>
+            </div>
+            ${reviewHtml}
+          </div>
+          <div class="card">
+            <div class="row-between" style="margin-bottom:10px">
+              <div class="section-hdr" style="padding:0">Trophy Room</div>
+              <span class="pill primary tabular">${geoUnlocked} / ${geoBadges.length}</span>
+            </div>
+            <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:8px">${geoBadgesHtml}</div>
+          </div>${helpBtn}`;
+      } else {
+        const h = liveSkills.hindi || { current_level: 1, current_short: 1, mastered_words: 0, learned_words: 0, completed_shorts: 0, completed_short_ids: [], passed_levels: [], review_words: [], struggling: 0, streak_days: 0, pending_level_quiz: false };
+        const lvl = h.current_level || 1;
+        const curShort = h.current_short || 1;
+        const doneCount = Math.min(15, h.completed_shorts || 0);
+        const pct = Math.min(100, Math.round((doneCount / 15) * 100));
+        const doneSet = new Set((h.completed_short_ids || []).map((x) => String(x)));
+        const passedLevels = Array.isArray(h.passed_levels) ? h.passed_levels : [];
+
+        const shortsGridHtml = Array.from({ length: 15 }, (_, i) => {
+          const s = i + 1;
+          const sid1 = `l${lvl}_s${String(s).padStart(2, '0')}`;
+          const sid2 = `${lvl}-${s}`;
+          const isDone = doneSet.has(sid1) || doneSet.has(sid2) || s < curShort;
+          const isCurrent = s === curShort;
+          const style = isCurrent
+            ? 'border:2px solid var(--warn);background:color-mix(in srgb,var(--warn) 14%,var(--raised));color:var(--warn);'
+            : isDone
+            ? 'border:1px solid color-mix(in srgb,var(--primary) 50%,var(--border));background:color-mix(in srgb,var(--primary) 16%,var(--raised));color:var(--primary);'
+            : 'border:1px solid var(--border);background:var(--raised);color:var(--faint);opacity:0.65;';
+          return `<div class="tabular" style="border-radius:10px;padding:9px 0;text-align:center;font-size:12px;font-weight:700;${style}">S${s}${isDone && !isCurrent ? ' ✓' : ''}</div>`;
+        }).join('');
+
+        const reviewWords = Array.isArray(h.review_words) ? h.review_words : [];
+        const reviewWordsHtml = reviewWords.length > 0
+          ? reviewWords.map((w, idx) => {
+              const border = idx < reviewWords.length - 1 ? 'border-bottom:1px solid var(--border);' : '';
+              return `<div class="row-between" style="padding:8px 0;${border}">
+                <div>
+                  <div style="font-size:13px;font-weight:700">${w.meaning} <span style="color:var(--muted);font-weight:500">· ${w.transliteration}</span></div>
+                  <div class="faint">Level ${w.level} · missed ${w.misses}×</div>
+                </div>
+                <span class="pill" style="font-size:13px">${w.devanagari || w.transliteration}</span>
+              </div>`;
+            }).join('')
+          : `<div class="faint">${h.struggling > 0 ? `${h.struggling} words to revise — deploy MyAlexaApi to view the Devanagari list here.` : 'No struggling words yet — great recall!'}</div>`;
+
+        const hindiBadges = [
+          { name: 'First Short', unlocked: doneCount >= 1, hint: `${doneCount} / 1 Short` },
+          { name: '10 Mastered', unlocked: (h.mastered_words || 0) >= 10, hint: `${h.mastered_words || 0} / 10 words` },
+          { name: '50 Mastered', unlocked: (h.mastered_words || 0) >= 50, hint: `${h.mastered_words || 0} / 50 words` },
+          { name: 'Level 1 Boss', unlocked: passedLevels.includes(1) || lvl > 1, hint: lvl === 1 ? `${doneCount} / 15 Shorts` : 'Passed' },
+          { name: '3-Day Streak', unlocked: (h.streak_days || 0) >= 3, hint: `${h.streak_days || 0} / 3 days` },
+          { name: '7-Day Streak', unlocked: (h.streak_days || 0) >= 7, hint: `${h.streak_days || 0} / 7 days` }
+        ];
+        const hindiUnlocked = hindiBadges.filter((b) => b.unlocked).length;
+        const hindiBadgesHtml = hindiBadges.map((b) => {
+          const cardStyle = b.unlocked
+            ? 'border-color:color-mix(in srgb,var(--primary) 50%,var(--border));background:color-mix(in srgb,var(--primary) 10%,var(--raised));'
+            : 'background:var(--raised);opacity:0.65;';
+          return `<div style="border:1px solid var(--border);border-radius:11px;padding:10px 11px;${cardStyle}">
+            <div style="font-size:13px;font-weight:700">${b.name}</div>
+            <div class="tabular" style="font-size:11px;margin-top:3px;color:${b.unlocked ? 'var(--primary)' : 'var(--faint)'}">${b.unlocked ? '✓ Unlocked' : b.hint}</div>
+          </div>`;
+        }).join('');
+
+        el.innerHTML = `
+          <div class="card hero">
+            <div class="row-between">
+              <span class="lbl-upper">OG HindiMaster</span>
+              <span class="pill warn tabular">${h.pending_level_quiz ? 'Boss Quiz Ready' : `Level ${lvl} · S${curShort}`}</span>
+            </div>
+            <div class="hero-amount tabular">${h.learned_words || 0} Learned</div>
+            <div class="muted">Level ${lvl} · Short ${curShort} of 15 · ${h.streak_days || 0}d streak</div>
+            <div class="progress-track" style="height:6px;margin-top:10px"><div class="progress-fill" style="width:${pct}%;background:var(--warn)"></div></div>
+            <div class="faint tabular" style="margin-top:5px">${doneCount} / 15 Shorts completed in Level ${lvl}</div>
+          </div>
+          <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px">
+            <div class="card" style="padding:11px 10px;text-align:center">
+              <div class="faint">Learned</div>
+              <div class="tabular" style="font-size:20px;font-weight:800;margin-top:2px">${h.learned_words || 0}</div>
+            </div>
+            <div class="card" style="padding:11px 10px;text-align:center">
+              <div class="faint">Mastered</div>
+              <div class="tabular" style="font-size:20px;font-weight:800;color:var(--primary);margin-top:2px">${h.mastered_words || 0}</div>
+            </div>
+            <div class="card" style="padding:11px 10px;text-align:center">
+              <div class="faint">To Revise</div>
+              <div class="tabular" style="font-size:20px;font-weight:800;color:var(--warn);margin-top:2px">${h.struggling || 0}</div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="row-between" style="margin-bottom:10px">
+              <div class="section-hdr" style="padding:0">Level ${lvl} Shorts Map</div>
+              <span class="faint tabular">${doneCount} / 15</span>
+            </div>
+            <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:7px">${shortsGridHtml}</div>
+          </div>
+          <div class="card">
+            <div class="row-between" style="margin-bottom:6px">
+              <div class="section-hdr" style="padding:0">Words to Revise</div>
+              <span class="pill warn tabular">${h.struggling || 0}</span>
+            </div>
+            ${reviewWordsHtml}
+          </div>
+          <div class="card">
+            <div class="row-between" style="margin-bottom:10px">
+              <div class="section-hdr" style="padding:0">Trophy Room</div>
+              <span class="pill primary tabular">${hindiUnlocked} / ${hindiBadges.length}</span>
+            </div>
+            <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:8px">${hindiBadgesHtml}</div>
+          </div>${helpBtn}`;
+      }
+      switchTab('skill-detail');
+    }
+
+    // Voice Commands & Help Sheet
+    const HELP_GUIDE = {
+      milk: {
+        label: 'Milk',
+        title: 'My Milk Tracker',
+        color: 'var(--primary)',
+        invoke: '"Alexa, open my milk tracker" or "Alexa, ask my milk tracker to log 1 packet today"',
+        commands: [
+          ['"Log 1 packet today"', 'Saves 1 packet for today (IST) at the active rate'],
+          ['"2 packets yesterday"', 'Updates yesterday directly with no duplicates'],
+          ['"No milk today"', 'Logs 0 packets (skipped day)'],
+          ['"Log 2 packets"', 'Logs 2 packets for today']
+        ],
+        note: 'Voice entries sync to the same MilkTracker table as this app and appear with source: alexa when you tap a date on the calendar.'
+      },
+      hindi: {
+        label: 'Hindi',
+        title: 'OG HindiMaster',
+        color: 'var(--warn)',
+        invoke: '"Alexa, open o g hindi master"',
+        commands: [
+          ['"Play magic doors" / "Yes"', '10 teaching scenes + 4 shuffled Recall Lock questions'],
+          ['"Revise level 1" / "Revise all"', 'Hands-free 5-word audio flashcards'],
+          ['"Test mode" / "Quiz me"', '10-word recall quiz'],
+          ['"Repeat"', 'Hear the current prompt again'],
+          ['"What does that mean?"', 'Translates Alexa’s Hindi praise'],
+          ['"Reset progress to level 1 short 1"', 'Backward-only safe reset (asks Yes/No to confirm)'],
+          ['"Admin profile"', 'Isolated test mode — say "Jump to level 7 short 5" then "Switch to default profile"'],
+          ['"Stop"', 'Saves progress and exits']
+        ],
+        note: 'Default profile saves Vinay’s daily progress separately from Admin mode so testing never overwrites it.'
+      },
+      geo: {
+        label: 'World',
+        title: 'World Explorer (OG GeoMaster)',
+        color: 'var(--focus)',
+        invoke: '"Alexa, open world explorer"',
+        commands: [
+          ['"Quick flight"', '10 mixed capitals from unmastered countries'],
+          ['"Flip mode"', 'Capital → country reverse quiz'],
+          ['"Bluff buster"', 'True/false decoy traps with instant reveal'],
+          ['"Quiz me on Europe"', 'Focus tour for any continent'],
+          ['"Revise missed"', 'Drills only the countries you previously missed'],
+          ['"Rapid fire"', 'Fast-paced endless streak round on known countries'],
+          ['"Repeat" / "Stop"', 'Replay question or exit cleanly']
+        ],
+        note: 'Covers all 195 UN sovereign states. Renamed from GeoMaster so en-IN Alexa doesn’t mishear "geo" as "Jio".'
+      },
+      maths: {
+        label: 'Maths',
+        title: 'OG MathsMaster',
+        color: 'var(--review)',
+        invoke: '"Alexa, open o g maths master"',
+        commands: [
+          ['"Speed math"', '10-question mental arithmetic Sprint'],
+          ['"Money mode"', 'Real-world ₹ rupee totals and change'],
+          ['"Bluff buster"', 'True/false math traps & estimation (say True/False, Yes/No, or Bluff)'],
+          ['"Addition marathon"', 'Endless addition run to build your best score'],
+          ['"Hold on" / "Wait" / "More time"', 'Gives an extra pause (~40s total) to think mentally'],
+          ['"Level 1" to "Level 4"', 'Switch difficulty level anytime (all 3 Sprint modes)'],
+          ['"Repeat" / "Stop"', 'Replay question or exit cleanly']
+        ],
+        note: '900 non-repeating curated questions (300 per Sprint mode across Levels 1–4) plus endless Addition Marathon. Earn XP up to Grandmaster (3,000 XP), unlock badges, and keep your IST daily streak.'
+      }
+    };
+
+    function openHelp(sectionKey = null) {
+      renderHelpPage();
+      switchTab('help');
+      if (sectionKey && HELP_GUIDE[sectionKey]) {
+        requestAnimationFrame(() => {
+          const target = document.getElementById('help-' + sectionKey);
+          if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+      }
+    }
+
+    function jumpToHelp(sectionKey) {
+      const target = document.getElementById('help-' + sectionKey);
+      if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    function openSkillFromHelp(key) {
+      if (key === 'milk') switchTab('milk');
+      else openSkill(key);
+    }
+
+    function renderHelpPage() {
+      const entriesList = Object.entries(HELP_GUIDE);
+      document.getElementById('helpToc').innerHTML = entriesList.map(([k, g], idx) => {
+        const border = idx < entriesList.length - 1 ? 'border-bottom:1px solid var(--border);' : '';
+        return `<a href="#help-${k}" onclick="event.preventDefault();jumpToHelp('${k}')" style="display:flex;align-items:center;justify-content:space-between;padding:9px 2px;${border}color:var(--text);text-decoration:none;font-size:13px;font-weight:600">
+          <span style="display:flex;align-items:center;gap:8px"><span class="tx-dot" style="background:${g.color}"></span><span>${g.title}</span></span>
+          <span style="color:var(--primary);font-size:12px">Jump ↓</span>
+        </a>`;
+      }).join('');
+
+      document.getElementById('helpSections').innerHTML = entriesList.map(([k, g]) => {
+        const rows = g.commands.map(([cmd, desc], idx) => {
+          const border = idx < g.commands.length - 1 ? 'border-bottom:1px solid var(--border);' : '';
+          return `<div style="padding:9px 0;${border}">
+            <div style="font-size:13px;font-weight:700;color:${g.color}">${cmd}</div>
+            <div class="faint" style="margin-top:2px">${desc}</div>
+          </div>`;
+        }).join('');
+        return `<div class="card" id="help-${k}" style="scroll-margin-top:68px">
+          <div class="row-between" style="margin-bottom:8px">
+            <div style="display:flex;align-items:center;gap:8px">
+              <span class="tx-dot" style="background:${g.color}"></span>
+              <div style="font-size:15px;font-weight:700">${g.title}</div>
+            </div>
+            <a href="#open-${k}" onclick="event.preventDefault();openSkillFromHelp('${k}')" style="font-size:12px;font-weight:600;color:var(--primary);text-decoration:none">Open ›</a>
+          </div>
+          <div style="background:var(--raised);border:1px solid var(--border);border-radius:10px;padding:9px 11px;margin-bottom:6px">
+            <div class="faint">Start: <span style="color:var(--text);font-weight:600">${g.invoke}</span></div>
+          </div>
+          <div>${rows}</div>
+          <div class="faint" style="margin-top:8px;padding-top:8px;border-top:1px dashed var(--border)">${g.note}</div>
+        </div>`;
+      }).join('');
+    }
+
+    function renderSkillsTab() {
+      const h = liveSkills.hindi || { current_level: 1, current_short: 1, mastered_words: 0, learned_words: 0, completed_shorts: 0, struggling: 0, streak_days: 0 };
+      const g = liveSkills.geo || { stamped_count: 0, total_countries: 195, best_streak: 0, missed_count: 0 };
+      const m = liveSkills.maths || { rank: 'Rookie', xp: 0, current_level: 1, streak_days: 0, total_sprints: 0, badges: [] };
+      const hPct = Math.min(100, Math.round(((h.completed_shorts || 0) / 15) * 100));
+      const gPct = Math.min(100, Math.round(((g.stamped_count || 0) / (g.total_countries || 195)) * 100));
+      const mPct = Math.min(100, Math.round(((m.xp || 0) / 500) * 100));
+      document.getElementById('skillsList').innerHTML = `
+        <div class="card interactive" onclick="openSkill('hindi')">
+          <div class="row-between">
+            <div style="display:flex;align-items:center;gap:8px"><span class="tx-dot" style="background:var(--warn)"></span><strong>OG HindiMaster</strong></div>
+            <span class="pill warn tabular">${h.streak_days || 0}d streak</span>
+          </div>
+          <div class="muted tabular" style="margin-top:6px">Level ${h.current_level} · Short ${h.current_short} of 15 · ${h.learned_words || 0} learned (${h.mastered_words || 0} mastered)</div>
+          <div class="progress-track"><div class="progress-fill" style="width:${hPct}%;background:var(--warn)"></div></div>
+        </div>
+        <div class="card interactive" onclick="openSkill('geo')">
+          <div class="row-between">
+            <div style="display:flex;align-items:center;gap:8px"><span class="tx-dot" style="background:var(--focus)"></span><strong>World Explorer</strong></div>
+            <span class="pill tabular">${g.stamped_count} / ${g.total_countries}</span>
+          </div>
+          <div class="muted tabular" style="margin-top:6px">Best streak: ${g.best_streak || 0} · To review: ${g.missed_count || 0}</div>
+          <div class="progress-track"><div class="progress-fill" style="width:${gPct}%;background:var(--focus)"></div></div>
+        </div>
+        <div class="card interactive" onclick="openSkill('maths')">
+          <div class="row-between">
+            <div style="display:flex;align-items:center;gap:8px"><span class="tx-dot" style="background:var(--review)"></span><strong>OG MathsMaster</strong></div>
+            <span class="pill tabular">${m.rank}</span>
+          </div>
+          <div class="muted tabular" style="margin-top:6px">${m.xp || 0} XP · Level ${m.current_level} · ${m.total_sprints || 0} Sprints</div>
+          <div class="progress-track"><div class="progress-fill" style="width:${mPct}%;background:var(--review)"></div></div>
+        </div>`;
+    }
+
+    // Main Render
+    function render() {
+      updateStatusPill();
+      const ym = `${viewYear}-${String(viewMonth).padStart(2, '0')}`;
+      const monthName = new Date(`${ym}-01T00:00:00Z`).toLocaleString('en-US', { month: 'long', year: 'numeric', timeZone: 'UTC' });
+      document.getElementById('monthTitle').textContent = monthName;
+
+      const monthEntries = Object.entries(entries).filter(([k]) => k.startsWith(ym));
+      const pkts = monthEntries.reduce((a, [, e]) => a + e.packets, 0);
+      const amt = monthEntries.reduce((a, [, e]) => a + e.packets * e.price, 0);
+      document.getElementById('totalPkts').textContent = pkts + ' pkts';
+      document.getElementById('totalAmt').textContent = '₹' + amt;
+      document.getElementById('hubMilkAmt').textContent = '₹' + amt;
+      document.getElementById('hubMilkSub').textContent = `${pkts} pkts · ₹${RATE}/pkt · ${monthName}`;
+      document.getElementById('rateBtn').textContent = `₹${RATE}/pkt ✎`;
+      document.getElementById('moreRatePill').textContent = `₹${RATE}/pkt ›`;
+
+      const todayEntry = entries[today];
+      document.getElementById('heroTodayPill').textContent = todayEntry !== undefined
+        ? `Today: ${todayEntry.packets} pkt${todayEntry.packets === 1 ? '' : 's'}`
+        : 'Today: ?';
+
+      const isPaid = !!paidMonths[ym];
+      document.getElementById('paidBadge').style.display = isPaid ? 'inline-flex' : 'none';
+      document.getElementById('payMonthBtn').textContent = isPaid ? 'PAID ✓' : 'Mark Month PAID';
+
+      // Home skill cards
+      const h = liveSkills.hindi || { current_level: 1, current_short: 1, learned_words: 0, mastered_words: 0, completed_shorts: 0 };
+      document.getElementById('hubHindiPill').textContent = `L${h.current_level} · S${h.current_short}`;
+      document.getElementById('hubHindiSub').textContent = `${h.learned_words || 0} learned · ${h.mastered_words || 0} mastered`;
+      document.getElementById('hubHindiBar').style.width = `${Math.min(100, Math.round(((h.completed_shorts || 0) / 15) * 100))}%`;
+
+      const g = liveSkills.geo || { stamped_count: 0, total_countries: 195, best_streak: 0 };
+      document.getElementById('hubGeoPill').textContent = `${g.stamped_count} / ${g.total_countries}`;
+      document.getElementById('hubGeoSub').textContent = `${g.stamped_count} Passport Stamps · Streak ${g.best_streak || 0}`;
+      document.getElementById('hubGeoBar').style.width = `${Math.min(100, Math.round(((g.stamped_count || 0) / (g.total_countries || 195)) * 100))}%`;
+
+      const m = liveSkills.maths || { rank: 'Rookie', xp: 0, current_level: 1, total_sprints: 0 };
+      document.getElementById('hubMathsPill').textContent = m.rank;
+      document.getElementById('hubMathsSub').textContent = `${m.xp || 0} XP · Level ${m.current_level} · ${m.total_sprints || 0} Sprints`;
+      document.getElementById('hubMathsBar').style.width = `${Math.min(100, Math.round(((m.xp || 0) / 500) * 100))}%`;
+
+      renderSkillsTab();
+
+      [0, 1, 2, 3].forEach((n) => {
+        document.getElementById('b' + n).className = 'qbtn' + (entries[activeDate]?.packets === n ? ' selected' : '');
+      });
+
+      const cells = ['S', 'M', 'T', 'W', 'T', 'F', 'S'].map((x) => `<div class="cal-hdr">${x}</div>`);
+      const firstDay = new Date(`${ym}-01T00:00:00Z`).getUTCDay();
+      const daysInMonth = new Date(Date.UTC(viewYear, viewMonth, 0)).getUTCDate();
+      for (let i = 0; i < firstDay; i++) cells.push('<div></div>');
+      for (let day = 1; day <= daysInMonth; day++) {
+        const ds = `${ym}-${String(day).padStart(2, '0')}`;
+        const val = entries[ds]?.packets;
+        let bCls = 'cal-badge';
+        if (val === 0) bCls += ' p0';
+        else if (val === 1) bCls += ' p1';
+        else if (val === 2) bCls += ' p2';
+        else if (val >= 3) bCls += ' p3';
+        else if (ds <= today) bCls += ' unlogged';
+        const lbl = val !== undefined ? val : (ds <= today ? '?' : '·');
+        const todayCls = ds === today ? ' today' : '';
+        cells.push(`<div class="cal-cell${todayCls}" onclick="openModal('${ds}')"><span class="cal-day">${day}</span><span class="${bCls}">${lbl}</span></div>`);
+      }
+      document.getElementById('calGrid').innerHTML = cells.join('');
+    }
+
+    if (token) syncFromAWS();
+    else { render(); openSheet('loginSheet'); }
+  </script>
+</body>
+</html>

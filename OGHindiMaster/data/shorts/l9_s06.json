@@ -1,0 +1,126 @@
+{
+  "short_id": "l9_s06",
+  "mode": "magic_doors",
+  "level": 9,
+  "title": "The Debate Stage",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "prashansa_karna",
+      "is_review": false,
+      "prompt_ssml": "Clap loudly for your teammate's awesome sketch! Your parrot whispers: To praise in Hindi is <lang xml:lang='hi-IN'>प्रशंसा करना</lang>. <break time='300ms'/>. Say prashansa karna to cheer!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "shikaayat_karna",
+      "is_review": false,
+      "prompt_ssml": "A grumpy frog grumbles about cold soup! Your parrot whispers: To complain in Hindi is <lang xml:lang='hi-IN'>शिकायत करना</lang>. <break time='300ms'/>. Say shikaayat karna to giggle!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "bahas_karna",
+      "is_review": false,
+      "prompt_ssml": "Two owls trade playful points back and forth! Your parrot whispers: To debate in Hindi is <lang xml:lang='hi-IN'>बहस करना</lang>. <break time='300ms'/>. Say bahas karna to listen!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "sehmat_hona",
+      "is_review": false,
+      "prompt_ssml": "Everyone nods yes to the picnic plan! Your parrot whispers: To agree in Hindi is <lang xml:lang='hi-IN'>सहमत होना</lang>. <break time='300ms'/>. Say sehmat hona to vote!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "mana_karna",
+      "is_review": false,
+      "prompt_ssml": "Shake your head no to a soggy pickle! Your parrot whispers: To refuse in Hindi is <lang xml:lang='hi-IN'>मना करना</lang>. <break time='300ms'/>. Say mana karna to pass!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "swikaar_karna",
+      "is_review": false,
+      "prompt_ssml": "Take the shining trophy with both hands! Your parrot whispers: To accept in Hindi is <lang xml:lang='hi-IN'>स्वीकार करना</lang>. <break time='300ms'/>. Say swikaar karna to bow!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "prastut_karna",
+      "is_review": false,
+      "prompt_ssml": "Hold up your science project on stage! Your parrot whispers: To present in Hindi is <lang xml:lang='hi-IN'>प्रस्तुत करना</lang>. <break time='300ms'/>. Say prastut karna to shine!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "varnan_karna",
+      "is_review": false,
+      "prompt_ssml": "Paint a clear picture with your words! Your parrot whispers: To describe in Hindi is <lang xml:lang='hi-IN'>वर्णन करना</lang>. <break time='300ms'/>. Say varnan karna to tell!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "anuvad_karna",
+      "is_review": false,
+      "prompt_ssml": "Switch the secret clue from English to Hindi! Your parrot whispers: To translate in Hindi is <lang xml:lang='hi-IN'>अनुवाद करना</lang>. <break time='300ms'/>. Say anuvad karna to unlock!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "chetaavani_dena",
+      "is_review": false,
+      "prompt_ssml": "Wave a red flag before the slippery curve! Your parrot whispers: To warn in Hindi is <lang xml:lang='hi-IN'>चेतावनी देना</lang>. <break time='300ms'/>. Say chetaavani dena to alert!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "prashansa_karna",
+      "prompt_ssml": "Recall Lock 1! Clap for a teammate's awesome work—what is to praise in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with pr...",
+      "choice_hint_ssml": "Try saying prashansa karna!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>प्रशंसा करना</lang>, prashansa karna! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "sehmat_hona",
+      "prompt_ssml": "Recall Lock 2! Nod yes to the team picnic plan—say to agree in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with se...",
+      "choice_hint_ssml": "Try saying sehmat hona!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>सहमत होना</lang>, sehmat hona! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "prastut_karna",
+      "prompt_ssml": "Recall Lock 3! Hold up your project on stage—what is to present in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with pr...",
+      "choice_hint_ssml": "Try saying prastut karna!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>प्रस्तुत करना</lang>, prastut karna! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "anuvad_karna",
+      "prompt_ssml": "Recall Lock 4! Switch a clue from English to Hindi—say to translate in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with an...",
+      "choice_hint_ssml": "Try saying anuvad karna!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>अनुवाद करना</lang>, anuvad karna! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

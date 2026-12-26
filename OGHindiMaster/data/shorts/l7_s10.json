@@ -1,0 +1,126 @@
+{
+  "short_id": "l7_s10",
+  "mode": "magic_doors",
+  "level": 7,
+  "title": "The Math & Speed Lab",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "chaudai",
+      "is_review": false,
+      "prompt_ssml": "Check how wide the wooden drawbridge is! Your parrot whispers: Width in Hindi is <lang xml:lang='hi-IN'>चौड़ाई</lang>. <break time='300ms'/>. Say chaudai to span it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "oonchai",
+      "is_review": false,
+      "prompt_ssml": "Peek straight up to the castle spire! Your parrot whispers: Height in Hindi is <lang xml:lang='hi-IN'>ऊँचाई</lang>. <break time='300ms'/>. Say oonchai to measure!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "gehrai",
+      "is_review": false,
+      "prompt_ssml": "Drop a glowing pebble into the canyon! Your parrot whispers: Depth in Hindi is <lang xml:lang='hi-IN'>गहराई</lang>. <break time='300ms'/>. Say gehrai to count the drop!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "vajan",
+      "is_review": false,
+      "prompt_ssml": "The cargo scale bounces under giant pumpkins! Your parrot whispers: Weight in Hindi is <lang xml:lang='hi-IN'>वज़न</lang>. <break time='300ms'/>. Say vajan to balance it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "doori",
+      "is_review": false,
+      "prompt_ssml": "Check how many miles remain to the peak! Your parrot whispers: Distance in Hindi is <lang xml:lang='hi-IN'>दूरी</lang>. <break time='300ms'/>. Say doori to map it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "gati",
+      "is_review": false,
+      "prompt_ssml": "Turbo jets crank the speedometer sky high! Your parrot whispers: Speed in Hindi is <lang xml:lang='hi-IN'>गति</lang>. <break time='300ms'/>. Say gati to zoom!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "taapmaan",
+      "is_review": false,
+      "prompt_ssml": "A tiny red column shows warm or chilly air! Your parrot whispers: Temperature in Hindi is <lang xml:lang='hi-IN'>तापमान</lang>. <break time='300ms'/>. Say taapmaan to read it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "maatra",
+      "is_review": false,
+      "prompt_ssml": "A beaker fills right up to the glowing line! Your parrot whispers: Quantity in Hindi is <lang xml:lang='hi-IN'>मात्रा</lang>. <break time='300ms'/>. Say maatra to pour!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "bhaag",
+      "is_review": false,
+      "prompt_ssml": "Split twelve gold coins among four pirates! Your parrot whispers: Division or part in Hindi is <lang xml:lang='hi-IN'>भाग</lang>. <break time='300ms'/>. Say bhaag to share!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "guna",
+      "is_review": false,
+      "prompt_ssml": "Double the stars by pressing the X button! Your parrot whispers: Multiplication in Hindi is <lang xml:lang='hi-IN'>गुणा</lang>. <break time='300ms'/>. Say guna to score!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "gati",
+      "prompt_ssml": "Recall Lock 1! Crank the speedometer sky high—what is speed in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ga...",
+      "choice_hint_ssml": "Try saying gati!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>गति</lang>, gati! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "taapmaan",
+      "prompt_ssml": "Recall Lock 2! Read the red mercury column—say temperature in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ta...",
+      "choice_hint_ssml": "Try saying taapmaan!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>तापमान</lang>, taapmaan! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "vajan",
+      "prompt_ssml": "Recall Lock 3! Balance pumpkins on the cargo scale—what is weight in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with va...",
+      "choice_hint_ssml": "Try saying vajan!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>वज़न</lang>, vajan! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "doori",
+      "prompt_ssml": "Recall Lock 4! Check how far to the distant peak—say distance in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with do...",
+      "choice_hint_ssml": "Try saying doori!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>दूरी</lang>, doori! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

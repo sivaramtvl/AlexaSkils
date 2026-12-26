@@ -1,0 +1,126 @@
+{
+  "short_id": "l6_s09",
+  "mode": "magic_doors",
+  "level": 6,
+  "title": "The Number Staircase (21 to 31)",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "ikkees",
+      "is_review": false,
+      "prompt_ssml": "Step twenty-one blinks bright emerald green! Your parrot whispers: Twenty-one in Hindi is <lang xml:lang='hi-IN'>इक्कीस</lang>. <break time='300ms'/>. Say ikkees to climb!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "baaees",
+      "is_review": false,
+      "prompt_ssml": "Twin twos spin on the brass gate dial! Your parrot whispers: Twenty-two in Hindi is <lang xml:lang='hi-IN'>बाईस</lang>. <break time='300ms'/>. Say baaees to unlock!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "teees",
+      "is_review": false,
+      "prompt_ssml": "Step twenty-three plays a bouncy chime! Your parrot whispers: Twenty-three in Hindi is <lang xml:lang='hi-IN'>तेईस</lang>. <break time='300ms'/>. Say teees to hop up!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "chaubees",
+      "is_review": false,
+      "prompt_ssml": "A full day's hours light up the clock! Your parrot whispers: Twenty-four in Hindi is <lang xml:lang='hi-IN'>चौबीस</lang>. <break time='300ms'/>. Say chaubees to pass!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "pachchees",
+      "is_review": false,
+      "prompt_ssml": "A quarter century sparkles on the tile! Your parrot whispers: Twenty-five in Hindi is <lang xml:lang='hi-IN'>पच्चीस</lang>. <break time='300ms'/>. Say pachchees to cheer!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "chhabbees",
+      "is_review": false,
+      "prompt_ssml": "Every letter of the alphabet glows once! Your parrot whispers: Twenty-six in Hindi is <lang xml:lang='hi-IN'>छब्बीस</lang>. <break time='300ms'/>. Say chhabbees to march!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "sattaaees",
+      "is_review": false,
+      "prompt_ssml": "Three rows of nine stars gleam ahead! Your parrot whispers: Twenty-seven in Hindi is <lang xml:lang='hi-IN'>सत्ताईस</lang>. <break time='300ms'/>. Say sattaaees to climb!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "atthaaees",
+      "is_review": false,
+      "prompt_ssml": "Double eights flash above the landing! Your parrot whispers: Twenty-eight in Hindi is <lang xml:lang='hi-IN'>अट्ठाईस</lang>. <break time='300ms'/>. Say atthaaees to step!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "unatees",
+      "is_review": false,
+      "prompt_ssml": "One step shy of thirty rings loud! Your parrot whispers: Twenty-nine in Hindi is <lang xml:lang='hi-IN'>उनतीस</lang>. <break time='300ms'/>. Say unatees to spring!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "ikatees",
+      "is_review": false,
+      "prompt_ssml": "A fresh new decade opens on step thirty-one! Your parrot whispers: Thirty-one in Hindi is <lang xml:lang='hi-IN'>इकतीस</lang>. <break time='300ms'/>. Say ikatees to reach the top!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "chaubees",
+      "prompt_ssml": "Recall Lock 1! Count the hours in one full day—what is twenty-four in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ch...",
+      "choice_hint_ssml": "Try saying chaubees!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>चौबीस</lang>, chaubees! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "pachchees",
+      "prompt_ssml": "Recall Lock 2! Hit the quarter-century tile—say twenty-five in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with pa...",
+      "choice_hint_ssml": "Try saying pachchees!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>पच्चीस</lang>, pachchees! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "ikkees",
+      "prompt_ssml": "Recall Lock 3! Leap one step past twenty—what is twenty-one in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ik...",
+      "choice_hint_ssml": "Try saying ikkees!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>इक्कीस</lang>, ikkees! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "ikatees",
+      "prompt_ssml": "Recall Lock 4! Step one past thirty—say thirty-one in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ik...",
+      "choice_hint_ssml": "Try saying ikatees!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>इकतीस</lang>, ikatees! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "short_id": "l8_s04",
+  "mode": "magic_doors",
+  "level": 8,
+  "title": "The Craftsmen's Square",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "khiladi",
+      "is_review": false,
+      "prompt_ssml": "A speedy runner zips down the track! Your parrot whispers: Player in Hindi is <lang xml:lang='hi-IN'>खिलाड़ी</lang>. <break time='300ms'/>. Say khiladi to high-five!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "sainik",
+      "is_review": false,
+      "prompt_ssml": "A brave guard stands watch at the fort! Your parrot whispers: Soldier in Hindi is <lang xml:lang='hi-IN'>सैनिक</lang>. <break time='300ms'/>. Say sainik to march past!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "police",
+      "is_review": false,
+      "prompt_ssml": "A flashing blue siren guides the traffic! Your parrot whispers: Police in Hindi is <lang xml:lang='hi-IN'>पुलिस</lang>. <break time='300ms'/>. Say police to wave!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "vakeel",
+      "is_review": false,
+      "prompt_ssml": "A smart speaker argues for fair rules! Your parrot whispers: Lawyer in Hindi is <lang xml:lang='hi-IN'>वकील</lang>. <break time='300ms'/>. Say vakeel to listen!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "dukandaar",
+      "is_review": false,
+      "prompt_ssml": "A friendly seller hands you a kite! Your parrot whispers: Shopkeeper in Hindi is <lang xml:lang='hi-IN'>दुकानदार</lang>. <break time='300ms'/>. Say dukandaar to pay!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "darzi",
+      "is_review": false,
+      "prompt_ssml": "Click-snip! A seamstress stitches a cape! Your parrot whispers: Tailor in Hindi is <lang xml:lang='hi-IN'>दर्ज़ी</lang>. <break time='300ms'/>. Say darzi to try it on!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "badhai",
+      "is_review": false,
+      "prompt_ssml": "A woodworker saws a smooth oak plank! Your parrot whispers: Carpenter in Hindi is <lang xml:lang='hi-IN'>बढ़ई</lang>. <break time='300ms'/>. Say badhai to build!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "lohaar",
+      "is_review": false,
+      "prompt_ssml": "Clang-clang! A strong maker shapes hot iron! Your parrot whispers: Blacksmith in Hindi is <lang xml:lang='hi-IN'>लोहार</lang>. <break time='300ms'/>. Say lohaar to watch!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "kumhaar",
+      "is_review": false,
+      "prompt_ssml": "A spinning wheel shapes a clay water pot! Your parrot whispers: Potter in Hindi is <lang xml:lang='hi-IN'>कुम्हार</lang>. <break time='300ms'/>. Say kumhaar to paint it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "maali",
+      "is_review": false,
+      "prompt_ssml": "A smiling caretaker waters the bright roses! Your parrot whispers: Gardener in Hindi is <lang xml:lang='hi-IN'>माली</lang>. <break time='300ms'/>. Say maali to help!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "khiladi",
+      "prompt_ssml": "Recall Lock 1! High-five the speedy track star—what is player in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with kh...",
+      "choice_hint_ssml": "Try saying khiladi!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>खिलाड़ी</lang>, khiladi! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "sainik",
+      "prompt_ssml": "Recall Lock 2! Wave to the brave fort guard—say soldier in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with sa...",
+      "choice_hint_ssml": "Try saying sainik!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>सैनिक</lang>, sainik! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "kumhaar",
+      "prompt_ssml": "Recall Lock 3! Shape a clay pot on a spinning wheel—what is potter in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ku...",
+      "choice_hint_ssml": "Try saying kumhaar!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>कुम्हार</lang>, kumhaar! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "maali",
+      "prompt_ssml": "Recall Lock 4! Water roses with the smiling caretaker—say gardener in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ma...",
+      "choice_hint_ssml": "Try saying maali!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>माली</lang>, maali! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

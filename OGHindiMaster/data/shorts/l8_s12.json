@@ -1,0 +1,126 @@
+{
+  "short_id": "l8_s12",
+  "mode": "magic_doors",
+  "level": 8,
+  "title": "The Neighborhood Welcome",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "kiraaya",
+      "is_review": false,
+      "prompt_ssml": "Drop coins in the bus ticket box! Your parrot whispers: Fare or rent in Hindi is <lang xml:lang='hi-IN'>किराया</lang>. <break time='300ms'/>. Say kiraaya to ride!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "bachat",
+      "is_review": false,
+      "prompt_ssml": "Your piggy bank grows heavier each week! Your parrot whispers: Savings in Hindi is <lang xml:lang='hi-IN'>बचत</lang>. <break time='300ms'/>. Say bachat to clink!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "kharcha",
+      "is_review": false,
+      "prompt_ssml": "List every snack bought for the picnic! Your parrot whispers: Expense in Hindi is <lang xml:lang='hi-IN'>खर्च</lang>. <break time='300ms'/>. Say kharcha to add up!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "mehman",
+      "is_review": false,
+      "prompt_ssml": "A smiling visitor rings with sweets! Your parrot whispers: Guest in Hindi is <lang xml:lang='hi-IN'>मेहमान</lang>. <break time='300ms'/>. Say mehman to greet!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "mezbaan",
+      "is_review": false,
+      "prompt_ssml": "A warm greeter serves cool lemonade! Your parrot whispers: Host in Hindi is <lang xml:lang='hi-IN'>मेज़बान</lang>. <break time='300ms'/>. Say mezbaan to cheer!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "padosi",
+      "is_review": false,
+      "prompt_ssml": "The family next door shares fresh mangoes! Your parrot whispers: Neighbor in Hindi is <lang xml:lang='hi-IN'>पड़ोसी</lang>. <break time='300ms'/>. Say padosi to wave!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "sevak",
+      "is_review": false,
+      "prompt_ssml": "A helpful attendant carries the trunk! Your parrot whispers: Helper in Hindi is <lang xml:lang='hi-IN'>सेवक</lang>. <break time='300ms'/>. Say sevak to thank!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "yaatri",
+      "is_review": false,
+      "prompt_ssml": "Backpackers wait on the sunny platform! Your parrot whispers: Passenger in Hindi is <lang xml:lang='hi-IN'>यात्री</lang>. <break time='300ms'/>. Say yaatri to board!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "patti_daak",
+      "is_review": false,
+      "prompt_ssml": "Slip your postcard into a crisp fold! Your parrot whispers: Envelope in Hindi is <lang xml:lang='hi-IN'>लिफ़ाफ़ा</lang>. <break time='300ms'/>. Say patti-daak to seal!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "mohar",
+      "is_review": false,
+      "prompt_ssml": "Thump! Ink stamps the red approval mark! Your parrot whispers: Stamp or seal in Hindi is <lang xml:lang='hi-IN'>मुहर</lang>. <break time='300ms'/>. Say mohar to finish Level 8!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "bachat",
+      "prompt_ssml": "Recall Lock 1! Hear your piggy bank grow heavier—what is savings in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ba...",
+      "choice_hint_ssml": "Try saying bachat!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>बचत</lang>, bachat! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "mehman",
+      "prompt_ssml": "Recall Lock 2! Greet the smiling visitor with sweets—say guest in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with me...",
+      "choice_hint_ssml": "Try saying mehman!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>मेहमान</lang>, mehman! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "padosi",
+      "prompt_ssml": "Recall Lock 3! Wave to the friendly folks next door—what is neighbor in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with pa...",
+      "choice_hint_ssml": "Try saying padosi!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>पड़ोसी</lang>, padosi! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "mohar",
+      "prompt_ssml": "Recall Lock 4! Thump the red ink approval mark—say stamp / seal in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with mo...",
+      "choice_hint_ssml": "Try saying mohar!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>मुहर</lang>, mohar! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

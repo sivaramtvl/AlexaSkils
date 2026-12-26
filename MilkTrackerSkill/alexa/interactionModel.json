@@ -1,0 +1,27 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "my milk tracker",
+      "intents": [
+        {
+          "name": "LogMilkIntent",
+          "slots": [
+            { "name": "packets", "type": "AMAZON.NUMBER" },
+            { "name": "date", "type": "AMAZON.DATE" }
+          ],
+          "samples": [
+            "log {packets} packet today",
+            "log {packets} packets today",
+            "{packets} packet today",
+            "{packets} packets yesterday",
+            "log {packets} packets on {date}",
+            "no milk today"
+          ]
+        },
+        { "name": "AMAZON.CancelIntent", "samples": [] },
+        { "name": "AMAZON.HelpIntent", "samples": [] },
+        { "name": "AMAZON.StopIntent", "samples": [] }
+      ]
+    }
+  }
+}

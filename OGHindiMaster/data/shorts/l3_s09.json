@@ -1,0 +1,126 @@
+{
+  "short_id": "l3_s09",
+  "mode": "magic_doors",
+  "level": 3,
+  "title": "The Busy Town Treasure Hunt",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "shahar",
+      "is_review": false,
+      "prompt_ssml": "Tall twinkling towers rise above the road! Your parrot whispers: City in Hindi is <lang xml:lang='hi-IN'>शहर</lang>. <break time='300ms'/>. Say shahar to zoom into town!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "gaanv",
+      "is_review": false,
+      "prompt_ssml": "Quiet green lanes lead to cozy cottages! Your parrot whispers: Village in Hindi is <lang xml:lang='hi-IN'>गाँव</lang>. <break time='300ms'/>. Say gaanv to greet the farmers!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "sadak",
+      "is_review": false,
+      "prompt_ssml": "A wide black ribbon runs straight ahead! Your parrot whispers: Road in Hindi is <lang xml:lang='hi-IN'>सड़क</lang>. <break time='300ms'/>. Say sadak to roll forward!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "bazaar",
+      "is_review": false,
+      "prompt_ssml": "Colorful stalls hum with lively chatter! Your parrot whispers: Market in Hindi is <lang xml:lang='hi-IN'>बाज़ार</lang>. <break time='300ms'/>. Say bazaar to spot the spice stand!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "dukaan",
+      "is_review": false,
+      "prompt_ssml": "A tiny wooden counter sells shiny marbles! Your parrot whispers: Shop in Hindi is <lang xml:lang='hi-IN'>दुकान</lang>. <break time='300ms'/>. Say dukaan to peek inside!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "aspatal",
+      "is_review": false,
+      "prompt_ssml": "A clean white building displays a red cross! Your parrot whispers: Hospital in Hindi is <lang xml:lang='hi-IN'>अस्पताल</lang>. <break time='300ms'/>. Say aspatal to wave to the doctors!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "daakghar",
+      "is_review": false,
+      "prompt_ssml": "A bright red box swallows secret envelopes! Your parrot whispers: Post office in Hindi is <lang xml:lang='hi-IN'>डाकघर</lang>. <break time='300ms'/>. Say daakghar to drop your letter!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "mandir",
+      "is_review": false,
+      "prompt_ssml": "Brass bells chime above carved stone steps! Your parrot whispers: Temple in Hindi is <lang xml:lang='hi-IN'>मंदिर</lang>. <break time='300ms'/>. Say mandir to pause quietly!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "park",
+      "is_review": false,
+      "prompt_ssml": "Swings and slides gleam under shady trees! Your parrot whispers: Park in Hindi is <lang xml:lang='hi-IN'>पार्क</lang>. <break time='300ms'/>. Say park to hop on a swing!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "station",
+      "is_review": false,
+      "prompt_ssml": "A giant clock welcomes arriving trains! Your parrot whispers: Station in Hindi is <lang xml:lang='hi-IN'>स्टेशन</lang>. <break time='300ms'/>. Say station to grab your ticket!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "shahar",
+      "prompt_ssml": "Recall Lock 1! Zoom past tall twinkling towers—what is city in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with sh...",
+      "choice_hint_ssml": "Try saying shahar!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>शहर</lang>, shahar! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "bazaar",
+      "prompt_ssml": "Recall Lock 2! Spot the lively colorful stalls—say market in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ba...",
+      "choice_hint_ssml": "Try saying bazaar!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>बाज़ार</lang>, bazaar! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "daakghar",
+      "prompt_ssml": "Recall Lock 3! Drop your letter at the red box—what is post office in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with da...",
+      "choice_hint_ssml": "Try saying daakghar!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>डाकघर</lang>, daakghar! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "park",
+      "prompt_ssml": "Recall Lock 4! Hop on the swings under trees—say park in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with pa...",
+      "choice_hint_ssml": "Try saying park!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>पार्क</lang>, park! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

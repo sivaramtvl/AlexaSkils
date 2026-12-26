@@ -1,0 +1,126 @@
+{
+  "short_id": "l3_s04",
+  "mode": "magic_doors",
+  "level": 3,
+  "title": "The Valley of Giants",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "garmi",
+      "is_review": false,
+      "prompt_ssml": "Bright rays turn the path super toasty! Your parrot whispers: Summer in Hindi is <lang xml:lang='hi-IN'>गर्मी</lang>. <break time='300ms'/>. Say garmi to grab a cold drink!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "barf",
+      "is_review": false,
+      "prompt_ssml": "A slippery white mound blocks the tunnel! Your parrot whispers: Ice in Hindi is <lang xml:lang='hi-IN'>बर्फ़</lang>. <break time='300ms'/>. Say barf to skate across!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "patthar",
+      "is_review": false,
+      "prompt_ssml": "A giant boulder tumbles onto the trail! Your parrot whispers: Rock in Hindi is <lang xml:lang='hi-IN'>पत्थर</lang>. <break time='300ms'/>. Say patthar to shrink it!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "mitti",
+      "is_review": false,
+      "prompt_ssml": "A soft brown patch covers your sneakers! Your parrot whispers: Soil in Hindi is <lang xml:lang='hi-IN'>मिट्टी</lang>. <break time='300ms'/>. Say mitti to plant a magic seed!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "ret",
+      "is_review": false,
+      "prompt_ssml": "Golden grains sparkle along the sunny shore! Your parrot whispers: Sand in Hindi is <lang xml:lang='hi-IN'>रेत</lang>. <break time='300ms'/>. Say ret to build a castle!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "nadi",
+      "is_review": false,
+      "prompt_ssml": "A wide rushing stream cuts across the valley! Your parrot whispers: River in Hindi is <lang xml:lang='hi-IN'>नदी</lang>. <break time='300ms'/>. Say nadi to summon a raft!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "samudra",
+      "is_review": false,
+      "prompt_ssml": "Huge blue waves roar by the cliffs! Your parrot whispers: Sea in Hindi is <lang xml:lang='hi-IN'>समुद्र</lang>. <break time='300ms'/>. Say samudra to hoist the sail!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "pahaad",
+      "is_review": false,
+      "prompt_ssml": "A towering peak touches the fluffy clouds! Your parrot whispers: Mountain in Hindi is <lang xml:lang='hi-IN'>पहाड़</lang>. <break time='300ms'/>. Say pahaad to climb the ridge!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "ped",
+      "is_review": false,
+      "prompt_ssml": "A tall leafy giant shades the secret trail! Your parrot whispers: Tree in Hindi is <lang xml:lang='hi-IN'>पेड़</lang>. <break time='300ms'/>. Say ped to climb and peek!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "phool",
+      "is_review": false,
+      "prompt_ssml": "A bright smiling bud blooms at the summit! Your parrot whispers: Flower in Hindi is <lang xml:lang='hi-IN'>फूल</lang>. <break time='300ms'/>. Say phool to win the badge!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "barf",
+      "prompt_ssml": "Recall Lock 1! Skate across the slippery mound—what is ice in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ba...",
+      "choice_hint_ssml": "Try saying barf!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>बर्फ़</lang>, barf! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "patthar",
+      "prompt_ssml": "Recall Lock 2! Shrink the giant boulder—say rock in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with pa...",
+      "choice_hint_ssml": "Try saying patthar!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>पत्थर</lang>, patthar! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "nadi",
+      "prompt_ssml": "Recall Lock 3! Summon a raft for the rushing stream—what is river in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with na...",
+      "choice_hint_ssml": "Try saying nadi!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>नदी</lang>, nadi! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "ped",
+      "prompt_ssml": "Recall Lock 4! Climb the tall leafy giant—say tree in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with pe...",
+      "choice_hint_ssml": "Try saying ped!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>पेड़</lang>, ped! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}

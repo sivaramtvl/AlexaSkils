@@ -1,0 +1,126 @@
+{
+  "short_id": "l5_s01",
+  "mode": "magic_doors",
+  "level": 5,
+  "title": "The Hidden Kingdom Vault",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "word_id": "khazana",
+      "is_review": false,
+      "prompt_ssml": "A glowing chest sparkles on a pedestal! Your parrot whispers: Treasure in Hindi is <lang xml:lang='hi-IN'>खज़ाना</lang>. <break time='300ms'/>. Say khazana to unlock the lid!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 2
+    },
+    {
+      "scene_index": 2,
+      "word_id": "gufa",
+      "is_review": false,
+      "prompt_ssml": "A mossy tunnel opens beneath the cliff! Your parrot whispers: Cave in Hindi is <lang xml:lang='hi-IN'>गुफ़ा</lang>. <break time='300ms'/>. Say gufa to step inside!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 3
+    },
+    {
+      "scene_index": 3,
+      "word_id": "jaadoo",
+      "is_review": false,
+      "prompt_ssml": "Purple sparkles swirl around a wooden wand! Your parrot whispers: Magic in Hindi is <lang xml:lang='hi-IN'>जादू</lang>. <break time='300ms'/>. Say jaadoo to float across!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 4
+    },
+    {
+      "scene_index": 4,
+      "word_id": "raaja",
+      "is_review": false,
+      "prompt_ssml": "A smiling ruler waves from a golden chair! Your parrot whispers: King in Hindi is <lang xml:lang='hi-IN'>राजा</lang>. <break time='300ms'/>. Say raaja to earn his nod!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 5
+    },
+    {
+      "scene_index": 5,
+      "word_id": "raani",
+      "is_review": false,
+      "prompt_ssml": "A wise leader holds a glittering crown! Your parrot whispers: Queen in Hindi is <lang xml:lang='hi-IN'>रानी</lang>. <break time='300ms'/>. Say raani to pass the courtyard!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 6
+    },
+    {
+      "scene_index": 6,
+      "word_id": "killa",
+      "is_review": false,
+      "prompt_ssml": "Tall stone towers rise against the clouds! Your parrot whispers: Castle in Hindi is <lang xml:lang='hi-IN'>किला</lang>. <break time='300ms'/>. Say killa to lower the gate!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 7
+    },
+    {
+      "scene_index": 7,
+      "word_id": "talwaar",
+      "is_review": false,
+      "prompt_ssml": "A gleaming toy blade rests on velvet! Your parrot whispers: Sword in Hindi is <lang xml:lang='hi-IN'>तलवार</lang>. <break time='300ms'/>. Say talwaar to draw it out!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 8
+    },
+    {
+      "scene_index": 8,
+      "word_id": "dhaal",
+      "is_review": false,
+      "prompt_ssml": "A sturdy round plate blocks flying acorns! Your parrot whispers: Shield in Hindi is <lang xml:lang='hi-IN'>ढाल</lang>. <break time='300ms'/>. Say dhaal to raise it high!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 9
+    },
+    {
+      "scene_index": 9,
+      "word_id": "raakshas",
+      "is_review": false,
+      "prompt_ssml": "A silly goofy giant stomps near the bridge! Your parrot whispers: Monster in Hindi is <lang xml:lang='hi-IN'>राक्षस</lang>. <break time='300ms'/>. Say raakshas to make him giggle!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": 10
+    },
+    {
+      "scene_index": 10,
+      "word_id": "pari",
+      "is_review": false,
+      "prompt_ssml": "Tiny glittering wings flutter down with dust! Your parrot whispers: Fairy in Hindi is <lang xml:lang='hi-IN'>परी</lang>. <break time='300ms'/>. Say pari to light the exit!",
+      "success_ssml": "Awesome! Onward!",
+      "next_scene": "recall_1"
+    }
+  ],
+  "recall_lock": [
+    {
+      "question_index": 1,
+      "word_id": "khazana",
+      "prompt_ssml": "Recall Lock 1! Claim the glowing golden chest—what is treasure in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with kh...",
+      "choice_hint_ssml": "Try saying khazana!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>खज़ाना</lang>, khazana! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 2,
+      "word_id": "gufa",
+      "prompt_ssml": "Recall Lock 2! Step into the mossy cliff tunnel—say cave in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with gu...",
+      "choice_hint_ssml": "Try saying gufa!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>गुफ़ा</lang>, gufa! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 3,
+      "word_id": "jaadoo",
+      "prompt_ssml": "Recall Lock 3! Cast purple sparkles with your wand—what is magic in Hindi?",
+      "hint_ssml": "Your parrot whispers a clue: Starts with ja...",
+      "choice_hint_ssml": "Try saying jaadoo!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>जादू</lang>, jaadoo! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    },
+    {
+      "question_index": 4,
+      "word_id": "dhaal",
+      "prompt_ssml": "Recall Lock 4! Raise your round guard against acorns—say shield in Hindi!",
+      "hint_ssml": "Your parrot whispers a clue: Starts with dh...",
+      "choice_hint_ssml": "Try saying dhaal!",
+      "reveal_ssml": "It is <lang xml:lang='hi-IN'>ढाल</lang>, dhaal! Let's keep going!",
+      "success_ssml": "Shabash! Lock open!"
+    }
+  ]
+}
