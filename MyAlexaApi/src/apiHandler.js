@@ -1,6 +1,8 @@
 const { resolveAuthContext } = require('./authContext');
 const { getMilkRange, putMilkDate, bulkUpsertMilk, settleMilk, payMilkMonth, unpayMilkMonth, updateMilkConfig } = require('./services/milkService');
 const { getHindiSummary, getGeoSummary, getMathsSummary } = require('./services/skillsService');
+const { listTrains, createTrain, updateTrain, markTrainBooked, deleteTrain } = require('./services/trainService');
+const { listReminders, createReminder, updateReminder, markReminderDone, deleteReminder } = require('./services/reminderService');
 
 function json(statusCode, body) {
   return {
@@ -61,6 +63,44 @@ exports.handler = async (event) => {
     }
     if (method === 'GET' && path === '/v1/maths/summary') {
       return json(200, await getMathsSummary(auth.alexaUserId));
+    }
+
+    if (method === 'GET' && path === '/v1/trains') {
+      return json(200, await listTrains(auth.householdId));
+    }
+    if (method === 'POST' && path === '/v1/trains') {
+      return json(201, await createTrain(auth.householdId, body, 'ui'));
+    }
+    if (method === 'PUT' && path.startsWith('/v1/trains/')) {
+      const id = path.replace('/v1/trains/', '');
+      return json(200, await updateTrain(auth.householdId, id, body));
+    }
+    if (method === 'POST' && path.startsWith('/v1/trains/') && path.endsWith('/booked')) {
+      const id = path.replace('/v1/trains/', '').replace('/booked', '');
+      return json(200, await markTrainBooked(auth.householdId, id));
+    }
+    if (method === 'DELETE' && path.startsWith('/v1/trains/')) {
+      const id = path.replace('/v1/trains/', '');
+      return json(200, await deleteTrain(auth.householdId, id));
+    }
+
+    if (method === 'GET' && path === '/v1/reminders') {
+      return json(200, await listReminders(auth.householdId));
+    }
+    if (method === 'POST' && path === '/v1/reminders') {
+      return json(201, await createReminder(auth.householdId, body, 'ui'));
+    }
+    if (method === 'PUT' && path.startsWith('/v1/reminders/')) {
+      const id = path.replace('/v1/reminders/', '');
+      return json(200, await updateReminder(auth.householdId, id, body));
+    }
+    if (method === 'POST' && path.startsWith('/v1/reminders/') && path.endsWith('/done')) {
+      const id = path.replace('/v1/reminders/', '').replace('/done', '');
+      return json(200, await markReminderDone(auth.householdId, id));
+    }
+    if (method === 'DELETE' && path.startsWith('/v1/reminders/')) {
+      const id = path.replace('/v1/reminders/', '');
+      return json(200, await deleteReminder(auth.householdId, id));
     }
 
     return json(404, { error: 'Not Found' });

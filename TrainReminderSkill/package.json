@@ -1,0 +1,14 @@
+{
+  "name": "train-reminder-skill",
+  "version": "1.0.0",
+  "description": "Alexa Custom Skill for IRCTC Normal (60-day ARP) and Tatkal AC/Non-AC booking reminders.",
+  "main": "src/index.js",
+  "dependencies": {
+    "ask-sdk-core": "^2.14.0",
+    "@aws-sdk/client-dynamodb": "^3.700.0",
+    "@aws-sdk/lib-dynamodb": "^3.700.0"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

@@ -48,6 +48,7 @@ class MainActivity : ComponentActivity() {
                 allowContentAccess = false
                 mixedContentMode = WebSettings.MIXED_CONTENT_NEVER_ALLOW
             }
+            addJavascriptInterface(AlarmBridge(this@MainActivity), "SpvAlarm")
             webViewClient = object : WebViewClient() {
                 override fun shouldInterceptRequest(
                     view: WebView,

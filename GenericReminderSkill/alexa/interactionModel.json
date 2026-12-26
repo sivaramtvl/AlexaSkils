@@ -1,0 +1,69 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "my household reminder",
+      "intents": [
+        {
+          "name": "SetReminderIntent",
+          "slots": [
+            { "name": "title", "type": "AMAZON.SearchQuery" },
+            { "name": "date", "type": "AMAZON.DATE" },
+            { "name": "time", "type": "AMAZON.TIME" }
+          ],
+          "samples": [
+            "remind me to {title} on {date} at {time}",
+            "set a reminder for {title} on {date} at {time}",
+            "remind me about {title} on {date}",
+            "add reminder {title} on {date} at {time}"
+          ]
+        },
+        {
+          "name": "ListRemindersIntent",
+          "slots": [],
+          "samples": [
+            "what reminders are coming up",
+            "list reminders",
+            "upcoming household reminders",
+            "show my reminders"
+          ]
+        },
+        {
+          "name": "CompleteReminderIntent",
+          "slots": [
+            { "name": "title", "type": "AMAZON.SearchQuery" }
+          ],
+          "samples": [
+            "mark {title} done",
+            "complete {title}",
+            "done with {title}"
+          ]
+        },
+        {
+          "name": "DeleteReminderIntent",
+          "slots": [
+            { "name": "title", "type": "AMAZON.SearchQuery" }
+          ],
+          "samples": [
+            "delete {title}",
+            "remove reminder for {title}",
+            "cancel the {title} reminder"
+          ]
+        },
+        {
+          "name": "SyncRemindersIntent",
+          "slots": [],
+          "samples": [
+            "sync reminders",
+            "sync to echo",
+            "sync household reminders"
+          ]
+        },
+        { "name": "AMAZON.HelpIntent", "samples": [] },
+        { "name": "AMAZON.StopIntent", "samples": [] },
+        { "name": "AMAZON.CancelIntent", "samples": [] },
+        { "name": "AMAZON.NavigateHomeIntent", "samples": [] },
+        { "name": "AMAZON.FallbackIntent", "samples": [] }
+      ]
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "my train reminder",
+      "intents": [
+        {
+          "name": "SetNormalBookingIntent",
+          "slots": [
+            { "name": "travelDate", "type": "AMAZON.DATE" },
+            { "name": "route", "type": "AMAZON.SearchQuery" }
+          ],
+          "samples": [
+            "set a normal booking for {travelDate}",
+            "set normal booking for {travelDate}",
+            "normal booking on {travelDate}",
+            "book normal ticket for {travelDate}"
+          ]
+        },
+        {
+          "name": "SetTatkalIntent",
+          "slots": [
+            { "name": "travelDate", "type": "AMAZON.DATE" },
+            { "name": "coachType", "type": "CoachTypeSlot" }
+          ],
+          "samples": [
+            "set tatkal {coachType} for {travelDate}",
+            "set a tatkal {coachType} reminder for {travelDate}",
+            "tatkal {coachType} on {travelDate}"
+          ]
+        },
+        {
+          "name": "ListBookingsIntent",
+          "slots": [],
+          "samples": [
+            "what bookings are coming up",
+            "list reminders",
+            "upcoming train bookings",
+            "show my train reminders"
+          ]
+        },
+        {
+          "name": "CancelBookingIntent",
+          "slots": [{ "name": "route", "type": "AMAZON.SearchQuery" }],
+          "samples": [
+            "cancel the {route} reminder",
+            "delete {route}",
+            "remove reminder for {route}"
+          ]
+        },
+        {
+          "name": "SyncRemindersIntent",
+          "slots": [],
+          "samples": ["sync reminders", "sync to echo", "sync alarms"]
+        },
+        { "name": "AMAZON.HelpIntent", "samples": [] },
+        { "name": "AMAZON.StopIntent", "samples": [] },
+        { "name": "AMAZON.CancelIntent", "samples": [] },
+        { "name": "AMAZON.NavigateHomeIntent", "samples": [] },
+        { "name": "AMAZON.FallbackIntent", "samples": [] }
+      ],
+      "types": [
+        {
+          "name": "CoachTypeSlot",
+          "values": [
+            { "name": { "value": "AC", "synonyms": ["a c", "ac", "first ac", "second ac", "third ac", "chair car"] } },
+            { "name": { "value": "NON_AC", "synonyms": ["sleeper", "non ac", "non a c", "second sitting"] } }
+          ]
+        }
+      ]
+    }
+  }
+}

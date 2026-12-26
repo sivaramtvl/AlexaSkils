@@ -709,6 +709,43 @@
           </div>
         </div>
 
+        <div class="tx-row" onclick="switchTab('trains')">
+          <div class="skill-icon" style="background:color-mix(in srgb,var(--danger) 15%,var(--raised));color:var(--danger)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="4" y="3" width="16" height="16" rx="2" />
+              <path d="M4 11h16" />
+              <path d="M12 3v8" />
+              <path d="m8 19-2 3" />
+              <path d="m18 22-2-3" />
+              <circle cx="8" cy="15" r="1" fill="currentColor" />
+              <circle cx="16" cy="15" r="1" fill="currentColor" />
+            </svg>
+          </div>
+          <div style="flex:1;min-width:0">
+            <div class="row-between">
+              <div style="font-size:15px;font-weight:700">Train Reminders</div>
+              <span class="pill tabular" id="hubTrainPill">0 active</span>
+            </div>
+            <div class="faint tabular" style="margin-top:2px" id="hubTrainSub">IRCTC Normal (60d) · Tatkal AC/Non-AC</div>
+          </div>
+        </div>
+
+        <div class="tx-row" onclick="switchTab('reminders')">
+          <div class="skill-icon" style="background:color-mix(in srgb,var(--warn) 15%,var(--raised));color:var(--warn)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9" />
+              <path d="M13.73 21a2 2 0 0 1-3.46 0" />
+            </svg>
+          </div>
+          <div style="flex:1;min-width:0">
+            <div class="row-between">
+              <div style="font-size:15px;font-weight:700">Household Reminders</div>
+              <span class="pill tabular" id="hubRemPill">0 active</span>
+            </div>
+            <div class="faint tabular" style="margin-top:2px" id="hubRemSub">Bills · Deadlines · Errands · Custom</div>
+          </div>
+        </div>
+
         <div class="section-hdr" style="margin-top:4px">Learning Skills</div>
 
         <div class="tx-row" onclick="openSkill('hindi')">
@@ -807,6 +844,26 @@
           <button class="btn-primary" style="flex:1" onclick="shareBill()">Share WhatsApp</button>
           <button class="btn-outline" style="flex:1" id="payMonthBtn" onclick="onPayMonthClick()">Mark Month PAID</button>
         </div>
+      </section>
+
+      <!-- TAB: TRAIN REMINDERS -->
+      <section id="tab-trains" class="screen hidden">
+        <div class="row-between">
+          <button class="chip-btn" onclick="switchTab('home')">← Back</button>
+          <button class="chip-btn active" onclick="openTrainSheet()">+ Train Reminder</button>
+        </div>
+        <div id="trainPermCard" class="card" style="padding:12px 13px;background:var(--raised);display:none"></div>
+        <div id="trainsList" style="display:flex;flex-direction:column;gap:10px"></div>
+      </section>
+
+      <!-- TAB: HOUSEHOLD REMINDERS -->
+      <section id="tab-reminders" class="screen hidden">
+        <div class="row-between">
+          <button class="chip-btn" onclick="switchTab('home')">← Back</button>
+          <button class="chip-btn active" onclick="openReminderSheet()">+ Reminder</button>
+        </div>
+        <div id="remPermCard" class="card" style="padding:12px 13px;background:var(--raised);display:none"></div>
+        <div id="remindersList" style="display:flex;flex-direction:column;gap:10px"></div>
       </section>
 
       <!-- TAB 3: SKILLS -->
@@ -1024,6 +1081,128 @@
     </div>
   </div>
 
+  <!-- SHEET: NEW TRAIN REMINDER -->
+  <div class="modal-bg" id="trainSheet" onclick="if(event.target===this)closeSheet('trainSheet')">
+    <div class="modal">
+      <div class="sheet-handle"></div>
+      <div class="sheet-hdr">
+        <div>
+          <div class="sheet-title">New Train Reminder</div>
+          <div class="faint">IRCTC booking window (IST)</div>
+        </div>
+        <button class="chip-btn" onclick="closeSheet('trainSheet')">Close</button>
+      </div>
+      <div style="max-height:66vh;overflow-y:auto;display:flex;flex-direction:column;gap:8px">
+        <div class="chip-rail" id="trainTypeRail"></div>
+        <input id="trLabel" class="text-input" placeholder="Route / Label (e.g. Chennai → Tirunelveli)" style="margin-bottom:0" />
+        <input id="trNumber" class="text-input tabular" placeholder="Train # (optional, e.g. 12631)" style="margin-bottom:0" />
+        <div id="trTravelWrap">
+          <div class="faint" style="margin-bottom:4px">Journey Date</div>
+          <input id="trTravelDate" type="date" class="text-input" style="margin-bottom:0" oninput="updateTrainPreview()" />
+          <label id="trOffsetWrap" class="faint" style="display:none;align-items:center;gap:6px;margin-top:6px;cursor:pointer">
+            <input type="checkbox" id="trOriginOffset" onchange="updateTrainPreview()" />
+            Starts from origin a day earlier (-1 day)
+          </label>
+        </div>
+        <div id="trCustomWrap" style="display:none">
+          <div class="faint" style="margin-bottom:4px">Exact Booking Date &amp; Time (IST)</div>
+          <input id="trCustomDt" type="datetime-local" class="text-input" style="margin-bottom:0" oninput="updateTrainPreview()" />
+        </div>
+        <div class="card" style="background:var(--raised);padding:10px 12px">
+          <div class="faint">Computed Booking Window</div>
+          <div id="trPreviewText" style="font-size:13px;font-weight:700;color:var(--primary);margin-top:2px">Pick a date to preview</div>
+        </div>
+        <div class="faint" style="margin-top:2px">Reminder Stages</div>
+        <label class="row-between faint" style="cursor:pointer;padding:2px 0">
+          <span>Prep alert</span>
+          <span style="display:flex;align-items:center;gap:8px">
+            <select id="trStage1Mode" class="text-input" style="width:auto;padding:4px 8px;margin-bottom:0;font-size:11px">
+              <option value="DAY_BEFORE_9AM">Day before · 9 AM</option>
+              <option value="EVENING_8PM">Evening before · 8 PM</option>
+            </select>
+            <input type="checkbox" id="trStage1" checked />
+          </span>
+        </label>
+        <label class="row-between faint" style="cursor:pointer;padding:2px 0">
+          <span>30 mins before opening</span><input type="checkbox" id="trStage2" checked />
+        </label>
+        <label class="row-between faint" style="cursor:pointer;padding:2px 0">
+          <span>5 mins before (final alarm)</span><input type="checkbox" id="trStage3" checked />
+        </label>
+        <button class="btn-primary" style="margin-top:4px" onclick="saveTrainReminder()">Save Reminder &amp; Arm Alarm</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- SHEET: NEW HOUSEHOLD REMINDER -->
+  <div class="modal-bg" id="reminderSheet" onclick="if(event.target===this)closeSheet('reminderSheet')">
+    <div class="modal">
+      <div class="sheet-handle"></div>
+      <div class="sheet-hdr">
+        <div>
+          <div class="sheet-title">New Household Reminder</div>
+          <div class="faint">Bills, deadlines, errands &amp; custom (IST)</div>
+        </div>
+        <button class="chip-btn" onclick="closeSheet('reminderSheet')">Close</button>
+      </div>
+      <div style="max-height:66vh;overflow-y:auto;display:flex;flex-direction:column;gap:8px">
+        <div class="chip-rail" id="remCatRail"></div>
+        <input id="remTitle" class="text-input" placeholder="Title (e.g. Pay EB Bill, Flight Check-in)" style="margin-bottom:0" />
+        <input id="remNotes" class="text-input" placeholder="Notes (optional, e.g. Consumer #1234)" style="margin-bottom:0" />
+        <div>
+          <div class="faint" style="margin-bottom:4px">Due Date &amp; Time (IST)</div>
+          <input id="remTargetDt" type="datetime-local" class="text-input" style="margin-bottom:0" />
+        </div>
+        <div>
+          <div class="faint" style="margin-bottom:4px">Repeat</div>
+          <select id="remRepeat" class="text-input" style="margin-bottom:0" onchange="onRemRepeatChange()">
+            <option value="NONE">One-time</option>
+            <option value="DAILY">Daily</option>
+            <option value="WEEKLY">Weekly</option>
+            <option value="MONTHLY">All Months (Monthly)</option>
+            <option value="EVEN_MONTHS">Even Months (EB: Feb/Apr/Jun...)</option>
+            <option value="ODD_MONTHS">Odd Months (EB: Jan/Mar/May...)</option>
+            <option value="CUSTOM_MONTHS">Custom Months (Insurance, School, Tax...)</option>
+          </select>
+        </div>
+        <div id="remCustomMonthsWrap" class="card" style="display:none;background:var(--raised);padding:10px 12px">
+          <div class="faint" style="margin-bottom:6px">Presets</div>
+          <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px">
+            <button type="button" class="chip-btn" style="font-size:11px" onclick="applyRemMonthPreset([4,10])">6m: Apr &amp; Oct</button>
+            <button type="button" class="chip-btn" style="font-size:11px" onclick="applyRemMonthPreset([1,6,10])">School: Jan/Jun/Oct</button>
+            <button type="button" class="chip-btn" style="font-size:11px" onclick="applyRemMonthPreset([1,11])">Jan &amp; Nov</button>
+            <button type="button" class="chip-btn" style="font-size:11px" onclick="applyRemMonthPreset('TARGET')">Annual</button>
+          </div>
+          <div class="faint" style="margin-bottom:6px">Select Months</div>
+          <div id="remMonthChips" style="display:grid;grid-template-columns:repeat(6,1fr);gap:5px"></div>
+        </div>
+        <div class="faint" style="margin-top:2px">Alert Channels (multi-select)</div>
+        <label class="row-between faint" style="cursor:pointer;padding:2px 0">
+          <span>Notification (lock screen)</span><input type="checkbox" id="remChNotif" checked />
+        </label>
+        <label class="row-between faint" style="cursor:pointer;padding:2px 0">
+          <span>Persistent Top Banner (over apps)</span><input type="checkbox" id="remChBanner" />
+        </label>
+        <label class="row-between faint" style="cursor:pointer;padding:2px 0">
+          <span>Must-Dismiss Alarm (ring + vibrate)</span><input type="checkbox" id="remChAlarm" />
+        </label>
+        <label class="row-between faint" style="cursor:pointer;padding:2px 0">
+          <span>Echo Plus Callout (~20s)</span><input type="checkbox" id="remEcho" />
+        </label>
+        <div>
+          <div class="faint" style="margin-bottom:4px">Snooze Interval (also offers Snooze 1 day)</div>
+          <select id="remSnoozeMins" class="text-input" style="margin-bottom:0">
+            <option value="15">15 mins</option>
+            <option value="60" selected>1 hour</option>
+            <option value="240">4 hours</option>
+            <option value="1440">1 day</option>
+          </select>
+        </div>
+        <button class="btn-primary" style="margin-top:4px" onclick="saveGenericReminder()">Save Reminder &amp; Arm Alert</button>
+      </div>
+    </div>
+  </div>
+
   <!-- SHEET: CONFIRM UNPAY -->
   <div class="modal-bg" id="confirmUnpaySheet" onclick="if(event.target===this)closeSheet('confirmUnpaySheet')">
     <div class="modal">
@@ -1061,6 +1240,12 @@
 
     const entries = {};
     const paidMonths = {};
+    let trainReminders = [];
+    let genericReminders = [];
+    let remCategory = 'BILL';
+    let remCustomMonths = [];
+    const MONTH_SHORT = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+    let trainType = 'NORMAL';
     let liveSkills = { hindi: null, geo: null, maths: null };
     let syncState = 'signed_out';
 
@@ -1172,15 +1357,15 @@
 
     // Navigation
     function switchTab(tab) {
-      const isSub = tab === 'skill-detail' || tab === 'help';
+      const isSub = tab === 'skill-detail' || tab === 'help' || tab === 'trains' || tab === 'reminders';
       if (!isSub) {
-        prevTab = (currentTab === 'skill-detail' || currentTab === 'help') ? prevTab : currentTab;
+        prevTab = (currentTab === 'skill-detail' || currentTab === 'help' || currentTab === 'trains' || currentTab === 'reminders') ? prevTab : currentTab;
         currentTab = tab;
       } else {
-        if (currentTab !== 'skill-detail' && currentTab !== 'help') prevTab = currentTab;
+        if (currentTab !== 'skill-detail' && currentTab !== 'help' && currentTab !== 'trains' && currentTab !== 'reminders') prevTab = currentTab;
         currentTab = tab;
       }
-      ['home', 'milk', 'skills', 'skill-detail', 'help', 'more'].forEach((id) => {
+      ['home', 'milk', 'trains', 'reminders', 'skills', 'skill-detail', 'help', 'more'].forEach((id) => {
         document.getElementById('tab-' + id).classList.toggle('hidden', id !== tab);
       });
       ['home', 'milk', 'skills', 'more'].forEach((id) => {
@@ -1276,15 +1461,25 @@
       clearError();
       const currentYm = `${viewYear}-${String(viewMonth).padStart(2, '0')}`;
       try {
-        const [milk, hindi, geo, maths] = await Promise.all([
+        const [milk, hindi, geo, maths, trains, hrems] = await Promise.all([
           syncMonth(currentYm),
           api('/v1/hindi/summary'),
           api('/v1/geo/summary'),
-          api('/v1/maths/summary')
+          api('/v1/maths/summary'),
+          api('/v1/trains').catch(() => null),
+          api('/v1/reminders').catch(() => null)
         ]);
         if (hindi) liveSkills.hindi = hindi;
         if (geo) liveSkills.geo = geo;
         if (maths) liveSkills.maths = maths;
+        if (trains?.reminders) {
+          trainReminders = trains.reminders;
+          syncNativeAlarms();
+        }
+        if (hrems?.reminders) {
+          genericReminders = hrems.reminders;
+          syncNativeGenericAlarms();
+        }
         if (!token) return;
         if (milk || hindi || geo || maths) syncState = 'live';
       } catch (err) {
@@ -1850,8 +2045,551 @@
       switchTab('skill-detail');
     }
 
+    // Train Reminders Helpers
+    const TRAIN_TYPES = [
+      { key: 'NORMAL', label: 'Normal (8 AM)' },
+      { key: 'TATKAL_AC', label: 'Tatkal AC (10 AM)' },
+      { key: 'TATKAL_NON_AC', label: 'Tatkal Non-AC (11 AM)' },
+      { key: 'CUSTOM', label: 'Custom' }
+    ];
+
+    function syncNativeAlarms() {
+      if (!window.SpvAlarm?.syncAlarms) return;
+      const alarms = [];
+      const now = Date.now();
+      trainReminders.filter((r) => r.status === 'ACTIVE').forEach((r) => {
+        Object.entries(r.stages || {}).forEach(([stageKey, st]) => {
+          if (st && st.enabled && st.epoch_ms > now) {
+            alarms.push({
+              id: `${r.id}_${stageKey}`,
+              title: r.label || 'IRCTC Train Booking',
+              trainNo: r.train_no || '',
+              stage: stageKey,
+              triggerAtMs: st.epoch_ms,
+              message: stageKey === 'minus_5m'
+                ? `Booking opens in 5 minutes! Open IRCTC now.`
+                : stageKey === 'minus_30m'
+                ? `Booking opens in 30 minutes. Log into IRCTC.`
+                : `Booking opens tomorrow. Check passengers & UPI.`
+            });
+          }
+        });
+      });
+      try { window.SpvAlarm.syncAlarms(JSON.stringify(alarms)); } catch (e) {}
+    }
+
+    function openTrainSheet() {
+      trainType = 'NORMAL';
+      document.getElementById('trLabel').value = '';
+      document.getElementById('trNumber').value = '';
+      const defDate = new Date(Date.now() + 65 * 86400000).toLocaleDateString('en-CA', { timeZone: 'Asia/Kolkata' });
+      document.getElementById('trTravelDate').value = defDate;
+      document.getElementById('trOriginOffset').checked = false;
+      document.getElementById('trCustomDt').value = '';
+      document.getElementById('trStage1').checked = true;
+      document.getElementById('trStage1Mode').value = 'DAY_BEFORE_9AM';
+      document.getElementById('trStage2').checked = true;
+      document.getElementById('trStage3').checked = true;
+      renderTrainTypeRail();
+      updateTrainPreview();
+      openSheet('trainSheet');
+    }
+
+    function setTrainType(t) {
+      trainType = t;
+      renderTrainTypeRail();
+      document.getElementById('trTravelWrap').style.display = t === 'CUSTOM' ? 'none' : 'block';
+      document.getElementById('trCustomWrap').style.display = t === 'CUSTOM' ? 'block' : 'none';
+      document.getElementById('trOffsetWrap').style.display = (t === 'TATKAL_AC' || t === 'TATKAL_NON_AC') ? 'flex' : 'none';
+      updateTrainPreview();
+    }
+
+    function renderTrainTypeRail() {
+      document.getElementById('trainTypeRail').innerHTML = TRAIN_TYPES.map((t) =>
+        `<button class="chip-btn${t.key === trainType ? ' active' : ''}" onclick="setTrainType('${t.key}')">${t.label}</button>`
+      ).join('');
+    }
+
+    function addDaysISO(dateStr, days) {
+      const d = new Date(`${dateStr}T00:00:00Z`);
+      d.setUTCDate(d.getUTCDate() + days);
+      return d.toISOString().slice(0, 10);
+    }
+
+    function updateTrainPreview() {
+      const el = document.getElementById('trPreviewText');
+      if (trainType === 'CUSTOM') {
+        const dt = document.getElementById('trCustomDt').value;
+        el.textContent = dt ? `Custom alert: ${dt.replace('T', ' ')} IST` : 'Pick a custom date & time';
+        return;
+      }
+      const td = document.getElementById('trTravelDate').value;
+      if (!td) { el.textContent = 'Pick a journey date'; return; }
+      const off = document.getElementById('trOriginOffset').checked ? -1 : 0;
+      if (trainType === 'NORMAL') {
+        el.textContent = `Booking opens ${addDaysISO(td, -60)} at 8:00 AM IST (60 days prior)`;
+      } else if (trainType === 'TATKAL_AC') {
+        el.textContent = `Booking opens ${addDaysISO(td, -1 + off)} at 10:00 AM IST (Tatkal AC)`;
+      } else {
+        el.textContent = `Booking opens ${addDaysISO(td, -1 + off)} at 11:00 AM IST (Tatkal Non-AC)`;
+      }
+    }
+
+    async function saveTrainReminder() {
+      const payload = {
+        label: document.getElementById('trLabel').value.trim() || 'Train Ticket',
+        train_no: document.getElementById('trNumber').value.trim(),
+        booking_type: trainType,
+        travel_date: trainType === 'CUSTOM' ? null : document.getElementById('trTravelDate').value,
+        origin_offset_days: (trainType === 'TATKAL_AC' || trainType === 'TATKAL_NON_AC') && document.getElementById('trOriginOffset').checked ? -1 : 0,
+        booking_datetime_ist: trainType === 'CUSTOM' ? `${document.getElementById('trCustomDt').value}:00+05:30` : null,
+        stage1_mode: document.getElementById('trStage1Mode').value || 'DAY_BEFORE_9AM',
+        stages: {
+          day_before_9am: document.getElementById('trStage1').checked,
+          minus_30m: document.getElementById('trStage2').checked,
+          minus_5m: document.getElementById('trStage3').checked
+        }
+      };
+      if (!token) { showToast('Sign in first'); return; }
+      try {
+        const created = await api('/v1/trains', { method: 'POST', body: JSON.stringify(payload) });
+        if (created) {
+          trainReminders.unshift(created);
+          syncNativeAlarms();
+          closeSheet('trainSheet');
+          render();
+          showToast('Reminder saved & alarm armed');
+        }
+      } catch (err) {
+        showToast(err.message || 'Could not save reminder');
+      }
+    }
+
+    async function markBooked(id) {
+      try {
+        const updated = await api(`/v1/trains/${id}/booked`, { method: 'POST' });
+        trainReminders = trainReminders.map((r) => (r.id === id ? updated : r));
+        syncNativeAlarms();
+        window.SpvAlarm?.clearActiveAlerts?.();
+        render();
+        showToast('Marked booked — alarms cancelled');
+      } catch (err) {
+        showToast(err.message || 'Update failed');
+      }
+    }
+
+    async function deleteTrainItem(id) {
+      try {
+        await api(`/v1/trains/${id}`, { method: 'DELETE' });
+        trainReminders = trainReminders.filter((r) => r.id !== id);
+        syncNativeAlarms();
+        render();
+        showToast('Reminder deleted');
+      } catch (err) {
+        showToast(err.message || 'Delete failed');
+      }
+    }
+
+    function fmtCountdown(ms) {
+      const diff = ms - Date.now();
+      if (diff <= 0) return 'Passed';
+      const hrs = Math.floor(diff / 3600000);
+      const days = Math.floor(hrs / 24);
+      if (days > 0) return `In ${days}d ${hrs % 24}h`;
+      const mins = Math.floor((diff % 3600000) / 60000);
+      return hrs > 0 ? `In ${hrs}h ${mins}m` : `In ${mins}m`;
+    }
+
+    function addTrainToClock(id) {
+      const r = trainReminders.find((x) => x.id === id);
+      if (!r) return;
+      const at = r.stages?.minus_5m?.at || r.booking_datetime_ist || '';
+      const m = at.match(/T(\d{2}):(\d{2})/);
+      if (!m) { showToast('Invalid alarm time'); return; }
+      const hh = parseInt(m[1], 10);
+      const mm = parseInt(m[2], 10);
+      if (window.SpvAlarm?.addToSystemClock) {
+        window.SpvAlarm.addToSystemClock(hh, mm, `IRCTC: ${r.label}`);
+      } else {
+        showToast(`Set phone Clock alarm for ${m[1]}:${m[2]} IST`);
+      }
+    }
+
+    function renderTrainPermissions() {
+      const card = document.getElementById('trainPermCard');
+      if (!card) return;
+      if (!window.SpvAlarm?.getPermissionStatus) {
+        card.style.display = 'none';
+        return;
+      }
+      let st = { exactAlarm: false, batteryUnrestricted: false, notifications: false, overlay: false };
+      try { st = JSON.parse(window.SpvAlarm.getPermissionStatus()); } catch (e) {}
+      if (st.exactAlarm && st.batteryUnrestricted && st.notifications && st.overlay) {
+        card.style.display = 'none';
+        return;
+      }
+      const mkChip = (ok, label, fn) => ok
+        ? `<span class="pill primary" style="font-size:11px">✓ ${label}</span>`
+        : `<button class="chip-btn" style="border-color:var(--warn);color:var(--warn);font-size:11px" onclick="window.SpvAlarm.${fn}()">Enable ${label}</button>`;
+      card.style.display = 'block';
+      card.innerHTML = `
+        <div style="font-size:12px;font-weight:700;margin-bottom:8px">Alarm &amp; Banner Permissions</div>
+        <div style="display:flex;flex-wrap:wrap;gap:6px">
+          ${mkChip(st.exactAlarm, 'Exact Alarms', 'requestExactAlarm')}
+          ${mkChip(st.batteryUnrestricted, 'Battery Unrestricted', 'requestBatteryUnrestricted')}
+          ${mkChip(st.notifications, 'Notifications', 'requestNotifications')}
+          ${mkChip(st.overlay, 'Top Banner', 'requestOverlay')}
+        </div>`;
+    }
+
+    window.addEventListener('focus', () => { renderTrainPermissions(); renderRemPermissions(); });
+    document.addEventListener('visibilitychange', () => {
+      if (!document.hidden) { renderTrainPermissions(); renderRemPermissions(); }
+    });
+
+    function renderTrains() {
+      renderTrainPermissions();
+      const active = trainReminders.filter((r) => r.status === 'ACTIVE');
+      document.getElementById('hubTrainPill').textContent = `${active.length} active`;
+      document.getElementById('hubTrainSub').textContent = active.length > 0
+        ? `${active[0].label} · ${fmtCountdown(active[0].booking_epoch_ms)}`
+        : 'IRCTC Normal (60d) · Tatkal AC/Non-AC';
+
+      const el = document.getElementById('trainsList');
+      if (!el) return;
+      if (trainReminders.length === 0) {
+        el.innerHTML = `<div class="card" style="text-align:center;padding:24px 16px"><div style="font-size:14px;font-weight:700">No train reminders yet</div><div class="faint" style="margin-top:4px">Tap + Train Reminder to schedule Normal 8 AM or Tatkal 10/11 AM alerts.</div></div>`;
+        return;
+      }
+      el.innerHTML = trainReminders.map((r) => {
+        const isBooked = r.status !== 'ACTIVE';
+        const badge = isBooked ? '<span class="pill primary">Booked ✓</span>' : `<span class="pill warn tabular">${fmtCountdown(r.booking_epoch_ms)}</span>`;
+        const bText = (r.booking_datetime_ist || '').slice(0, 16).replace('T', ' ');
+        const typeLbl = r.booking_type === 'TATKAL_AC' ? 'Tatkal AC' : r.booking_type === 'TATKAL_NON_AC' ? 'Tatkal Non-AC' : r.booking_type === 'CUSTOM' ? 'Custom' : 'Normal (60d)';
+        const stList = ['day_before_9am', 'minus_30m', 'minus_5m'].map((k) => {
+          const s = r.stages?.[k];
+          if (!s) return '';
+          const lbl = k === 'day_before_9am' ? 'Day-1' : k === 'minus_30m' ? 'T-30m' : 'T-5m';
+          const cls = s.enabled ? 'pill primary' : 'pill';
+          return `<span class="${cls}" style="font-size:10px">${lbl}${s.skipped ? ' (past)' : ''}</span>`;
+        }).join(' ');
+        const actions = isBooked
+          ? `<button class="chip-btn" onclick="deleteTrainItem('${r.id}')">Delete</button>`
+          : `<button class="chip-btn active" onclick="markBooked('${r.id}')">Mark Booked ✓</button><button class="chip-btn" onclick="addTrainToClock('${r.id}')">+ Clock</button><button class="chip-btn" onclick="deleteTrainItem('${r.id}')">Delete</button>`;
+        return `<div class="card" style="opacity:${isBooked ? '0.68' : '1'}">
+          <div class="row-between">
+            <div style="font-size:15px;font-weight:700">${r.label}${r.train_no ? ` · #${r.train_no}` : ''}</div>
+            ${badge}
+          </div>
+          <div class="faint tabular" style="margin-top:4px">${typeLbl} · Opens ${bText} IST</div>
+          <div style="display:flex;gap:5px;flex-wrap:wrap;margin-top:8px">${stList}</div>
+          <div style="display:flex;gap:8px;margin-top:10px">${actions}</div>
+        </div>`;
+      }).join('');
+    }
+
+    // Household Reminders (isolated from Train Reminders)
+    const REM_CATS = [
+      { key: 'BILL', label: 'Bill', repeat: 'MONTHLY', notif: true, banner: true, alarm: false, echo: false },
+      { key: 'DEADLINE', label: 'Deadline', repeat: 'NONE', notif: true, banner: true, alarm: true, echo: true },
+      { key: 'ERRAND', label: 'Errand', repeat: 'NONE', notif: true, banner: false, alarm: false, echo: false },
+      { key: 'CUSTOM', label: 'Custom', repeat: 'NONE', notif: true, banner: false, alarm: false, echo: false }
+    ];
+
+    function syncNativeGenericAlarms() {
+      if (!window.SpvAlarm?.syncGenericAlarms) return;
+      const alarms = [];
+      const now = Date.now();
+      genericReminders.filter((r) => r.status === 'ACTIVE').forEach((r) => {
+        (r.stages || []).forEach((st) => {
+          if (st && st.enabled && st.epoch_ms > now) {
+            const ch = st.channels || {};
+            const d = st.delivery || 'NOTIF';
+            alarms.push({
+              id: `${r.id}_${st.key}`,
+              title: r.title || 'Household Reminder',
+              subtitle: st.label || r.notes || '',
+              delivery: d,
+              useNotif: ch.notif !== undefined ? Boolean(ch.notif) : true,
+              useBanner: ch.banner !== undefined ? Boolean(ch.banner) : (d === 'BANNER' || d === 'FULL_ALARM'),
+              useAlarm: ch.alarm !== undefined ? Boolean(ch.alarm) : (d === 'FULL_ALARM'),
+              colorHex: st.color || '#10B981',
+              snoozeMinutes: Number(r.snooze_minutes) || 60,
+              triggerAtMs: st.epoch_ms
+            });
+          }
+        });
+      });
+      try { window.SpvAlarm.syncGenericAlarms(JSON.stringify(alarms)); } catch (e) {}
+    }
+
+    function renderRemCatRail() {
+      const rail = document.getElementById('remCatRail');
+      if (!rail) return;
+      rail.innerHTML = REM_CATS.map((c) =>
+        `<button class="chip-btn${c.key === remCategory ? ' active' : ''}" onclick="setRemCategory('${c.key}')">${c.label}</button>`
+      ).join('');
+    }
+
+    function onRemRepeatChange() {
+      const val = document.getElementById('remRepeat').value;
+      const wrap = document.getElementById('remCustomMonthsWrap');
+      if (wrap) wrap.style.display = val === 'CUSTOM_MONTHS' ? 'block' : 'none';
+      if (val === 'CUSTOM_MONTHS') {
+        if (remCustomMonths.length === 0) applyRemMonthPreset('TARGET');
+        else renderRemMonthChips();
+      }
+    }
+
+    function applyRemMonthPreset(preset) {
+      if (preset === 'TARGET') {
+        const dt = document.getElementById('remTargetDt').value;
+        const m = dt && dt.match(/^\d{4}-(\d{2})/);
+        remCustomMonths = [m ? parseInt(m[1], 10) : 1];
+      } else {
+        remCustomMonths = [...preset].sort((a, b) => a - b);
+      }
+      renderRemMonthChips();
+    }
+
+    function toggleRemMonth(m) {
+      if (remCustomMonths.includes(m)) {
+        remCustomMonths = remCustomMonths.filter((x) => x !== m);
+      } else {
+        remCustomMonths = [...remCustomMonths, m].sort((a, b) => a - b);
+      }
+      renderRemMonthChips();
+    }
+
+    function renderRemMonthChips() {
+      const el = document.getElementById('remMonthChips');
+      if (!el) return;
+      el.innerHTML = MONTH_SHORT.map((lbl, idx) => {
+        const m = idx + 1;
+        const active = remCustomMonths.includes(m);
+        return `<button type="button" class="chip-btn${active ? ' active' : ''}" style="padding:5px 0;font-size:11px;text-align:center" onclick="toggleRemMonth(${m})">${lbl}</button>`;
+      }).join('');
+    }
+
+    function formatRemRepeat(r) {
+      const rep = r.repeat || 'NONE';
+      if (rep === 'NONE') return '';
+      if (rep === 'MONTHLY') return 'All Months';
+      if (rep === 'EVEN_MONTHS') return 'Even Months';
+      if (rep === 'ODD_MONTHS') return 'Odd Months';
+      if (rep === 'CUSTOM_MONTHS') {
+        const names = (r.repeat_months || []).map((m) => MONTH_SHORT[m - 1]).filter(Boolean);
+        return names.length > 0 ? names.join(', ') : 'Custom Months';
+      }
+      return rep;
+    }
+
+    function setRemCategory(cat) {
+      remCategory = cat;
+      const def = REM_CATS.find((c) => c.key === cat) || REM_CATS[0];
+      document.getElementById('remRepeat').value = def.repeat;
+      document.getElementById('remChNotif').checked = def.notif;
+      document.getElementById('remChBanner').checked = def.banner;
+      document.getElementById('remChAlarm').checked = def.alarm;
+      document.getElementById('remEcho').checked = def.echo;
+      onRemRepeatChange();
+      renderRemCatRail();
+    }
+
+    function openReminderSheet() {
+      document.getElementById('remTitle').value = '';
+      document.getElementById('remNotes').value = '';
+      document.getElementById('remSnoozeMins').value = '60';
+      remCustomMonths = [];
+      const defMs = Date.now() + 2 * 3600000;
+      const istStr = new Date(defMs + 5.5 * 3600000).toISOString().slice(0, 16);
+      document.getElementById('remTargetDt').value = istStr;
+      setRemCategory('BILL');
+      openSheet('reminderSheet');
+    }
+
+    async function saveGenericReminder() {
+      const title = document.getElementById('remTitle').value.trim();
+      const dt = document.getElementById('remTargetDt').value;
+      if (!title) { showToast('Enter a title'); return; }
+      if (!dt) { showToast('Pick a due date & time'); return; }
+      const repeatVal = document.getElementById('remRepeat').value;
+      const payload = {
+        category: remCategory,
+        title,
+        notes: document.getElementById('remNotes').value.trim(),
+        target_datetime_ist: `${dt}:00+05:30`,
+        repeat: repeatVal,
+        repeat_months: repeatVal === 'CUSTOM_MONTHS' ? remCustomMonths : undefined,
+        snooze_minutes: parseInt(document.getElementById('remSnoozeMins').value, 10) || 60,
+        channels: {
+          notif: document.getElementById('remChNotif').checked,
+          banner: document.getElementById('remChBanner').checked,
+          alarm: document.getElementById('remChAlarm').checked
+        },
+        echo_callout: document.getElementById('remEcho').checked
+      };
+      if (!token) { showToast('Sign in first'); return; }
+      try {
+        const created = await api('/v1/reminders', { method: 'POST', body: JSON.stringify(payload) });
+        if (created) {
+          genericReminders.unshift(created);
+          syncNativeGenericAlarms();
+          closeSheet('reminderSheet');
+          render();
+          showToast('Household reminder saved');
+        }
+      } catch (err) {
+        showToast(err.message || 'Could not save reminder');
+      }
+    }
+
+    async function markGenericDone(id) {
+      try {
+        const updated = await api(`/v1/reminders/${id}/done`, { method: 'POST' });
+        genericReminders = genericReminders.map((r) => (r.id === id ? updated : r));
+        syncNativeGenericAlarms();
+        window.SpvAlarm?.clearGenericAlerts?.();
+        render();
+        showToast(updated.status === 'ACTIVE' ? `Rolled forward to ${updated.target_datetime_ist.slice(0, 10)}` : 'Marked done — alerts cleared');
+      } catch (err) {
+        showToast(err.message || 'Update failed');
+      }
+    }
+
+    async function deleteGenericReminder(id) {
+      try {
+        await api(`/v1/reminders/${id}`, { method: 'DELETE' });
+        genericReminders = genericReminders.filter((r) => r.id !== id);
+        syncNativeGenericAlarms();
+        render();
+        showToast('Reminder deleted');
+      } catch (err) {
+        showToast(err.message || 'Delete failed');
+      }
+    }
+
+    function addGenericToClock(id) {
+      const r = genericReminders.find((x) => x.id === id);
+      if (!r) return;
+      const firstActive = (r.stages || []).find((s) => s && s.enabled) || { at: r.target_datetime_ist };
+      const m = (firstActive.at || '').match(/T(\d{2}):(\d{2})/);
+      if (!m) { showToast('Invalid alarm time'); return; }
+      const hh = parseInt(m[1], 10);
+      const mm = parseInt(m[2], 10);
+      if (window.SpvAlarm?.addToSystemClock) {
+        window.SpvAlarm.addToSystemClock(hh, mm, r.title);
+      } else {
+        showToast(`Set phone Clock alarm for ${m[1]}:${m[2]} IST`);
+      }
+    }
+
+    function renderRemPermissions() {
+      const card = document.getElementById('remPermCard');
+      if (!card) return;
+      if (!window.SpvAlarm?.getPermissionStatus) {
+        card.style.display = 'none';
+        return;
+      }
+      let st = { exactAlarm: false, batteryUnrestricted: false, notifications: false, overlay: false };
+      try { st = JSON.parse(window.SpvAlarm.getPermissionStatus()); } catch (e) {}
+      if (st.exactAlarm && st.batteryUnrestricted && st.notifications && st.overlay) {
+        card.style.display = 'none';
+        return;
+      }
+      const mkChip = (ok, label, fn) => ok
+        ? `<span class="pill primary" style="font-size:11px">✓ ${label}</span>`
+        : `<button class="chip-btn" style="border-color:var(--warn);color:var(--warn);font-size:11px" onclick="window.SpvAlarm.${fn}()">Enable ${label}</button>`;
+      card.style.display = 'block';
+      card.innerHTML = `
+        <div style="font-size:12px;font-weight:700;margin-bottom:8px">Alarm &amp; Banner Permissions</div>
+        <div style="display:flex;flex-wrap:wrap;gap:6px">
+          ${mkChip(st.exactAlarm, 'Exact Alarms', 'requestExactAlarm')}
+          ${mkChip(st.batteryUnrestricted, 'Battery Unrestricted', 'requestBatteryUnrestricted')}
+          ${mkChip(st.notifications, 'Notifications', 'requestNotifications')}
+          ${mkChip(st.overlay, 'Top Banner', 'requestOverlay')}
+        </div>`;
+    }
+
+    function renderReminders() {
+      renderRemPermissions();
+      const active = genericReminders.filter((r) => r.status === 'ACTIVE');
+      const pill = document.getElementById('hubRemPill');
+      const sub = document.getElementById('hubRemSub');
+      if (pill) pill.textContent = `${active.length} active`;
+      if (sub) sub.textContent = active.length > 0
+        ? `${active[0].title} · ${fmtCountdown(active[0].target_epoch_ms)}`
+        : 'Bills · Deadlines · Errands · Custom';
+
+      const el = document.getElementById('remindersList');
+      if (!el) return;
+      if (genericReminders.length === 0) {
+        el.innerHTML = `<div class="card" style="text-align:center;padding:24px 16px"><div style="font-size:14px;font-weight:700">No household reminders yet</div><div class="faint" style="margin-top:4px">Tap + Reminder for bills, deadlines, errands, or custom alerts.</div></div>`;
+        return;
+      }
+      el.innerHTML = genericReminders.map((r) => {
+        const isDone = r.status !== 'ACTIVE';
+        const badge = isDone ? '<span class="pill primary">Done ✓</span>' : `<span class="pill warn tabular">${fmtCountdown(r.target_epoch_ms)}</span>`;
+        const tText = (r.target_datetime_ist || '').slice(0, 16).replace('T', ' ');
+        const repText = formatRemRepeat(r);
+        const repLbl = repText ? ` · ${repText}` : '';
+        const stList = (r.stages || []).map((s) => {
+          const cls = s.enabled ? 'pill primary' : 'pill';
+          const ch = s.channels || {};
+          const chTags = [];
+          if (ch.notif !== undefined ? ch.notif : true) chTags.push('Notif');
+          if (ch.banner !== undefined ? ch.banner : (s.delivery === 'BANNER' || s.delivery === 'FULL_ALARM')) chTags.push('Banner');
+          if (ch.alarm !== undefined ? ch.alarm : s.delivery === 'FULL_ALARM') chTags.push('Alarm');
+          if (s.echo_callout) chTags.push('Echo');
+          return `<span class="${cls}" style="font-size:10px">${s.label}${s.skipped ? ' (past)' : ''} · ${chTags.join(' + ')}</span>`;
+        }).join(' ');
+        const actions = isDone
+          ? `<button class="chip-btn" onclick="deleteGenericReminder('${r.id}')">Delete</button>`
+          : `<button class="chip-btn active" onclick="markGenericDone('${r.id}')">Mark Done ✓</button><button class="chip-btn" onclick="addGenericToClock('${r.id}')">+ Clock</button><button class="chip-btn" onclick="deleteGenericReminder('${r.id}')">Delete</button>`;
+        return `<div class="card" style="opacity:${isDone ? '0.68' : '1'}">
+          <div class="row-between">
+            <div style="font-size:15px;font-weight:700">${r.title}</div>
+            ${badge}
+          </div>
+          <div class="faint tabular" style="margin-top:4px">${r.category}${repLbl} · ${tText} IST</div>
+          ${r.notes ? `<div class="muted" style="margin-top:4px;font-size:12px">${r.notes}</div>` : ''}
+          <div style="display:flex;gap:5px;flex-wrap:wrap;margin-top:8px">${stList}</div>
+          <div style="display:flex;gap:8px;margin-top:10px">${actions}</div>
+        </div>`;
+      }).join('');
+    }
+
     // Voice Commands & Help Sheet
     const HELP_GUIDE = {
+      reminders: {
+        label: 'Reminders',
+        title: 'My Household Reminder',
+        color: 'var(--warn)',
+        invoke: '"Alexa, open my household reminder"',
+        commands: [
+          ['"Remind me to pay EB bill on January 15 at 10 AM"', 'Creates reminder in HouseholdReminders & schedules Echo alert'],
+          ['"What reminders are coming up?"', 'Lists your next active household reminders'],
+          ['"Mark EB bill done"', 'Closes one-time reminders or rolls recurring ones forward'],
+          ['"Delete EB bill"', 'Deletes the reminder record'],
+          ['"Sync reminders"', 'Schedules Echo callouts for UI-created stages']
+        ],
+        note: 'Category templates (Bill, Deadline, Errand, Custom) with multi-select alert channels (Notif, Persistent Banner, Must-Dismiss Alarm, Echo ~20s), month-based repeats (All, Even, Odd, Custom Months for EB/school/tax/insurance), and dual Snooze (15m / 1h / 4h / 1d + 1 day). Strictly isolated from Train Reminders (HouseholdReminders table, /v1/reminders, spv_generic_alerts, IDs 20010–29999).'
+      },
+      trains: {
+        label: 'Trains',
+        title: 'My Train Reminder',
+        color: 'var(--danger)',
+        invoke: '"Alexa, open my train reminder"',
+        commands: [
+          ['"Set a normal booking for March 15"', 'Computes 60-day ARP (8 AM IST) and schedules Echo callouts'],
+          ['"Set Tatkal AC for tomorrow"', 'Schedules 10 AM IST Tatkal AC reminders'],
+          ['"Set Tatkal sleeper for tomorrow"', 'Schedules 11 AM IST Tatkal Non-AC reminders'],
+          ['"What bookings are coming up?"', 'Reads your next active IRCTC reminders'],
+          ['"Sync reminders"', 'Pushes UI-created train reminders to Echo Plus'],
+          ['"Cancel the Chennai reminder"', 'Deletes the reminder record']
+        ],
+        note: 'Stages: Day before (9 AM or 8 PM IST), T-30m amber floating banner, and T-5m red banner + must-dismiss alarm (Snooze 5 min; +2 min on earlier ring). Includes + Clock OS fallback, 4-chip live permissions (Exact Alarms, Battery Unrestricted, Notifications, Top Banner), and shared TrainReminders DynamoDB table.'
+      },
       milk: {
         label: 'Milk',
         title: 'My Milk Tracker',
@@ -2049,6 +2787,8 @@
       document.getElementById('hubMathsBar').style.width = `${Math.min(100, Math.round(((m.xp || 0) / 500) * 100))}%`;
 
       renderSkillsTab();
+      renderTrains();
+      renderReminders();
 
       [0, 1, 2, 3].forEach((n) => {
         document.getElementById('b' + n).className = 'qbtn' + (entries[activeDate]?.packets === n ? ' selected' : '');
