@@ -17,6 +17,8 @@ import android.widget.Button
 import android.widget.LinearLayout
 import android.widget.TextView
 import androidx.activity.ComponentActivity
+import androidx.core.view.ViewCompat
+import androidx.core.view.WindowInsetsCompat
 
 class GenericAlarmRingActivity : ComponentActivity() {
 
@@ -137,6 +139,11 @@ class GenericAlarmRingActivity : ComponentActivity() {
             root.addView(snoozeDayBtn, lp)
         }
 
+        ViewCompat.setOnApplyWindowInsetsListener(root) { v, insets ->
+            val bars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
+            v.setPadding(bars.left + 48, bars.top + 64, bars.right + 48, bars.bottom + 64)
+            insets
+        }
         setContentView(root)
     }
 

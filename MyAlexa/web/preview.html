@@ -1087,7 +1087,7 @@
       <div class="sheet-handle"></div>
       <div class="sheet-hdr">
         <div>
-          <div class="sheet-title">New Train Reminder</div>
+          <div class="sheet-title" id="trainSheetTitle">New Train Reminder</div>
           <div class="faint">IRCTC booking window (IST)</div>
         </div>
         <button class="chip-btn" onclick="closeSheet('trainSheet')">Close</button>
@@ -1140,7 +1140,7 @@
       <div class="sheet-handle"></div>
       <div class="sheet-hdr">
         <div>
-          <div class="sheet-title">New Household Reminder</div>
+          <div class="sheet-title" id="remSheetTitle">New Household Reminder</div>
           <div class="faint">Bills, deadlines, errands &amp; custom (IST)</div>
         </div>
         <button class="chip-btn" onclick="closeSheet('reminderSheet')">Close</button>
@@ -1225,6 +1225,7 @@
     const THEMES = ['graphite', 'tulsi', 'neel', 'jamun', 'kesar', 'samudra'];
 
     let token = localStorage.getItem('myalexa_token') || '';
+    let refreshToken = localStorage.getItem('myalexa_refresh_token') || '';
     let userName = localStorage.getItem('myalexa_user') || 'Sivaram';
     let RATE = 22;
     const today = new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Kolkata' });
@@ -1246,6 +1247,8 @@
     let remCustomMonths = [];
     const MONTH_SHORT = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
     let trainType = 'NORMAL';
+    let editingTrainId = null;
+    let editingRemId = null;
     let liveSkills = { hindi: null, geo: null, maths: null };
     let syncState = 'signed_out';
 
@@ -1348,7 +1351,10 @@
     function onAccountAction() {
       if (!token) { openSheet('loginSheet'); return; }
       token = '';
+      refreshToken = '';
       localStorage.removeItem('myalexa_token');
+      localStorage.removeItem('myalexa_refresh_token');
+      window.SpvAlarm?.clearSyncCredentials?.();
       syncState = 'signed_out';
       updateStatusPill();
       showToast('Signed out');
@@ -1396,9 +1402,14 @@
         const data = await res.json();
         if (data.AuthenticationResult?.AccessToken) {
           token = data.AuthenticationResult.AccessToken;
+          if (data.AuthenticationResult.RefreshToken) {
+            refreshToken = data.AuthenticationResult.RefreshToken;
+            localStorage.setItem('myalexa_refresh_token', refreshToken);
+          }
           userName = u || 'Sivaram';
           localStorage.setItem('myalexa_token', token);
           localStorage.setItem('myalexa_user', userName);
+          window.SpvAlarm?.saveSyncCredentials?.(API_URL, token, refreshToken, CLIENT_ID);
           closeSheet('loginSheet');
           showToast('Signed in');
           await syncFromAWS();
@@ -1419,6 +1430,7 @@
       if (res.status === 401) {
         token = '';
         localStorage.removeItem('myalexa_token');
+        window.SpvAlarm?.clearSyncCredentials?.();
         syncState = 'signed_out';
         updateStatusPill();
         openSheet('loginSheet');
@@ -2079,6 +2091,9 @@
     }
 
     function openTrainSheet() {
+      editingTrainId = null;
+      const ttl = document.getElementById('trainSheetTitle');
+      if (ttl) ttl.textContent = 'New Train Reminder';
       trainType = 'NORMAL';
       document.getElementById('trLabel').value = '';
       document.getElementById('trNumber').value = '';
@@ -2090,8 +2105,27 @@
       document.getElementById('trStage1Mode').value = 'DAY_BEFORE_9AM';
       document.getElementById('trStage2').checked = true;
       document.getElementById('trStage3').checked = true;
-      renderTrainTypeRail();
-      updateTrainPreview();
+      setTrainType('NORMAL');
+      openSheet('trainSheet');
+    }
+
+    function editTrainItem(id) {
+      const r = trainReminders.find((x) => x.id === id);
+      if (!r) return;
+      editingTrainId = id;
+      const ttl = document.getElementById('trainSheetTitle');
+      if (ttl) ttl.textContent = 'Edit Train Reminder';
+      document.getElementById('trLabel').value = r.label || '';
+      document.getElementById('trNumber').value = r.train_no || '';
+      const type = r.booking_type || 'NORMAL';
+      document.getElementById('trTravelDate').value = r.travel_date || '';
+      document.getElementById('trOriginOffset').checked = Number(r.origin_offset_days) === -1;
+      document.getElementById('trCustomDt').value = type === 'CUSTOM' ? (r.booking_datetime_ist || '').slice(0, 16) : '';
+      document.getElementById('trStage1').checked = r.stages?.day_before_9am?.requested_enabled !== false;
+      document.getElementById('trStage1Mode').value = r.stage1_mode || 'DAY_BEFORE_9AM';
+      document.getElementById('trStage2').checked = r.stages?.minus_30m?.requested_enabled !== false;
+      document.getElementById('trStage3').checked = r.stages?.minus_5m?.requested_enabled !== false;
+      setTrainType(type);
       openSheet('trainSheet');
     }
 
@@ -2152,13 +2186,19 @@
       };
       if (!token) { showToast('Sign in first'); return; }
       try {
-        const created = await api('/v1/trains', { method: 'POST', body: JSON.stringify(payload) });
-        if (created) {
-          trainReminders.unshift(created);
+        const isEdit = Boolean(editingTrainId);
+        const saved = await api(isEdit ? `/v1/trains/${editingTrainId}` : '/v1/trains', {
+          method: isEdit ? 'PUT' : 'POST',
+          body: JSON.stringify(payload)
+        });
+        if (saved) {
+          if (isEdit) trainReminders = trainReminders.map((r) => (r.id === editingTrainId ? saved : r));
+          else trainReminders.unshift(saved);
+          editingTrainId = null;
           syncNativeAlarms();
           closeSheet('trainSheet');
           render();
-          showToast('Reminder saved & alarm armed');
+          showToast(isEdit ? 'Reminder updated & alarm re-armed' : 'Reminder saved & alarm armed');
         }
       } catch (err) {
         showToast(err.message || 'Could not save reminder');
@@ -2222,9 +2262,9 @@
         card.style.display = 'none';
         return;
       }
-      let st = { exactAlarm: false, batteryUnrestricted: false, notifications: false, overlay: false };
+      let st = { exactAlarm: false, batteryUnrestricted: false, notifications: false, overlay: false, fullScreenIntent: true };
       try { st = JSON.parse(window.SpvAlarm.getPermissionStatus()); } catch (e) {}
-      if (st.exactAlarm && st.batteryUnrestricted && st.notifications && st.overlay) {
+      if (st.exactAlarm && st.batteryUnrestricted && st.notifications && st.overlay && st.fullScreenIntent !== false) {
         card.style.display = 'none';
         return;
       }
@@ -2239,6 +2279,7 @@
           ${mkChip(st.batteryUnrestricted, 'Battery Unrestricted', 'requestBatteryUnrestricted')}
           ${mkChip(st.notifications, 'Notifications', 'requestNotifications')}
           ${mkChip(st.overlay, 'Top Banner', 'requestOverlay')}
+          ${mkChip(st.fullScreenIntent !== false, 'Full-Screen Alarm', 'requestFullScreenIntent')}
         </div>`;
     }
 
@@ -2275,7 +2316,7 @@
         }).join(' ');
         const actions = isBooked
           ? `<button class="chip-btn" onclick="deleteTrainItem('${r.id}')">Delete</button>`
-          : `<button class="chip-btn active" onclick="markBooked('${r.id}')">Mark Booked ✓</button><button class="chip-btn" onclick="addTrainToClock('${r.id}')">+ Clock</button><button class="chip-btn" onclick="deleteTrainItem('${r.id}')">Delete</button>`;
+          : `<button class="chip-btn active" onclick="markBooked('${r.id}')">Mark Booked ✓</button><button class="chip-btn" onclick="editTrainItem('${r.id}')">Edit</button><button class="chip-btn" onclick="addTrainToClock('${r.id}')">+ Clock</button><button class="chip-btn" onclick="deleteTrainItem('${r.id}')">Delete</button>`;
         return `<div class="card" style="opacity:${isBooked ? '0.68' : '1'}">
           <div class="row-between">
             <div style="font-size:15px;font-weight:700">${r.label}${r.train_no ? ` · #${r.train_no}` : ''}</div>
@@ -2397,6 +2438,9 @@
     }
 
     function openReminderSheet() {
+      editingRemId = null;
+      const ttl = document.getElementById('remSheetTitle');
+      if (ttl) ttl.textContent = 'New Household Reminder';
       document.getElementById('remTitle').value = '';
       document.getElementById('remNotes').value = '';
       document.getElementById('remSnoozeMins').value = '60';
@@ -2405,6 +2449,29 @@
       const istStr = new Date(defMs + 5.5 * 3600000).toISOString().slice(0, 16);
       document.getElementById('remTargetDt').value = istStr;
       setRemCategory('BILL');
+      openSheet('reminderSheet');
+    }
+
+    function editGenericReminder(id) {
+      const r = genericReminders.find((x) => x.id === id);
+      if (!r) return;
+      editingRemId = id;
+      const ttl = document.getElementById('remSheetTitle');
+      if (ttl) ttl.textContent = 'Edit Household Reminder';
+      remCategory = r.category || 'CUSTOM';
+      document.getElementById('remTitle').value = r.title || '';
+      document.getElementById('remNotes').value = r.notes || '';
+      document.getElementById('remTargetDt').value = (r.target_datetime_ist || '').slice(0, 16);
+      document.getElementById('remRepeat').value = r.repeat || 'NONE';
+      remCustomMonths = Array.isArray(r.repeat_months) ? [...r.repeat_months] : [];
+      document.getElementById('remSnoozeMins').value = String(r.snooze_minutes || 60);
+      const ch = r.channels || {};
+      document.getElementById('remChNotif').checked = ch.notif !== undefined ? Boolean(ch.notif) : true;
+      document.getElementById('remChBanner').checked = Boolean(ch.banner);
+      document.getElementById('remChAlarm').checked = Boolean(ch.alarm);
+      document.getElementById('remEcho').checked = Boolean(r.echo_callout);
+      onRemRepeatChange();
+      renderRemCatRail();
       openSheet('reminderSheet');
     }
 
@@ -2431,13 +2498,19 @@
       };
       if (!token) { showToast('Sign in first'); return; }
       try {
-        const created = await api('/v1/reminders', { method: 'POST', body: JSON.stringify(payload) });
-        if (created) {
-          genericReminders.unshift(created);
+        const isEdit = Boolean(editingRemId);
+        const saved = await api(isEdit ? `/v1/reminders/${editingRemId}` : '/v1/reminders', {
+          method: isEdit ? 'PUT' : 'POST',
+          body: JSON.stringify(payload)
+        });
+        if (saved) {
+          if (isEdit) genericReminders = genericReminders.map((r) => (r.id === editingRemId ? saved : r));
+          else genericReminders.unshift(saved);
+          editingRemId = null;
           syncNativeGenericAlarms();
           closeSheet('reminderSheet');
           render();
-          showToast('Household reminder saved');
+          showToast(isEdit ? 'Reminder updated & alert re-armed' : 'Household reminder saved');
         }
       } catch (err) {
         showToast(err.message || 'Could not save reminder');
@@ -2491,9 +2564,9 @@
         card.style.display = 'none';
         return;
       }
-      let st = { exactAlarm: false, batteryUnrestricted: false, notifications: false, overlay: false };
+      let st = { exactAlarm: false, batteryUnrestricted: false, notifications: false, overlay: false, fullScreenIntent: true };
       try { st = JSON.parse(window.SpvAlarm.getPermissionStatus()); } catch (e) {}
-      if (st.exactAlarm && st.batteryUnrestricted && st.notifications && st.overlay) {
+      if (st.exactAlarm && st.batteryUnrestricted && st.notifications && st.overlay && st.fullScreenIntent !== false) {
         card.style.display = 'none';
         return;
       }
@@ -2508,6 +2581,7 @@
           ${mkChip(st.batteryUnrestricted, 'Battery Unrestricted', 'requestBatteryUnrestricted')}
           ${mkChip(st.notifications, 'Notifications', 'requestNotifications')}
           ${mkChip(st.overlay, 'Top Banner', 'requestOverlay')}
+          ${mkChip(st.fullScreenIntent !== false, 'Full-Screen Alarm', 'requestFullScreenIntent')}
         </div>`;
     }
 
@@ -2545,7 +2619,7 @@
         }).join(' ');
         const actions = isDone
           ? `<button class="chip-btn" onclick="deleteGenericReminder('${r.id}')">Delete</button>`
-          : `<button class="chip-btn active" onclick="markGenericDone('${r.id}')">Mark Done ✓</button><button class="chip-btn" onclick="addGenericToClock('${r.id}')">+ Clock</button><button class="chip-btn" onclick="deleteGenericReminder('${r.id}')">Delete</button>`;
+          : `<button class="chip-btn active" onclick="markGenericDone('${r.id}')">Mark Done ✓</button><button class="chip-btn" onclick="editGenericReminder('${r.id}')">Edit</button><button class="chip-btn" onclick="addGenericToClock('${r.id}')">+ Clock</button><button class="chip-btn" onclick="deleteGenericReminder('${r.id}')">Delete</button>`;
         return `<div class="card" style="opacity:${isDone ? '0.68' : '1'}">
           <div class="row-between">
             <div style="font-size:15px;font-weight:700">${r.title}</div>
@@ -2814,7 +2888,10 @@
       document.getElementById('calGrid').innerHTML = cells.join('');
     }
 
-    if (token) syncFromAWS();
+    if (token) {
+      window.SpvAlarm?.saveSyncCredentials?.(API_URL, token, refreshToken, CLIENT_ID);
+      syncFromAWS();
+    }
     else { render(); openSheet('loginSheet'); }
   </script>
 </body>

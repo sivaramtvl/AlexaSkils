@@ -89,5 +89,6 @@ class MainActivity : ComponentActivity() {
         })
 
         webView.loadUrl("https://appassets.androidplatform.net/assets/preview.html")
+        AlarmSyncWorker.enqueuePeriodic(this)
     }
 }

@@ -3,9 +3,14 @@ package app.myalexa.android
 import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
+import android.os.PowerManager
 
 class AlarmReceiver : BroadcastReceiver() {
     override fun onReceive(context: Context, intent: Intent) {
+        val pm = context.getSystemService(Context.POWER_SERVICE) as PowerManager
+        val wl = pm.newWakeLock(PowerManager.PARTIAL_WAKE_LOCK, "spv:train_alarm_handoff")
+        try { wl.acquire(10_000L) } catch (_: Exception) {}
+
         val alarmId = intent.getStringExtra("alarm_id") ?: ""
         val title = intent.getStringExtra("title") ?: "IRCTC Train Booking"
         val trainNo = intent.getStringExtra("train_no") ?: ""

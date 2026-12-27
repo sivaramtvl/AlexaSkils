@@ -350,6 +350,7 @@ async function createReminder(householdId, payload = {}, source = 'ui', db = doc
     stages,
     status: 'ACTIVE',
     source,
+    external_ref: payload.external_ref ? String(payload.external_ref).trim().slice(0, 80) : null,
     updated_at: new Date(nowMs).toISOString()
   };
 
@@ -432,6 +433,9 @@ async function updateReminder(householdId, id, payload = {}, db = docClient, now
     echo_callout: echoCallout,
     action,
     stages,
+    external_ref: payload.external_ref !== undefined
+      ? (payload.external_ref ? String(payload.external_ref).trim().slice(0, 80) : null)
+      : (existing.external_ref || null),
     updated_at: new Date(nowMs).toISOString()
   };
 
@@ -509,6 +513,66 @@ async function deleteReminder(householdId, id, db = docClient) {
   return { id, deleted: true };
 }
 
+const EXTERNAL_ACTIVE_CAP = 50;
+const EXPLICIT_IST_REGEX = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2})?\+05:30$/;
+const ECHO_SYNC_NOTE = "Phone auto-arms within 15 min via WorkManager. Say 'Alexa, ask my household reminder to sync reminders' for Echo Plus.";
+
+async function upsertExternalReminder(householdId, payload = {}, db = docClient, nowMs = Date.now()) {
+  const dtRaw = String(payload.target_datetime_ist || '').trim();
+  if (!EXPLICIT_IST_REGEX.test(dtRaw)) {
+    const err = new Error('target_datetime_ist must include explicit +05:30 IST offset');
+    err.statusCode = 400;
+    throw err;
+  }
+
+  const source = String(payload.source || 'ai_gateway').trim().toLowerCase().replace(/[^a-z0-9_-]/g, '').slice(0, 32) || 'ai_gateway';
+  const externalRef = payload.external_ref ? String(payload.external_ref).trim().slice(0, 80) : null;
+
+  const { reminders } = await listReminders(householdId, db);
+  if (externalRef) {
+    const doneMatch = reminders.find((r) => r.external_ref === externalRef && r.status === 'DONE');
+    if (doneMatch) {
+      return { skipped: true, reason: 'already_done', reminder: doneMatch };
+    }
+    const activeMatch = reminders.find((r) => r.external_ref === externalRef && r.status === 'ACTIVE');
+    if (activeMatch) {
+      const updated = await updateReminder(
+        householdId,
+        activeMatch.id,
+        { ...payload, external_ref: externalRef },
+        db,
+        nowMs
+      );
+      const out = { upserted: 'updated', reminder: updated };
+      if (updated.echo_callout) out.echo_sync_note = ECHO_SYNC_NOTE;
+      return out;
+    }
+  }
+
+  const activeExternalCount = reminders.filter(
+    (r) => r.status === 'ACTIVE' && r.source !== 'ui' && r.source !== 'alexa'
+  ).length;
+  if (activeExternalCount >= EXTERNAL_ACTIVE_CAP) {
+    const err = new Error(`External active reminder limit (${EXTERNAL_ACTIVE_CAP}) reached`);
+    err.statusCode = 429;
+    throw err;
+  }
+
+  const effectiveRepeat = payload.repeat !== undefined
+    ? payload.repeat
+    : (externalRef ? 'NONE' : payload.repeat);
+  const created = await createReminder(
+    householdId,
+    { ...payload, repeat: effectiveRepeat, external_ref: externalRef },
+    source,
+    db,
+    nowMs
+  );
+  const out = { upserted: 'created', reminder: created };
+  if (created.echo_callout) out.echo_sync_note = ECHO_SYNC_NOTE;
+  return out;
+}
+
 module.exports = {
   REMINDERS_TABLE,
   defaultChannelsForCategory,
@@ -520,5 +584,6 @@ module.exports = {
   createReminder,
   updateReminder,
   markReminderDone,
-  deleteReminder
+  deleteReminder,
+  upsertExternalReminder
 };

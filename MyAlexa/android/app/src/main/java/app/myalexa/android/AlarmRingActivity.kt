@@ -21,6 +21,8 @@ import android.widget.Button
 import android.widget.LinearLayout
 import android.widget.TextView
 import androidx.activity.ComponentActivity
+import androidx.core.view.ViewCompat
+import androidx.core.view.WindowInsetsCompat
 import org.json.JSONObject
 
 class AlarmRingActivity : ComponentActivity() {
@@ -137,6 +139,11 @@ class AlarmRingActivity : ComponentActivity() {
         root.addView(dismissBtn, lp)
         root.addView(snoozeBtn, lp)
         root.addView(irctcBtn, lp)
+        ViewCompat.setOnApplyWindowInsetsListener(root) { v, insets ->
+            val bars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
+            v.setPadding(bars.left + 48, bars.top + 64, bars.right + 48, bars.bottom + 64)
+            insets
+        }
         setContentView(root)
     }
 
@@ -192,7 +199,7 @@ class AlarmRingActivity : ComponentActivity() {
             .apply()
         val showPi = PendingIntent.getActivity(
             this,
-            snoozeId.hashCode(),
+            AlarmBridge.trainRequestCode(snoozeId),
             Intent(this, MainActivity::class.java),
             PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
         )

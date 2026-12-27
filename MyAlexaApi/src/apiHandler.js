@@ -1,8 +1,22 @@
+const crypto = require('crypto');
 const { resolveAuthContext } = require('./authContext');
 const { getMilkRange, putMilkDate, bulkUpsertMilk, settleMilk, payMilkMonth, unpayMilkMonth, updateMilkConfig } = require('./services/milkService');
 const { getHindiSummary, getGeoSummary, getMathsSummary } = require('./services/skillsService');
 const { listTrains, createTrain, updateTrain, markTrainBooked, deleteTrain } = require('./services/trainService');
-const { listReminders, createReminder, updateReminder, markReminderDone, deleteReminder } = require('./services/reminderService');
+const { listReminders, createReminder, updateReminder, markReminderDone, deleteReminder, upsertExternalReminder } = require('./services/reminderService');
+
+const EXTERNAL_HOUSEHOLD_ID = process.env.HOUSEHOLD_ID || 'home';
+
+function verifyExternalApiKey(event) {
+  const expected = process.env.EXTERNAL_API_KEY || '';
+  if (!expected) return false;
+  const headers = event.headers || {};
+  const provided = headers['x-api-key'] || headers['X-Api-Key'] || '';
+  if (!provided || typeof provided !== 'string') return false;
+  const a = crypto.createHash('sha256').update(provided, 'utf8').digest();
+  const b = crypto.createHash('sha256').update(expected, 'utf8').digest();
+  return crypto.timingSafeEqual(a, b);
+}
 
 function json(statusCode, body) {
   return {
@@ -14,11 +28,28 @@ function json(statusCode, body) {
 
 exports.handler = async (event) => {
   try {
-    const auth = await resolveAuthContext(event);
     const method = event.requestContext?.http?.method || event.httpMethod;
     const path = event.rawPath || event.path || '';
     const query = event.queryStringParameters || {};
     const body = event.body ? JSON.parse(event.body) : {};
+
+    // External AI Gateway (X-Api-Key auth, scoped strictly to GET/POST /v1/external/reminders)
+    if (path.startsWith('/v1/external/')) {
+      if (!verifyExternalApiKey(event)) {
+        return json(401, { error: 'Unauthorized: invalid or missing X-Api-Key' });
+      }
+      if (path === '/v1/external/reminders' && method === 'GET') {
+        return json(200, await listReminders(EXTERNAL_HOUSEHOLD_ID));
+      }
+      if (path === '/v1/external/reminders' && method === 'POST') {
+        const result = await upsertExternalReminder(EXTERNAL_HOUSEHOLD_ID, body);
+        const status = result.upserted === 'created' ? 201 : 200;
+        return json(status, result);
+      }
+      return json(405, { error: 'Method Not Allowed' });
+    }
+
+    const auth = await resolveAuthContext(event);
 
     if (method === 'GET' && path === '/v1/milk') {
       const data = await getMilkRange(auth.householdId, query.from, query.to);

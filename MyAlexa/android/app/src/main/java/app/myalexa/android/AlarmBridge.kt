@@ -3,6 +3,7 @@ package app.myalexa.android
 import android.Manifest
 import android.app.Activity
 import android.app.AlarmManager
+import android.app.NotificationManager
 import android.app.PendingIntent
 import android.content.Context
 import android.content.Intent
@@ -22,13 +23,8 @@ class AlarmBridge(private val context: Context) {
 
     @JavascriptInterface
     fun syncAlarms(alarmsJson: String) {
-        val prefs = context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
-        val oldRaw = prefs.getString(KEY_ALARMS, "[]") ?: "[]"
-        cancelStored(oldRaw)
-        cancelSnooze(context)
-
-        prefs.edit().putString(KEY_ALARMS, alarmsJson).apply()
-        scheduleAll(context, alarmsJson)
+        bumpSyncRevision(context)
+        replaceTrainAlarms(context, alarmsJson, preserveSnooze = false)
     }
 
     @JavascriptInterface
@@ -51,12 +47,38 @@ class AlarmBridge(private val context: Context) {
         val overlayOk = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
             Settings.canDrawOverlays(context)
         } else true
+        val fsiOk = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.UPSIDE_DOWN_CAKE) {
+            val nm = context.getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
+            nm.canUseFullScreenIntent()
+        } else true
         return JSONObject().apply {
             put("exactAlarm", exactOk)
             put("batteryUnrestricted", batteryOk)
             put("notifications", notifOk)
             put("overlay", overlayOk)
+            put("fullScreenIntent", fsiOk)
         }.toString()
+    }
+
+    @JavascriptInterface
+    fun requestFullScreenIntent() {
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.UPSIDE_DOWN_CAKE) return
+        try {
+            val intent = Intent(Settings.ACTION_MANAGE_APP_USE_FULL_SCREEN_INTENT).apply {
+                data = Uri.parse("package:${context.packageName}")
+                addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+            }
+            context.startActivity(intent)
+        } catch (_: Exception) {
+            try {
+                context.startActivity(
+                    Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS).apply {
+                        data = Uri.parse("package:${context.packageName}")
+                        addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+                    }
+                )
+            } catch (_: Exception) {}
+        }
     }
 
     @JavascriptInterface
@@ -73,6 +95,7 @@ class AlarmBridge(private val context: Context) {
 
     @JavascriptInterface
     fun clearActiveAlerts() {
+        bumpSyncRevision(context)
         cancelSnooze(context)
         FloatingBannerService.hide(context)
         BookingNotificationHelper.cancelAll(context)
@@ -80,17 +103,43 @@ class AlarmBridge(private val context: Context) {
 
     @JavascriptInterface
     fun syncGenericAlarms(alarmsJson: String) {
-        val prefs = context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
-        val oldRaw = prefs.getString(KEY_GENERIC_ALARMS, "[]") ?: "[]"
-        cancelStoredGeneric(oldRaw)
-        cancelGenericSnooze(context)
+        bumpSyncRevision(context)
+        replaceGenericAlarms(context, alarmsJson, preserveSnooze = false)
+    }
 
-        prefs.edit().putString(KEY_GENERIC_ALARMS, alarmsJson).apply()
-        scheduleAllGeneric(context, alarmsJson)
+    @JavascriptInterface
+    fun saveSyncCredentials(apiBase: String, accessToken: String, refreshToken: String, clientId: String) {
+        val prefs = context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
+        val editor = prefs.edit()
+            .putString(KEY_SYNC_API_BASE, apiBase)
+            .putString(KEY_SYNC_ACCESS_TOKEN, accessToken)
+            .putString(KEY_SYNC_CLIENT_ID, clientId)
+        if (refreshToken.isNotBlank()) {
+            editor.putString(KEY_SYNC_REFRESH_TOKEN, refreshToken)
+        }
+        editor.apply()
+        AlarmSyncWorker.enqueuePeriodic(context)
+    }
+
+    @JavascriptInterface
+    fun clearSyncCredentials() {
+        context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
+            .edit()
+            .remove(KEY_SYNC_ACCESS_TOKEN)
+            .remove(KEY_SYNC_REFRESH_TOKEN)
+            .apply()
+        AlarmSyncWorker.cancel(context)
+    }
+
+    @JavascriptInterface
+    fun getLastBackgroundSync(): Long {
+        return context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
+            .getLong(KEY_SYNC_LAST_OK_MS, 0L)
     }
 
     @JavascriptInterface
     fun clearGenericAlerts() {
+        bumpSyncRevision(context)
         cancelGenericSnooze(context)
         GenericBannerService.hide(context)
         GenericNotificationHelper.cancelAll(context)
@@ -198,7 +247,89 @@ class AlarmBridge(private val context: Context) {
         const val KEY_SNOOZE_ID = "active_snooze_id"
         const val KEY_GENERIC_ALARMS = "scheduled_generic_alarms_json"
         const val KEY_GENERIC_SNOOZE_ID = "active_generic_snooze_id"
+        const val KEY_SYNC_API_BASE = "sync_api_base"
+        const val KEY_SYNC_ACCESS_TOKEN = "sync_access_token"
+        const val KEY_SYNC_REFRESH_TOKEN = "sync_refresh_token"
+        const val KEY_SYNC_CLIENT_ID = "sync_client_id"
+        const val KEY_SYNC_LAST_OK_MS = "sync_last_ok_ms"
+        const val KEY_SYNC_REVISION = "sync_revision"
         const val REQ_NOTIFICATIONS = 1001
+
+        fun trainRequestCode(id: String): Int {
+            val raw = id.hashCode() and 0x7fffffff
+            // Disjoint range 10000–19989 (Household reserves 20001–29999)
+            return 10000 + (raw % 9990)
+        }
+
+        @Synchronized
+        fun bumpSyncRevision(context: Context): Long {
+            val prefs = context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
+            val next = prefs.getLong(KEY_SYNC_REVISION, 0L) + 1L
+            prefs.edit().putLong(KEY_SYNC_REVISION, next).apply()
+            return next
+        }
+
+        fun cancelAllTrainAlarms(context: Context, jsonStr: String) {
+            val am = context.getSystemService(Context.ALARM_SERVICE) as AlarmManager
+            try {
+                val arr = JSONArray(jsonStr)
+                for (i in 0 until arr.length()) {
+                    val obj = arr.optJSONObject(i) ?: continue
+                    val id = obj.optString("id")
+                    am.cancel(buildPendingIntent(context, id, obj))
+                }
+            } catch (_: Exception) {
+            }
+        }
+
+        @Synchronized
+        fun replaceTrainAlarms(
+            context: Context,
+            alarmsJson: String,
+            preserveSnooze: Boolean = false,
+            expectedRevision: Long = -1L
+        ) {
+            val prefs = context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
+            if (expectedRevision >= 0L && prefs.getLong(KEY_SYNC_REVISION, 0L) != expectedRevision) {
+                return
+            }
+            val oldRaw = prefs.getString(KEY_ALARMS, "[]") ?: "[]"
+            cancelAllTrainAlarms(context, oldRaw)
+            if (!preserveSnooze) cancelSnooze(context)
+            prefs.edit().putString(KEY_ALARMS, alarmsJson).apply()
+            scheduleAll(context, alarmsJson)
+        }
+
+        fun cancelAllGenericAlarms(context: Context, jsonStr: String) {
+            val am = context.getSystemService(Context.ALARM_SERVICE) as AlarmManager
+            try {
+                val arr = JSONArray(jsonStr)
+                for (i in 0 until arr.length()) {
+                    val obj = arr.optJSONObject(i) ?: continue
+                    val id = obj.optString("id")
+                    am.cancel(buildGenericPendingIntent(context, id, obj))
+                }
+            } catch (_: Exception) {
+            }
+        }
+
+        @Synchronized
+        fun replaceGenericAlarms(
+            context: Context,
+            alarmsJson: String,
+            preserveSnooze: Boolean = false,
+            expectedRevision: Long = -1L
+        ) {
+            val prefs = context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
+            if (expectedRevision >= 0L && prefs.getLong(KEY_SYNC_REVISION, 0L) != expectedRevision) {
+                return
+            }
+            val oldRaw = prefs.getString(KEY_GENERIC_ALARMS, "[]") ?: "[]"
+            cancelAllGenericAlarms(context, oldRaw)
+            if (!preserveSnooze) cancelGenericSnooze(context)
+            prefs.edit().putString(KEY_GENERIC_ALARMS, alarmsJson).apply()
+            scheduleAllGeneric(context, alarmsJson)
+        }
 
         fun genericRequestCode(id: String): Int {
             val raw = id.hashCode() and 0x7fffffff
@@ -348,7 +479,7 @@ class AlarmBridge(private val context: Context) {
                     val showIntent = Intent(context, MainActivity::class.java)
                     val showPi = PendingIntent.getActivity(
                         context,
-                        id.hashCode(),
+                        trainRequestCode(id),
                         showIntent,
                         PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
                     )
@@ -372,7 +503,7 @@ class AlarmBridge(private val context: Context) {
             }
             return PendingIntent.getBroadcast(
                 context,
-                id.hashCode(),
+                trainRequestCode(id),
                 intent,
                 PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
             )

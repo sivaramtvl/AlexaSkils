@@ -12,6 +12,7 @@ class BootReceiver : BroadcastReceiver() {
             AlarmBridge.scheduleAll(context, saved)
             val savedGeneric = prefs.getString(AlarmBridge.KEY_GENERIC_ALARMS, "[]") ?: "[]"
             AlarmBridge.scheduleAllGeneric(context, savedGeneric)
+            AlarmSyncWorker.enqueuePeriodic(context)
         }
     }
 }
